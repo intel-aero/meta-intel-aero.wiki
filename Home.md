@@ -14,3 +14,31 @@ To get Yocto **krogoth** branch run the following commands
 
     git clone -b krogoth http://git.yoctoproject.org/git/poky
     cd poky; export POKYSRC=`pwd`
+
+Add Intel Aero support by getting _meta-intel-aero_ layer
+
+    git clone https://github.com/intel-aero/meta-intel-aero.gito
+
+### Set environment
+
+Initialize build environment variables by running
+
+    source oe-init-build-env
+
+Add **meta-intel-aero** layers by adding absolute path to _conf/bblayers.conf_
+
+    /home/myuser/mainline/krogoth/meta-intel-aero \
+
+Copy meta-intel-bsp _conf/local.conf_
+
+    cp $POKYSRC/meta-intel-bsp/conf/local.conf conf/local.conf
+
+### Build
+
+**Sato:** Command to build Yocto minimal + X11 + Sato GUI and applications.
+
+    bitbake core-image-sato
+
+
+
+
