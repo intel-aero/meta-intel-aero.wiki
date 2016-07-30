@@ -1,1 +1,0 @@
-What is Intel Aero Platform ?
