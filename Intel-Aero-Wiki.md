@@ -4,7 +4,7 @@ meta-intel-aero is a sub components of Intel Aero Project. It contains custom yo
 
 ## Intel Aero Development Environment Setup:
 
-Instruction in the below link help to setup the development environment [here](http://www.yoctoproject.org/docs/1.8/yocto-project-qs/yocto-project-qs.html)
+Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.org/docs/1.8/yocto-project-qs/yocto-project-qs.html) to setup development machine
 
 ## Yocto for Intel Aero
 
