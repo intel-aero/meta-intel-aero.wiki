@@ -56,7 +56,7 @@ Copy meta-intel-bsp _conf/local.conf_
 
 ### Build
 
-**Sato:** Command to build Yocto minimal + X11 + Sato GUI and applications.
+**Sato:** Command to build Intel Aero image.
 
     bitbake intel-aero-image
 
