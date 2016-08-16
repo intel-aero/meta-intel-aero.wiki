@@ -32,15 +32,15 @@ Add Intel Aero support by getting _meta-intel-aero_ layer
 
 Add librealsense support by getting _meta-intel-aero-librealsense_ layer
 
-    git clone https://github.com/intel-aero/meta-intel-aero-librealsense.git
+    git clone https://github.com/intel-aero/meta-intel-aero-librealsense
 
 ### Set environment
 
-Initialize build environment variables by running
+Initialize build environment variables
 
     source oe-init-build-env
 
-Add **meta-intel-aero** layers by adding absolute path to _conf/bblayers.conf_
+Add below layers by adding absolute path to _conf/bblayers.conf_
 
     /home/user/intel-aero/poky/meta-intel-aero \
     /home/user/intel-aero/poky/meta-intel-aero-connectivity \
@@ -54,15 +54,11 @@ Copy meta-intel-bsp _conf/local.conf_
 
     cp $POKYSRC/meta-intel-aero/conf/local.conf conf/local.conf
 
-### Build
-
-**Sato:** Build Intel Aero Image.
+### Build Intel Aero Image
 
     bitbake intel-aero-image
 
 ### Prepare USB installer
-
-##### Via Command Line:
 **WARNING:** Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!
 
     sudo dd if=tmp/deploy/images/genericx86_64/intel-aero-image-genericx86-64.iso of=/dev/sdX bs=1M
