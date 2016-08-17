@@ -30,9 +30,6 @@ Add Intel Aero support by getting _meta-intel-aero_ layer
 
     git clone https://github.com/intel-aero/meta-intel-aero-connectivity
 
-Add librealsense support by getting _meta-intel-aero-librealsense_ layer
-
-    git clone https://github.com/intel-aero/meta-intel-aero-librealsense
 
 ### Set environment
 
@@ -43,7 +40,6 @@ Initialize build environment variables
 Add below layers by adding absolute path to _conf/bblayers.conf_
 
     BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-oe"
-    BBLAYERS += "${TOPDIR}/../meta-intel-aero-librealsense"
     BBLAYERS += "${TOPDIR}/../meta-intel"
     BBLAYERS += "${TOPDIR}/../meta-intel-aero-connectivity"
     BBLAYERS += "${TOPDIR}/../meta-intel-aero"
