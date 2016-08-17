@@ -42,13 +42,13 @@ Initialize build environment variables
 
 Add below layers by adding absolute path to _conf/bblayers.conf_
 
-    /home/user/intel-aero/poky/meta-intel-aero \
-    /home/user/intel-aero/poky/meta-intel-aero-connectivity \
-    /home/user/intel-aero/poky/meta-intel-aero-librealsense \
-    /home/user/intel-aero/poky/meta-intel \
-    /home/user/intel-aero/poky/meta-openembedded/meta-python \
-    /home/user/intel-aero/poky/meta-openembedded/meta-networking \
-    /home/user/intel-aero/poky/meta-openembedded/meta-oe \
+    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-oe"
+    BBLAYERS += "${TOPDIR}/../meta-intel-aero-librealsense"
+    BBLAYERS += "${TOPDIR}/../meta-intel"
+    BBLAYERS += "${TOPDIR}/../meta-intel-aero-connectivity"
+    BBLAYERS += "${TOPDIR}/../meta-intel-aero"
+    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-python"
+    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-networking"
 
 Copy meta-intel-bsp _conf/local.conf_
 
