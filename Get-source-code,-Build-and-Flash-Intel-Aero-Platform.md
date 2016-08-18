@@ -24,11 +24,11 @@ Add meta-intel support by getting _meta-intel_ layer
 
 Add Intel Aero support by getting _meta-intel-aero_ layer
 
-    git clone https://github.com/intel-aero/meta-intel-aero
+    git clone -b krogoth https://github.com/intel-aero/meta-intel-aero
 
 Add Intel Aero support by getting _meta-intel-aero_ layer
 
-    git clone https://github.com/intel-aero/meta-intel-aero-connectivity
+    git clone -b krogoth https://github.com/intel-aero/meta-intel-aero-connectivity
 
 
 ### Set environment
