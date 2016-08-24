@@ -3,7 +3,7 @@
 * Tools required to compile: git, C++ Compiler (g++), makeinfo (or texinfo), gawk, chrpath
 
 ## Intel Aero Development Environment Setup:
-Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.org/docs/1.8/yocto-project-qs/yocto-project-qs.html) to setup development machine
+Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html) to setup development machine
 
 ## Yocto for Intel Aero
 
