@@ -39,10 +39,10 @@ Initialize build environment variables
 
 Add below layers by adding absolute path to _conf/bblayers.conf_
 
-    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-oe"
     BBLAYERS += "${TOPDIR}/../meta-intel"
-    BBLAYERS += "${TOPDIR}/../meta-intel-aero-connectivity"
     BBLAYERS += "${TOPDIR}/../meta-intel-aero"
+    BBLAYERS += "${TOPDIR}/../meta-intel-aero-connectivity"
+    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-oe"
     BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-python"
     BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-networking"
 
