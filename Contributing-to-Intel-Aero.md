@@ -2,7 +2,7 @@
 1. Submit an issue in GitHub for tracking purposes. Ensure to follow the [issue template](https://github.com/intel-aero/meta-intel-aero/issues/1) and submit to correct repository
 2. If you have source code changes related to a reported issue, raise a pull request (PR). Please note that review time for a PR is at least a week
 3. If the PR looks good, it will be accepted, rebased and merged on top of master branch
-4. If the PR is does not meet the requirements, the reviewer may ask to address the issues based on the discussion and potentially create a new pull request
+4. If the PR does not meet the requirements, the reviewer may ask to address the issues based on the discussion and potentially create a new pull request
 5. Once a PR is accepted, a complete validation cycle will be triggered internally
 6. Based on the validation report, a PR will be merged. In case of failures, issue will be updated - resetting the process to step 4
 
