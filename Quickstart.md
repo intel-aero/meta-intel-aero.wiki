@@ -62,7 +62,7 @@ _**WARNING: Please verify which is the path of the block device you want to modi
 ### Flash Intel Aero Image
 Hardware Prerequisites:
 * USB Hub
-* USB drive with ISO image - Follow above '[Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer)' procedure 
+* USB drive with ISO image - Follow above [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) procedure 
 * USB OTG Cable
 * HDMI Monitor
 * Micro HDMI to HDMI cable
