@@ -26,7 +26,7 @@ Add Intel Aero support by getting _meta-intel-aero_ layer
 
     git clone -b krogoth https://github.com/intel-aero/meta-intel-aero
 
-Add Intel Aero support by getting _meta-intel-aero-connectivity_ layer
+Add Intel Aero Connectivity support by getting _meta-intel-aero-connectivity_ layer
 
     git clone -b krogoth https://github.com/intel-aero/meta-intel-aero-connectivity
 
