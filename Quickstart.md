@@ -60,7 +60,7 @@ _**WARNING: Please verify which is the path of the block device you want to modi
     sudo dd if=tmp/deploy/images/genericx86_64/intel-aero-image-genericx86-64.iso of=/dev/sdX bs=1M
 
 ### Flash Intel Aero Image
-Hardware Pre-requisites:
+Hardware Prerequisites:
 * USB Hub
 * USB drive with ISO image - Follow above 'Prepare USB installer' procedure 
 * USB OTG Cable
@@ -79,5 +79,37 @@ Procedure:
 * Follow the console prompt to install image on the eMMC.
 * Console will prompt the user to remove the USB installer and press enter. This will reboot the system. On the next boot Intel Aero will boot Linux yocto from the eMMC.
 
+## How to get to Intel Aero console:
+There are two ways to get to the console of Intel Aero compute board:
+### via HDMI:
+Hardware Prerequisites:
+* USB Hub
+* USB OTG Cable
+* HDMI Monitor
+* Micro HDMI to HDMI cable
+* USB Keyboard
+* USB Mouse (optional)
 
+Procedure:
+* Connect micro HDMI end of cable to the Intel Aero board and other end of the cable to HDMI monitor.
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub or USB Keyboard. If you use USB Hub, you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc.
+* Connect power adapter and power on the Intel Aero board. At the grub menu, press enter to boot (OS will boot if no response is received within 10 seconds).
+* Intel Aero will boot to console prompt on the HDMI monitor.
 
+### via ssh:
+Hardware Prerequisite:
+* Micro-B to standard A USB cable.
+
+Procedure:
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to your Linux host machine.
+* Connect power adapter and power on the Intel Aero board.
+* Ensure networking is disabled on the host (avoids auto-managing of usb0 interface).
+* On Linux host, run below command to assign IP address to usb0 interface:
+
+    ``sudo ifconfig usb0 192.168.7.1``
+
+* Intel Aero IP for usb0 interface is 192.168.7.2. Run below command to ssh into Intel Aero board from Linux host machine:
+
+    ``ssh <username>@192.168.7.2``
+
+* Use "root" as username.
