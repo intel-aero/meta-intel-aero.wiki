@@ -16,7 +16,7 @@ To get Yocto **krogoth** branch run the following commands
 
 Add open embedded support by getting _meta-openembedded_ layer
 
-    git clone git://git.openembedded.org/meta-openembedded
+    git clone -b krogoth git://git.openembedded.org/meta-openembedded
 
 Add meta-intel support by getting _meta-intel_ layer
 
