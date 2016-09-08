@@ -55,6 +55,29 @@ Copy meta-intel-bsp _conf/local.conf_
     bitbake intel-aero-image
 
 ### Prepare USB installer
-**WARNING:** Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!
+_**WARNING: Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!**_
 
     sudo dd if=tmp/deploy/images/genericx86_64/intel-aero-image-genericx86-64.iso of=/dev/sdX bs=1M
+
+### Flash Intel Aero Image
+Hardware Pre-requisites:
+* USB Hub
+* USB drive with ISO image - Follow above 'Prepare USB installer' procedure 
+* USB OTG Cable
+* HDMI Monitor
+* Micro HDMI to HDMI cable
+* USB Keyboard
+* USB Mouse (optional)
+
+Procedure:
+* Plug in USB installer & keyboard to the USB hub.
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub.
+* Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen.
+* Scroll down to “Boot Manager” and press Enter.
+* In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'.
+* In the following “GRUB” menu, select ‘Install’ option to install the Image onto eMMC.
+* Follow the console prompt to install image on the eMMC.
+* Console will prompt the user to remove the USB installer and press enter. This will reboot the system. On the next boot Intel Aero will boot Linux yocto from the eMMC.
+
+
+
