@@ -1,0 +1,81 @@
+This section shows how to develop and debug simple Hello World C application on Intel Aero board.
+
+# Developing an application
+Set up your development environment as described in [Intel Aero Development Environment Setup](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#intel-aero-development-environment-setup) section and then follow below procedure:
+* Create a directory for new application in meta-intel-aero layer:
+
+     ``mkdir $POKYSRC/meta-intel-aero/recipes-core/hello``
+
+* Create a directory for files needed for new application:
+
+     ``mkdir $POKYSRC/meta-intel-aero/recipes-core/hello/files``
+
+* Create hello.c file as shown below:
+     
+     ``vi $POKYSRC/meta-intel-aero/recipes-core/hello/files/hello.c``
+
+  and add below lines to hello.c file:
+
+   ```C
+   #include <stdio.h>    
+   int main()     
+   {     
+       printf("Hello World\n");      
+       return 0;      
+   }
+   ```
+
+* Create a recipe file for new application ‘_hello_1.0.bb_’ as shown below:
+
+     ``vi $POKYSRC/meta-intel-aero/recipes-core/hello/hello_1.0.bb``
+
+   and add below lines to hello_1.0.bb file:
+
+   ```
+   DESCRIPTION = "Hello World example"
+   LICENSE = "MIT"
+   LIC_FILES_CHKSUM = "file://${COREBASE}/meta/COPYING.MIT;md5=3da9cfbcb788c80a0384361b4de20420"
+   S = "${WORKDIR}"
+   SRC_URI = "file://hello.c"
+
+   do_compile() {
+    ${CC} hello.c -o hello
+   }
+
+   do_install() {
+   install -d -m 0755 ${D}/${bindir}
+   install -m 0755 hello ${D}/${bindir}/hello
+   }
+```
+
+* Add new application to Intel Aero image by adding below line to _$POKYSRC/meta-intel-aero/recipes-core/images/intel-aero-image.bb_
+
+     ``IMAGE_INSTALL += "hello"``
+
+* There are two ways to build and run your new application:
+
+  1. **Build your application as a package:**
+    + Run below command to build your application as a package:
+
+      ``bitbake hello``
+
+    + Your package will be created in "_tmp/deploy/rpm/core2_64/_" directory.
+    + Transfer "_hello-1.0-r0.core2_64.rpm_" from above directory to Intel Aero board via USB flash drive, micro SD card, or scp command.
+    + To install your new application on the Intel Aero run below command on Intel Aero console:
+
+      ``smart install hello-1.0-r0.core2_64.rpm``
+
+   2. **Rebuild entire Intel Aero image with your application:**
+
+     + Run below command to include new application in Intel Aero image:
+
+         ``bitbake intel-aero-image``
+
+     + Prepare and flash Intel Aero image with new application as shown in [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) and [Flash Intel Aero image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image) sections.
+* At the console prompt, type “hello” to execute your new application:
+
+  `` hello ``
+
+* You will see "Hello World" output as shown below:
+
+  `` Hello World ``
