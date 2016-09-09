@@ -61,16 +61,16 @@ _**WARNING: Please verify which is the path of the block device you want to modi
 
 ### Flash Intel Aero Image
 Hardware Prerequisites:
-* USB Hub
+* USB Hub (Self powered)
 * USB drive with ISO image - Follow above [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) procedure 
-* USB OTG Cable
+* Micro USB male to USB A female OTG Cable
 * HDMI Monitor
 * Micro HDMI to HDMI cable
 * USB Keyboard
 * USB Mouse (optional)
 
 Procedure:
-* Plug in USB installer & keyboard to the USB hub.
+* Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered.
 * Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub.
 * Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen.
 * Scroll down to “Boot Manager” and press Enter.
@@ -83,8 +83,8 @@ Procedure:
 There are two ways to get to the console of Intel Aero compute board:
 ### via HDMI:
 Hardware Prerequisites:
-* USB Hub
-* USB OTG Cable
+* USB Hub (Self powered)
+* Micro USB male to USB A female OTG Cable
 * HDMI Monitor
 * Micro HDMI to HDMI cable
 * USB Keyboard
@@ -92,7 +92,7 @@ Hardware Prerequisites:
 
 Procedure:
 * Connect micro HDMI end of cable to the Intel Aero board and other end of the cable to HDMI monitor.
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub or USB Keyboard. If you use USB Hub, you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc.
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc.
 * Connect power adapter and power on the Intel Aero board. At the grub menu, press enter to boot (OS will boot if no response is received within 10 seconds).
 * Intel Aero will boot to console prompt on the HDMI monitor.
 
@@ -110,6 +110,4 @@ Procedure:
 
 * Intel Aero IP for usb0 interface is 192.168.7.2. Run below command to ssh into Intel Aero board from Linux host machine:
 
-    ``ssh <username>@192.168.7.2``
-
-* Use "root" as username.
+    ``ssh root@192.168.7.2``
