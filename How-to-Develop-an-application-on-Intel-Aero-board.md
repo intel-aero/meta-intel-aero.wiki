@@ -76,6 +76,6 @@ Set up your development environment as described in [Intel Aero Development Envi
 
   `` hello ``
 
-* You will see "Hello World" output as shown below:
+* You will see "Hello World" output on the console as shown below:
 
   `` Hello World ``
