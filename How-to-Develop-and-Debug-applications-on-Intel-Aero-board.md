@@ -1,4 +1,4 @@
-This section shows how to develop and debug simple Hello World C application on Intel Aero board.
+This section shows how to develop a simple Hello World C application on Intel Aero board (Referred from [Yocto Project](https://www.yoctoproject.org/sites/default/files/ypdd-2016.04-san_diego_1.pdf)).
 
 # Developing an application
 Set up your development environment as described in [Intel Aero Development Environment Setup](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#intel-aero-development-environment-setup) section and then follow below procedure:
@@ -61,7 +61,7 @@ Set up your development environment as described in [Intel Aero Development Envi
 
     + Your package will be created in "_tmp/deploy/rpm/core2_64/_" directory.
     + Transfer "_hello-1.0-r0.core2_64.rpm_" from above directory to Intel Aero board via USB flash drive, micro SD card, or scp command.
-    + To install your new application on the Intel Aero run below command on Intel Aero console:
+    + To install your new application on the Intel Aero run below command on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-to-intel-aero-console):
 
       ``smart install hello-1.0-r0.core2_64.rpm``
 
@@ -72,7 +72,7 @@ Set up your development environment as described in [Intel Aero Development Envi
          ``bitbake intel-aero-image``
 
      + Prepare and flash Intel Aero image with new application as shown in [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) and [Flash Intel Aero image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image) sections.
-* At the console prompt, type “hello” to execute your new application:
+* At the [console prompt](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-to-intel-aero-console), type “hello” to execute your new application:
 
   `` hello ``
 
