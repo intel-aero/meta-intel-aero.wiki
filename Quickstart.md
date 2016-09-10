@@ -79,7 +79,7 @@ Procedure:
 * Follow the console prompt to install image on the eMMC.
 * Console will prompt the user to remove the USB installer and press enter. This will reboot the system. On the next boot Intel Aero will boot Linux yocto from the eMMC.
 
-## How to get a console:
+## How to get to a console:
 There are two ways to get to the console of Intel Aero compute board:
 ### via HDMI:
 Hardware Prerequisites:
