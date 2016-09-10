@@ -7,6 +7,6 @@ Include recipe to enable librealsense
 * Run bitbake intel-aero-image
 
 Test librealsense
-* At the console, go to /usr/share/librealsense/examples/
+* At the [console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-a-console), go to /usr/share/librealsense/examples/
 * Run export DISPLAY=:0
 * Run ./cpp-capture
