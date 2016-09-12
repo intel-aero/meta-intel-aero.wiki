@@ -1,5 +1,31 @@
-# Recovery
+# Debug
 
+Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools available are “dmesg”, “devmem2” and “dynamic debug” prints. 
+
+* dmesg - Displays message or driver message. For instance searching for a particular string in the kernel debug output, in this case, the Designware controller driver, can be done as:
+
+    `dmesg | grep dw_dmac`
+
+    Output:
+
+    `dw_dmac INTL9C60:00: Designware DMA Controller, 8 channels`
+
+* devmem2 is a tool to read/write from/to any location in memory, which can be invoked as,
+    * devmem2 0x0f140004 h - to read
+    * devmem2 0x0f140008 w 0xFFFFFFFF - to write
+
+
+* GDB - GDB or Intel debugger can be used to debug complex programs. The gdbserver has to be started on the target and the client started up on the Host machine as,
+
+    `gdb /path/to/app`
+
+    `(gdb) target remote <target IP>:1234	//To start remote debug session for instance over the network`
+
+    `(gdb) break <Function-to-debug>	//To setup a breakpoint`
+
+
+
+# Recovery
 
 ### Below symptoms indicate that the platform is bricked (in other words ‘does not boot’):
 * If no console logs are observed **and**
