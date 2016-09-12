@@ -1,3 +1,6 @@
+# Debug
+
+
 # Recovery
 ### Below symptoms indicate that the platform is bricked (in other words ‘does not boot’):
 * If no console logs are observed **and**
@@ -16,3 +19,4 @@ If the platform displays splash screen, however stuck or hung during the OS boot
 ### Pitfalls:
 
 * **DO NOT** remove power adapter from the Intel Aero board during capsule update. If for some reason BIOS is corrupted on Intel Aero board, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
+
