@@ -71,7 +71,7 @@ Set up your development environment as described in [Intel Aero Development Envi
 
          ``bitbake intel-aero-image``
 
-     + Prepare and flash Intel Aero image with new application as shown in [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) and [Flash Intel Aero image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image) sections.
+     + [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) and [Flash Intel Aero image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image).
 * At the [console prompt](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-to-intel-aero-console), type “hello” to execute your new application:
 
   `` hello ``
