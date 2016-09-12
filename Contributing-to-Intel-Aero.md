@@ -1,3 +1,4 @@
+_Guideline to contribute to Intel-Aero development_
 ### In order to contribute to Intel-Aero development project:
 1. Submit an issue in GitHub for tracking purposes. Ensure to follow the [issue template](https://github.com/intel-aero/meta-intel-aero/issues/1) and submit to correct repository
 2. If you have source code changes related to a reported issue, raise a pull request (PR). Please note that review time for a PR is at least a week
