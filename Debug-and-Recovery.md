@@ -1,6 +1,6 @@
 # Debug
 
-Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools available are “dmesg”, “devmem2” and “dynamic debug” prints. 
+Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools available are “dmesg”, “devmem2” and ftrace. 
 
 * dmesg - Displays message or driver message. For instance searching for a particular string in the kernel debug output, in this case, the Designware controller driver, can be done as:
 
@@ -14,7 +14,8 @@ Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools
     * devmem2 0x0f140004 h - to read
     * devmem2 0x0f140008 w 0xFFFFFFFF - to write
 
-
+* Debugging the kernel using Ftrace
+    * Follow the link for enabling ftrace ( Referred from [Debugging the kernel using Ftrace](https://lwn.net/Articles/365835/))
 * GDB - GDB or Intel debugger can be used to debug complex programs. The gdbserver has to be started on the target and the client started up on the Host machine as,
 
     `gdb /path/to/app`
