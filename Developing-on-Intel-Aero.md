@@ -1,5 +1,5 @@
 _Prior to developing on Intel-Aero, familarize yourself with yocto [project quick start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)_
-# Develop for Intel Aero
+# Develop on Intel Aero
 There are several ways to develop applications for Intel Aero:
 * [Add a layer](https://github.com/intel-aero/meta-intel-aero/wiki/Example-to-integrate-a-layer)
 * Create a new recipe. Referred from [YoctoProject](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
