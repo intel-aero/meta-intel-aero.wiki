@@ -61,7 +61,7 @@ Set up your development environment as described in [Intel Aero Development Envi
 
     + Your package will be created in "_tmp/deploy/rpm/core2_64/_" directory.
     + Transfer "_hello-1.0-r0.core2_64.rpm_" from above directory to Intel Aero board via USB flash drive, micro SD card, or scp command.
-    + To install your new application on the Intel Aero run below command on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-to-intel-aero-console):
+    + To install your new application on the Intel Aero run below command on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-to-a-console):
 
       ``smart install hello-1.0-r0.core2_64.rpm``
 
