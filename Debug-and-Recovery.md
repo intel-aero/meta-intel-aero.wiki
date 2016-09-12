@@ -1,7 +1,6 @@
-# Debug
-
-
 # Recovery
+
+
 ### Below symptoms indicate that the platform is bricked (in other words ‘does not boot’):
 * If no console logs are observed **and**
 * If splash screen for 'Intel Aero Platform for UAVs' is not observed **and**
