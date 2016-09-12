@@ -1,7 +1,12 @@
-This section shows how to develop a simple Hello World C application on Intel Aero board (Referred from [Yocto Project](https://www.yoctoproject.org/sites/default/files/ypdd-2016.04-san_diego_1.pdf)).
+_Prior to developing on Intel-Aero, familarize yourself with yocto [project quick start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)_
+# Develop for Intel Aero
+There are several ways to develop applications for Intel Aero:
+* [Add a layer](https://github.com/intel-aero/meta-intel-aero/wiki/Example-to-integrate-a-layer)
+* Create a new recipe. Referred from [YoctoProject](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
+* [Write an application](https://github.com/intel-aero/meta-intel-aero/wiki/Develop-an-application-on-Intel-Aero/_edit#developing-an-application) from scratch
 
 # Developing an application
-Set up your development environment as described in [Intel Aero Development Environment Setup](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#intel-aero-development-environment-setup) section and then follow below procedure:
+_This section shows how to develop a simple Hello World C application on Intel Aero board (Referred from [Yocto Project](https://www.yoctoproject.org/sites/default/files/ypdd-2016.04-san_diego_1.pdf))._ _Set up your development environment as described in [Intel Aero Development Environment Setup](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#intel-aero-development-environment-setup) section and then follow below procedure._
 * Create a directory for new application in meta-intel-aero layer:
 
      ``mkdir $POKYSRC/meta-intel-aero/recipes-core/hello``
