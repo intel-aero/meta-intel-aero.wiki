@@ -1,3 +1,4 @@
+_Quick start to setup development machine, get source code, build, flash and setup hardware and logging_
 ## One Time Pre-requisites 
 * Ubuntu 14.04.4 LTS (Recommended) development machine
 * Tools required to compile: git, C++ Compiler (g++), makeinfo (or texinfo), gawk, chrpath
