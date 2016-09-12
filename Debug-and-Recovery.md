@@ -4,7 +4,7 @@
 ### Below symptoms indicate that the platform is bricked (in other words ‘does not boot’):
 * If no console logs are observed **and**
 * If splash screen for 'Intel Aero Platform for UAVs' is not observed **and**
-* If no LED’s are ON **or** the board is stuck with blue LED always ON
+* If no LEDs are ON **or** the board is stuck with blue LED always ON
 
 ### How to proceed under above conditions:
 * Reboot several times to confirm above symptoms persists
