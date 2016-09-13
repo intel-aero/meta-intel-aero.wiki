@@ -17,16 +17,6 @@ Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools
 * Debugging the kernel using Ftrace
     * Follow the link for enabling ftrace ( Referred from [Debugging the kernel using Ftrace](https://lwn.net/Articles/365835/))
 
-* GDB - GDB or Intel debugger can be used to debug complex programs. The gdbserver has to be started on the target and the client started up on the Host machine as,
-
-    `gdb /path/to/app`
-
-    `(gdb) target remote <target IP>:1234	//To start remote debug session for instance over the network`
-
-    `(gdb) break <Function-to-debug>	//To setup a breakpoint`
-
-
-
 # Recovery
 
 ### Below symptoms indicate that the platform is bricked (in other words ‘does not boot’):
