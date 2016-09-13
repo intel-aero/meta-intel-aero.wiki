@@ -1,4 +1,5 @@
-## Example 1:
+_This page lists examples related to Intel-Aero_
+## Add a layer:
 Include recipe to enable librealsense 
 
 * git clone https://github.com/intel-aero/meta-intel-aero-librealsense
