@@ -47,7 +47,7 @@ Add below layers by adding absolute path to _conf/bblayers.conf_
     BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-python"
     BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-networking"
 
-Copy meta-intel-bsp _conf/local.conf_
+Copy meta-intel-aero _conf/local.conf_
 
     cp $POKYSRC/meta-intel-aero/conf/local.conf conf/local.conf
 
