@@ -1,4 +1,4 @@
-_This page lists examples related to Intel-Aero_
+_This page contains examples related to Intel-Aero_
 ## Add a layer:
 Include recipe to enable librealsense 
 
