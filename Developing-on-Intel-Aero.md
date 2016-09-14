@@ -1,8 +1,19 @@
 _Prior to developing on Intel-Aero, familarize yourself with yocto [project quick start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)_
 # Develop on Intel Aero
-There are several ways to develop applications for Intel Aero:
-* [Add a layer](https://github.com/intel-aero/meta-intel-aero/wiki/Examples-for-Intel-Aero#add-a-layer)
-* Create a new recipe. Referred from [YoctoProject](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
+## Example to Add a layer:
+Include recipe to enable librealsense 
+
+* git clone https://github.com/intel-aero/meta-intel-aero-librealsense
+* Edit build/conf/bblayer.conf and add BBLAYERS += "${TOPDIR}/../meta-intel-aero-librealsense
+* Add CORE_IMAGE_EXTRA_INSTALL += "librealsense-graphical-examples" to meta-intel-aero/recipes-core/images/intel-aero-image.bb
+* Run bitbake intel-aero-image
+
+Test librealsense
+* At the [console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#how-to-get-a-console), go to /usr/share/librealsense/examples/
+* Run export DISPLAY=:0
+* Run ./cpp-capture
+
+* Example to create a new recipe. Referred from [YoctoProject](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
 * Write an application, as shown below
 
 # Developing an application
