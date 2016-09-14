@@ -1,6 +1,6 @@
 _Prior to developing on Intel-Aero, familarize yourself with yocto [project quick start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)_
 # Develop on Intel Aero
-## Example to Add a layer:
+## Example to add a layer:
 Include recipe to enable librealsense 
 
 * git clone https://github.com/intel-aero/meta-intel-aero-librealsense
