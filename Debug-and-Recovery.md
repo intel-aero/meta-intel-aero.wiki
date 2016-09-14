@@ -17,6 +17,46 @@ Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools
 * Debugging the kernel using Ftrace
     * Follow the link for enabling ftrace ( Referred from [Debugging the kernel using Ftrace](https://lwn.net/Articles/365835/))
 
+* Active debuggers, such as GDB can be used to debug a program on Intel Aero. In order to enable gdb debug, the application has to be compiled with the debug symbols, i.e. to be run on the client (Host machine). “gdb” communication happens over TCP, so an [ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#via-ssh) console over usb0 first needs to be opened. There are 2 parts to enabling gdb debug:
+
+    * gdb server:
+
+    In order to get gdb server running on the Intel-Aero platform, the following change is done in the conf/local.conf     file,
+
+    ```
+EXTRA_IMAGE_FEATURES += “tools_debug”
+    ```
+    With this build, “gdbserver” becomes available on the platform and is started as
+    ```
+$ gdbserver localhost:2345 /usr/bin/hello
+    ```
+
+    * gdb client: 
+
+    Install toolchain for x64 platform, to run the gdb client on the host system. Download the [installer script](http://downloads.yoctoproject.org/releases/yocto/yocto-2.1/toolchain/) and follow the directions to install it. 
+
+    Run the below script to setup the environment:
+    ```
+$ source /opt/poky/2.1/environment-setup-core2-64-poky-linux
+    ```
+
+    Start the client with application binary:
+    ```
+$ x86_64-poky-linux-gdb <binary>
+    ```
+
+    Connect to platform:
+    ```
+$ target remote 192.168.7.2:2345
+    ````
+
+    This will establish gdb debugger connection and commands can be run on the gdb prompt to debug the application. Such as
+    ```
+(gdb) break main
+(gdb) continue
+    ```
+
+
 # Recovery
 
 ### Below symptoms indicate that the platform is bricked (in other words ‘does not boot’):
