@@ -22,6 +22,7 @@ Add open embedded support by getting _meta-openembedded_ layer
 Add meta-intel support by getting _meta-intel_ layer
 
     git clone git://git.yoctoproject.org/meta-intel
+    cd meta-intel; git checkout 5326759e90180523da3617becfab4a7e21d7ebde; cd $POKYSRC
 
 Add Intel Aero support by getting _meta-intel-aero_ layer
 
