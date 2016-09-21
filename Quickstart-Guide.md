@@ -85,9 +85,9 @@ Procedure:
 * via HDMI: The platform will enter shell directly without need for any credentials
 * via UART:
 
-    `user=root`
+    `user: root`
 
-    `password=<press enter>`
+    `password: <press enter>`
 
 ## How to get to a console:
 There are two ways to get to the console of Intel Aero compute board:
