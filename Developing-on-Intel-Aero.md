@@ -16,6 +16,9 @@ Test librealsense
 ## Example to create a new recipe:
 * Follow [YoctoProject Guide](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
 
+## Example to create a new recipe from existing source via [devtool](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK):
+* Follow [YoctoProject Guide for creating a recipe from existing source](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK#Creating_a_recipe_from_existing_source)
+
 ## Developing an application:
 _This section shows how to develop a simple Hello World C application on Intel Aero board (Referred from [Yocto Project](https://www.yoctoproject.org/sites/default/files/ypdd-2016.04-san_diego_1.pdf))._ _Set up your development environment as described in [Intel Aero Development Environment Setup](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#intel-aero-development-environment-setup) section and then follow below procedure._
 * Create a directory for new application in meta-intel-aero layer:
