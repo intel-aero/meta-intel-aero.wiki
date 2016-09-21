@@ -16,7 +16,8 @@ Test librealsense
 ## Example to create a new recipe:
 * Follow [YoctoProject Guide](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
 
-## Example to create a new recipe from existing source via [devtool](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK):
+## Example to create a new recipe from existing source via devtool(Reference Yocto Project):
+* [devtool](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK) is a Yocto tool that simplifies application development by generating recipes from source code, deploying resulting package and even allows building of image with that package included
 * Follow [YoctoProject Guide for creating a recipe from existing source](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK#Creating_a_recipe_from_existing_source)
 
 ## Developing an application:
