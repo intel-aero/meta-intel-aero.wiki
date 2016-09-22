@@ -7,3 +7,4 @@
 * [Debug and Recovery](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery)
 * [ FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
 * [Word Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Works-Arounds)
+* [Get Help](https://communities.intel.com/community/tech/intel-aero)
