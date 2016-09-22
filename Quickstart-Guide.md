@@ -121,3 +121,44 @@ Procedure:
 * Intel Aero IP for usb0 interface is 192.168.7.2. Run below command to ssh into Intel Aero board from Linux host machine:
 
     ``ssh root@192.168.7.2``
+
+## Updating the BIOS
+BIOS Firmware updates to the Intel-Aero platform, called “capsules” are distributed as “rpm” packages. The procedure to update the firmware is given below.
+
+### Prerequisites:
+* The platform should already have a firmware flashed in it.
+* OS provisioned and boots to shell.
+
+### Flash Capsule
+1. Push the capsule to you system using ssh or a pen-drive. When using a pen-drive, It is assumed that the flash drive has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash stick has to be connected to the platform through a hub and pushed in as follows:_
+
+  ```
+  root@genericx86-64:~# mkdir temp
+  root@genericx86-64:~# mount -t vfat /dev/sda1 ~/temp
+  root@genericx86-64:~# cp ~/temp/capsule-1.0-r0.core2_64.rpm /data/
+  ```
+
+2. Install rpm:
+
+    ```
+    root@genericx86-64:~# rpm -ivh capsule-1.0-r0.core2_64.rpm
+    ```
+
+3. Reboot the platform and you should see the BIOS update messages as below in the screen and console, followed by an automatic reboot with the new BIOS. 
+
+  ```
+  GoTo FOTA Process Begin.
+  Back up BIOS for seamless recovery. File size is: 0x3C9000
+  CHTT_X64_RELEASE_RECOVERY.ROM written onto eMMC. Continue to update Firmware.
+  Set FOTA Process Step:  21
+  Start to update firmware 
+  Updating firmware… <n%> Completed.
+  Flash Update Complete Status Success. Ready to reset…
+  Set FOTA Process Step:  FF
+  AFU: Delete File CHTT_X64_RELEASE_RECOVERY.ROM on eMMC.
+  AFU: Delete File BIOSUpdate.FV on eMMC.
+  Finish FOTA Capsule Update Process.
+```
+
+###CAUTION: 
+* **DO NOT** remove power adapter from the Intel Aero board during capsule update. The BIOS may get corrupted and the Board will not boot. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
