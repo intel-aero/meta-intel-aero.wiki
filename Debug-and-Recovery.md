@@ -73,7 +73,5 @@ $ target remote 192.168.7.2:2345
 If the platform displays splash screen, however stuck or hung during the OS boot; sync to stable source code via [git tag](https://github.com/intel-aero/meta-intel-aero/tags) and [build a image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#build-intel-aero-image). Follow by [prepare a USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) to [flash the OS again](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image). 
 
 
-### Pitfalls:
 
-* **DO NOT** remove power adapter from the Intel Aero board during capsule update. If for some reason BIOS is corrupted on Intel Aero board, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
 
