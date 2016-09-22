@@ -130,7 +130,7 @@ BIOS Firmware updates to the Intel-Aero platform, called “capsules” are dist
 * OS provisioned and boots to shell.
 
 ### Flash Capsule
-1. Push the capsule to you system using ssh or a pen-drive. When using a pen-drive, It is assumed that the flash drive has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash stick has to be connected to the platform through a hub and pushed in as follows:_
+1. Push the capsule to your system using ssh or a pen-drive. When using a pen-drive, It is assumed that the flash drive has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash stick has to be connected to the platform through a hub and pushed in as follows:_
 
   ```
   root@genericx86-64:~# mkdir temp
