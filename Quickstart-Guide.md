@@ -161,4 +161,4 @@ BIOS Firmware updates to the Intel-Aero platform, called “capsules” are dist
 ```
 
 ###CAUTION: 
-* **DO NOT** remove power adapter from the Intel Aero board during capsule update. The BIOS may get corrupted and the Board will not boot again. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
+* **DO NOT** remove power adapter from the Intel Aero board during capsule update. The BIOS might get corrupted and the Board will not boot again. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
