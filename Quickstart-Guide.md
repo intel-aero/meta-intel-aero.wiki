@@ -62,15 +62,15 @@ _**WARNING: Please verify which is the path of the block device you want to modi
     sudo dd if=tmp/deploy/images/genericx86_64/intel-aero-image-genericx86-64.iso of=/dev/sdX bs=1M
 
 ### Prepare USB installer [Windows]
-Use any program to write a raw disk image to a removable device, for example Win32 Disk Imager
+Use an application to write a iso image to a removable device, for example Win32 Disk Imager
 
-_**WARNING: Please verify which is the path/device of the block device you want to modify. Otherwise you can destroy your build system's hard disk!!**_
+_**WARNING: Please verify which is the device you want to use. Otherwise you can overwrite a different storage device!!**_
 
 * [Download Win32 Disk Imager-from sourceforge.net](https://sourceforge.net/projects/win32diskimager/files/latest/download) and install it
 * Insert the removable/USB disk to the windows machine
 * Launch the Win32 Disk Imager application and select the iso file under Image file
 * Select the appropriate device to write to from the dropdown menu
-* Select 'write' to write raw disk image to USB disk
+* Select 'write' to write raw disk image to USB disk and wait to finish
 
 
 ### Flash Intel Aero Image
