@@ -1,0 +1,1 @@
+_This page provides more information on how to enable more functionality on Intel-Aero Board_
