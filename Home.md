@@ -9,4 +9,5 @@
 * [Known Limitations & Word Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds)
     * [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds#wifi)
 * [Functionality](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality)
+    * [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi)
 * [Get Help](https://communities.intel.com/community/tech/intel-aero)
