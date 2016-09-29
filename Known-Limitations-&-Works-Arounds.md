@@ -1,4 +1,4 @@
-### WIFI
+### WiFi
 _This page has work around/tips/known issues_
 * **WIFI SSID is not being broadcasted ? Try below commands:**
     * killall NetworkManager
