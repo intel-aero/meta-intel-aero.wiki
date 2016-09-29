@@ -1,4 +1,4 @@
-_This page has work around/tips_
+_This page has work around/tips/known issues_
 * WIFI SSID is not being broadcasted ? Try below commands:
     * killall NetworkManager
     * /etc/rc1.d/K20autostart-hostapd.sh stop
