@@ -6,5 +6,5 @@
 * [Developing on Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Developing-on-Intel-Aero)
 * [Debug and Recovery](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery)
 * [ FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
-* [Known Issues & Word Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Issues-&-Works-Arounds)
+* [Known Limitations & Word Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds)
 * [Get Help](https://communities.intel.com/community/tech/intel-aero)
