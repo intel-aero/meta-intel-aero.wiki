@@ -7,4 +7,5 @@
 * [Debug and Recovery](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery)
 * [ FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
 * [Known Limitations & Word Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds)
+    * [WIFI](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds#wifi)
 * [Get Help](https://communities.intel.com/community/tech/intel-aero)
