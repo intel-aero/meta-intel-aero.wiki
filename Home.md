@@ -16,7 +16,7 @@
 * [FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
 * Functionality
     * [Wi-Fi AP/Station Mode](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi)
-* Known Limitations & Word Arounds
+* Known Limitations & Work Arounds
     * [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds#wifi)
     * [USB ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Works-Arounds#usb-ssh)
 * [Get Help](https://communities.intel.com/community/tech/intel-aero)
