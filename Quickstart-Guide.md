@@ -94,13 +94,13 @@ Procedure to flash iso to eMMC:
 * Console will prompt the user to remove the USB installer and press enter. This will reboot the system. On the next boot Intel Aero will boot Linux yocto from the eMMC.
 
 Procedure to boot from USB installer:
-Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered.
-Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub.
-Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen.
-Scroll down to “Boot Manager” and press Enter.
-In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'.
-In the following “GRUB” menu, select ‘boot’ option to boot the Image from USB installer.
-Intel Aero will boot Linux yocto from the USB installer.
+* Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered.
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub.
+* Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen.
+* Scroll down to “Boot Manager” and press Enter.
+* In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'.
+* In the following “GRUB” menu, select ‘boot’ option to boot the Image from USB installer.
+* Intel Aero will boot Linux yocto from the USB installer.
 
 ## Log into Intel Aero:
 * via HDMI: The platform will enter shell directly without need for any credentials
