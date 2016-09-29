@@ -34,4 +34,4 @@ _This page provides more information on how to enable more functionality on Inte
         * select_net 1 --> wait for several minutes to be connected
         * save_config --> config will be saved to /etc/wpa_supplicant.conf so that next time board will be connected automatically.
         * quit
-    * Note: To switch back to AP mode use command "./etc/init.d/autostart-supplicant.sh stop"
+_    * Note: To switch back to AP mode use command "./etc/init.d/autostart-supplicant.sh stop"_
