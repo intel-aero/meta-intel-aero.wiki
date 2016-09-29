@@ -23,8 +23,5 @@ _This page has work around/tips/known issues_
         * save_config --> config will be saved to /etc/wpa_supplicant.conf so that next time board will be connected automatically.
         * quit
 
-*** Getting disconnected from usb ssh ?**
+* ** Getting disconnected from usb ssh ?**
     * Disable NetworkManager on host machine and re-connect via [ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#via-ssh)
-
-
-
