@@ -144,14 +144,14 @@ Procedure:
     ``ssh root@192.168.7.2``
 
 ## Updating the BIOS
-BIOS Firmware updates to the Intel-Aero platform, called “capsules” are distributed as “rpm” packages. The procedure to update the firmware is given below.
+BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the firmware is given below.
 
 ### Prerequisites:
-* The platform should already have a firmware flashed in it.
-* OS provisioned and boots to shell.
+* The Intel Aero Compute Board should already have a firmware flashed in it.
+* OS is provisioned and boots to shell.
 
 ### Flash Capsule
-1. Push the capsule to your system using ssh or a pen-drive. When using a pen-drive, It is assumed that the flash drive has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash stick has to be connected to the platform through a hub and pushed in as follows:_
+1. Push the capsule to your system using ssh or a flash drive. When using a flash drive, It is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
 
   ```
   root@genericx86-64:~# mkdir temp
@@ -165,7 +165,7 @@ BIOS Firmware updates to the Intel-Aero platform, called “capsules” are dist
     root@genericx86-64:~# rpm -ivh capsule-1.0-r0.core2_64.rpm
     ```
 
-3. Reboot the platform and you should see the BIOS update messages as below in the screen and console, followed by an automatic reboot with the new BIOS. 
+3. Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below in the screen and console, followed by an automatic reboot with the new BIOS. 
 
   ```
   GoTo FOTA Process Begin.
@@ -182,4 +182,4 @@ BIOS Firmware updates to the Intel-Aero platform, called “capsules” are dist
 ```
 
 ###CAUTION: 
-* **DO NOT** remove power adapter from the Intel Aero board during capsule update. The BIOS might get corrupted and the Board will not boot again. [This](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery#below-symptoms-indicate-that-the-platform-is-bricked-in-other-words-does-not-boot) will confirm if your board is bricked. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
+* **DO NOT** remove power from the Intel Aero board Compute Board during capsule update process. The BIOS might get corrupted and the Compute Board may not boot again. [ Read this](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery#below-symptoms-indicate-that-the-platform-is-bricked-in-other-words-does-not-boot) to confirm if the board is bricked. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
