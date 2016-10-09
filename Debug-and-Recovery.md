@@ -70,7 +70,7 @@ $ target remote 192.168.7.2:2345
 * [Get help](https://communities.intel.com/community/tech/intel-aero )
 
 ### How to proceed if OS is corrupted (in other words 'kernel does not fully boot'):
-If the platform displays splash screen, however stuck or hung during the OS boot; sync to stable source code via [git tag](https://github.com/intel-aero/meta-intel-aero/tags) and [build a image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#build-intel-aero-image). Follow  [prepare a USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) to [flash the OS again](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image). 
+If the platform displays splash screen, however stuck or hung during the OS boot; sync to stable source code via [git tag](https://github.com/intel-aero/meta-intel-aero/tags) and [build a image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#build-intel-aero-image). Follow  [prepare a USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) instructions to [flash the OS again](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#flash-intel-aero-image). 
 
 
 
