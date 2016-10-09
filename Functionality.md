@@ -35,7 +35,7 @@ _This page provides more information on how to enable more functionality on Inte
             * set_net <network ID> psk "AP PSK" --> sets the password to desired access point
             * enable_net <network ID> --> enable the selected network
             * select_net <network ID> --> select a network and connect. This also disables other networks
-            * save_config --> config will be saved to /etc/wpa_supplicant.conf so that next time board will be connected automatically. _(but beware that it overwrites /etc/wpa_supplicant.conf)_
+            * save_config --> save the current configuration to /etc/wpa_supplicant.conf _(Beware: it overwrites /etc/wpa_supplicant.conf)_
         * quit
 
     * _Note: To switch back to AP mode use command "./etc/init.d/autostart-hostapd.sh start"_
