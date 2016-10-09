@@ -84,23 +84,23 @@ Hardware Prerequisites:
 * USB Mouse (optional)
 
 **Procedure to flash the iso to eMMC:**
-* Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered.
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub.
-* Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen.
-* Scroll down to “Boot Manager” and press Enter.
-* In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'.
-* In the following “GRUB” menu, select ‘Install’ option to install the Image onto eMMC.
-* Follow the console prompt to install image on the eMMC.
-* Console will prompt the user to remove the USB installer and press enter. This will reboot the system. On the next boot Intel Aero will boot Linux yocto from the eMMC.
+* Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub
+* Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen
+* Scroll down to “Boot Manager” and press Enter
+* In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'
+* In the following “GRUB” menu, select ‘Install’ option to install the Image onto eMMC
+* Follow the console prompt to install image on the eMMC
+* Console will prompt the user to remove the USB installer and press enter. This will reboot the system. On the next boot Intel Aero will boot Linux yocto from the eMMC
 
 **Procedure to boot from USB installer:**
-* Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered.
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub.
-* Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen.
-* Scroll down to “Boot Manager” and press Enter.
-* In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'.
-* In the following “GRUB” menu, select ‘boot’ option to boot the Image from USB installer.
-* Intel Aero will boot Linux yocto from the USB installer.
+* Plug in USB installer & keyboard to the USB hub. Please make sure USB hub is powered
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub
+* Connect power adapter and power on the Intel Aero board. Press ‘Escape’ key when you see 'Intel Aero Platform for UAVs' splash screen to enter the BIOS setup screen
+* Scroll down to “Boot Manager” and press Enter
+* In the following screen, under “EFI Boot Devices”, select 'EFI USB Device'
+* In the following “GRUB” menu, select ‘boot’ option to boot the Image from USB installer
+* Intel Aero will boot Linux yocto from the USB installer
 
 ## Log into Intel Aero:
 * via HDMI: The platform will enter shell directly without need for any credentials
@@ -122,19 +122,19 @@ Hardware Prerequisites:
 * USB Mouse (optional)
 
 Procedure:
-* Connect micro HDMI end of cable to the Intel Aero board and other end of the cable to HDMI monitor.
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc.
-* Connect power adapter and power on the Intel Aero board. At the grub menu, press enter to boot (OS will boot if no response is received within 10 seconds).
-* Intel Aero will boot to console prompt on the HDMI monitor.
+* Connect micro HDMI end of cable to the Intel Aero board and other end of the cable to HDMI monitor
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc
+* Connect power adapter and power on the Intel Aero board. At the grub menu, press enter to boot (OS will boot if no response is received within 10 seconds)
+* Intel Aero will boot to console prompt on the HDMI monitor
 
 ### via ssh:
 Hardware Prerequisite:
 * Micro-B to standard A USB cable.
 
 Procedure:
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to your Linux host machine.
-* Connect power adapter and power on the Intel Aero board.
-* Ensure networking is disabled on the host (avoids auto-managing of usb0 interface).
+* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to your Linux host machine
+* Connect power adapter and power on the Intel Aero board
+* Ensure networking is disabled on the host (avoids auto-managing of usb0 interface)
 * On Linux host, run below command to assign IP address to usb0 interface:
 
     ``sudo ifconfig usb0 192.168.7.1``
