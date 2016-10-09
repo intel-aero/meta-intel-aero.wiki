@@ -143,18 +143,18 @@ Procedure:
 
     ``ssh root@192.168.7.2``
 
-### via uart(S1):
+### via UART(S1):
 Hardware Prerequisite:
 * USB to TTL Serial Cable
 
 Procedure:
-* Following is the pin configuration of uart(s1) located on the power connector cable: Black is ground, Blue is TX and Yellow is RX. Connect the USB-TTL serial cable to your host and other end of cable(i.e TTL) to uart breakout with correct mapping of GND,TX and RX.
+* Following is the pin configuration of UART(s1) located on the power connector cable: Black is ground, Blue is TX and Yellow is RX. Connect the USB-TTL serial cable to your host and other end of cable(i.e TTL) to UART breakout with correct mapping of GND,TX and RX.
 * Boot to console and edit /etc/inittab file
 * Replace line 's0:12345:respawn:/bin/start_getty 115200 ttyS0' with 's1:12345:respawn:/bin/start_getty 115200 ttyS1'
 * Save and exit the file and reboot the board
-* The console logs will now be routed via uart(s1). Keep in mind, with this change the uart(s1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
+* The console logs will now be routed via UART(s1). Keep in mind, with this change the UART(s1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
 
-_Note: Following hardware re-work is needed if you wish to connect external devices **and **get console logs on uart(s1): unstuff: R8105 and R8107 and stuff: R8106 and R8108_
+_Note: Following hardware re-work is needed if you wish to connect external devices **and **get console logs on UART(s1): unstuff: R8105 and R8107 and stuff: R8106 and R8108_
 
 ## Updating the BIOS
 BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the firmware is given below.
