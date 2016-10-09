@@ -27,13 +27,14 @@ _This page provides more information on how to enable more functionality on Inte
     * SSID 'CR_AP-MAC' will no more be broadcasted and now device is able to scan and connect itself to access points that are available and visible to the board. By default, you will automatically be connected to an open network, if one is available.
     * You also can connect to a secured Access Point using, below commands:
         * Run command: wpa_cli –iwlan0 --> This opens an interactive shell to perform below stesps
-            * scan --> Scan for accessible networks 
-            * scan_res --> Show results for scan
-            * add_net --> it should return a number, here it is considered to return 1. Use appropriate number for below commands
-            * set_net 1 ssid "AP SSID" --> sets the SSID to desired access point
-            * set_net 1 psk "AP PSK" --> sets the password to desired access point
-            * enable_net 1
-            * select_net 1 --> wait for several minutes to be connected
+            * scan --> Scan for all available networks or request new BSS scan
+            * scan_res --> get latest scan results
+            * add_net --> add a network. This command returns a number i.e. network ID
+            * set_net <network ID> ssid "AP SSID" --> sets the SSID to desired access point 
+            * _If there are spaces in SSID, use BSSID instead: set_net <network ID> bssid "BSSID"_
+            * set_net <network ID> psk "AP PSK" --> sets the password to desired access point
+            * enable_net <network ID> --> enable the selected network
+            * select_net <network ID> --> wait for several minutes to be connected
             * save_config --> config will be saved to /etc/wpa_supplicant.conf so that next time board will be connected automatically. _(but beware that it overwrites /etc/wpa_supplicant.conf)_
         * quit
 
