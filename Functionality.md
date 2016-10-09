@@ -31,7 +31,7 @@ _This page provides more information on how to enable more functionality on Inte
             * scan_res --> get latest scan results
             * add_net --> add a network. This command returns a number i.e. network ID
             * set_net \<network ID> ssid "AP SSID" --> sets the SSID to desired access point 
-            * _If there are spaces in SSID, use BSSID instead: set_net \<network ID> bssid "BSSID"_
+                * _NOTE: If there are spaces in SSID, use BSSID instead: set_net \<network ID> bssid "BSSID"_. Format for BSSID is "xx:xx:xx:xx:xx:xx"
             * set_net \<network ID> psk "AP PSK" --> sets the password to desired access point
             * enable_net \<network ID> --> enable the selected network
             * select_net \<network ID> --> select a network and connect. This also disables other networks
