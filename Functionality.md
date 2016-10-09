@@ -26,7 +26,7 @@ _This page provides more information on how to enable more functionality on Inte
     * At boot Intel-Aero behaves as a access point (by default). To switch to station mode use command "./etc/init.d/autostart-supplicant.sh start"
     * SSID 'CR_AP-MAC' will no more be broadcasted and now device is able to scan and connect itself to access points that are available and visible to the board. By default, you will automatically be connected to an open network, if one is available.
     * You also can connect to a secured Access Point using, below commands:
-        * Run command: wpa_cli –iwlan0 --> This opens an interactive shell to perform below stesps
+        * Run command: wpa_cli –iwlan0 --> This opens an interactive shell to perform below steps
             * scan --> Scan for all available networks or request new BSS scan
             * scan_res --> get latest scan results
             * add_net --> add a network. This command returns a number i.e. network ID
@@ -36,6 +36,8 @@ _This page provides more information on how to enable more functionality on Inte
             * enable_net \<network ID> --> enable the selected network
             * select_net \<network ID> --> select a network and connect. This also disables other networks
             * save_config --> save the current configuration to /etc/wpa_supplicant.conf _(Beware: it overwrites /etc/wpa_supplicant.conf)_
+        * For detailed list of available wpa_cli commands run: help 
+        * For help on specific available wpa_cli commands run: help \<command name>, _for example: help scan_res_
         * quit --> exit wpa_cli
 
     * _Note: To switch back to AP mode use command "./etc/init.d/autostart-hostapd.sh start"_
