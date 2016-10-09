@@ -19,4 +19,5 @@
 * Known Limitations & Work Arounds
     * [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wifi)
     * [USB ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#usb-ssh)
+    * [UART](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#uarts1)
 * [Get Help](https://communities.intel.com/community/tech/intel-aero)
