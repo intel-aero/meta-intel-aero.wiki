@@ -30,11 +30,11 @@ _This page provides more information on how to enable more functionality on Inte
             * scan --> Scan for all available networks or request new BSS scan
             * scan_res --> get latest scan results
             * add_net --> add a network. This command returns a number i.e. network ID
-            * set_net <network ID> ssid "AP SSID" --> sets the SSID to desired access point 
-            * _If there are spaces in SSID, use BSSID instead: set_net <network ID> bssid "BSSID"_
-            * set_net <network ID> psk "AP PSK" --> sets the password to desired access point
-            * enable_net <network ID> --> enable the selected network
-            * select_net <network ID> --> select a network and connect. This also disables other networks
+            * set_net \<network ID> ssid "AP SSID" --> sets the SSID to desired access point 
+            * _If there are spaces in SSID, use BSSID instead: set_net \<network ID> bssid "BSSID"_
+            * set_net \<network ID> psk "AP PSK" --> sets the password to desired access point
+            * enable_net \<network ID> --> enable the selected network
+            * select_net \<network ID> --> select a network and connect. This also disables other networks
             * save_config --> save the current configuration to /etc/wpa_supplicant.conf _(Beware: it overwrites /etc/wpa_supplicant.conf)_
         * quit --> exit wpa_cli
 
