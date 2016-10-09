@@ -76,7 +76,7 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
 ### Flash Intel Aero Image
 Hardware Prerequisites:
 * USB Hub (Self powered)
-* USB drive with ISO image - Follow above [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) procedure 
+* USB drive with ISO image - Follow above [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer-linux) procedure 
 * Micro USB male to USB A female OTG Cable
 * HDMI Monitor
 * Micro HDMI to HDMI cable
