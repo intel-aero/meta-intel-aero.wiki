@@ -11,4 +11,8 @@ _This page has work around/tips/known issues_
 
 ### UART(s1)
 
-* Following hardware re-work is needed if there is a need to connect external device and get console logs on UART(s1): unstuff: R8105 and R8107 and stuff: R8106 and R8108
+* Following hardware re-work is needed if there is a need to connect external device and get console logs on UART(s1):
+
+    `unstuff: R8105 and R8107 `
+
+    `stuff: R8106 and R8108`
