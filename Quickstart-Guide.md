@@ -14,23 +14,45 @@ To get Yocto **krogoth** branch run the following commands
 
     git clone -b krogoth http://git.yoctoproject.org/git/poky
     cd poky; export POKYSRC=`pwd`
+    cd meta-yocto-bsp; git checkout e93596fe74927e2e2f4dd7f671994ccb9744cff8; cd $POKYSRC
 
 Add open embedded support by getting _meta-openembedded_ layer
 
     git clone -b krogoth git://git.openembedded.org/meta-openembedded
-
-Add meta-intel support by getting _meta-intel_ layer
-
-    git clone git://git.yoctoproject.org/meta-intel
-    cd meta-intel; git checkout 5326759e90180523da3617becfab4a7e21d7ebde; cd $POKYSRC
+    cd meta-openembedded/meta-networking
+    git checkout 851a064b53dca3b14dd33eaaaca9573b1a36bf0e; cd $POKYSRC
+    cd meta-openembedded/meta-python
+    git checkout 851a064b53dca3b14dd33eaaaca9573b1a36bf0e; cd $POKYSRC
 
 Add Intel Aero support by getting _meta-intel-aero_ layer
 
-    git clone -b krogoth https://github.com/intel-aero/meta-intel-aero
+    git clone https://github.com/intel-aero/meta-intel-aero
+    cd meta-intel-aero;git checkout -b krogoth v01.00.02;cd $POKYSRC
 
 Add Intel Aero Connectivity support by getting _meta-intel-aero-connectivity_ layer
 
-    git clone -b krogoth https://github.com/intel-aero/meta-intel-aero-connectivity
+    git clone https://github.com/intel-aero/meta-intel-aero-connectivity
+    cd meta-intel-aero-connectivity; git checkout -b krogoth v01.00.02;cd $POKYSRC
+
+Add meta-uav support by getting _meta-uav_ layer
+
+    git clone https://github.com/intel-aero/meta-uav.git
+    cd meta-uav; git checkout v01.00.02; cd $POKYSRC
+
+Add meta-qt4 support by getting _meta-qt4_ layer
+
+    git clone git://git.yoctoproject.org/meta-qt4.git
+    cd meta-qt4; git checkout fc9b050569e94b5176bed28b69ef28514e4e4553; cd $POKYSRC
+
+Add meta-qt5 support by getting _meta-qt5_ layer
+
+    git clone git://github.com/meta-qt5/meta-qt5.git
+    cd meta-qt5; git checkout 9aa870eecf6dc7a87678393bd55b97e21033ab48; cd $POKYSRC
+
+Add meta-intel-aero-librealsense support by getting _meta-intel-aero-librealsense_ layer
+
+    git clone https://github.com/intel-aero/meta-intel-aero-librealsense.git
+    cd meta-intel-aero-librealsense; git checkout v01.00.02; cd $POKYSRC
 
 
 ### Set environment
