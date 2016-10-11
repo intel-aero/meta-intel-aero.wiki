@@ -83,7 +83,7 @@ Copy meta-intel-aero _conf/local.conf_
 
 ### Prepare USB installer [Linux]
 
-Pre-build iso image can be [download from here](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files). Before you proceed to prepare a USB installer from pre-built image, ensure the md5sum of latest iso image is **6370ce09aae80bcc583ec5b9cd163b61**
+Pre-build iso image can be download from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files). Before you proceed to prepare a USB installer from pre-built image, ensure the md5sum of latest iso image is **6370ce09aae80bcc583ec5b9cd163b61**
 
 _**WARNING: Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!**_
 
@@ -192,8 +192,8 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 * OS is provisioned and boots to shell
 
 ### Flash Capsule
-* Download the latest [capsule-01.00.09-r0.core2_64.rpm](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)
-* Before you proceed, ensure md5sum of downloaded capsule is **77fe01870feb3c22c8c17feb4c8fbd50**. If md5sum differs, then DO NOT proceed further, as it can brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+* Latest capsule/BIOS - capsule-01.00.09-r0.core2_64.rpm can be downloaded from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)
+* Before you proceed, ensure md5sum of downloaded capsule is **77fe01870feb3c22c8c17feb4c8fbd50**. If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
 * Push the capsule to your system using ssh or a flash drive. When using a flash drive, It is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
 
   ```
