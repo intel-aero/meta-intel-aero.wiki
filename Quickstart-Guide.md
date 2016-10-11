@@ -206,6 +206,7 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 
     ```
     root@genericx86-64:~# rpm -ivh capsule-1.0-r0.core2_64.rpm
+    root@genericx86-64:~# sync
     ```
 
     In case capsule is already installed, you can remove the capsule with below command
