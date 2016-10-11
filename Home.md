@@ -1,5 +1,7 @@
 **Welcome to the meta-intel-aero wiki!**
 
+_Download pre-built images from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)_
+
 * [Intel Aero](http://www.intel.com/aero)
 * [Quickstart Guide](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide)
     * [One Time Pre-Requisites](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#one-time-pre-requisites)
