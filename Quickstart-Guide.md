@@ -193,7 +193,7 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 
 ### Flash Capsule
 * Download the latest [capsule-01.00.09-r0.core2_64.rpm](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)
-* Before you proceed, ensure md5sum of downloaded capsule is 77fe01870feb3c22c8c17feb4c8fbd50. If md5sum differs, then DO NOT proceed further, as it can brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+* Before you proceed, ensure md5sum of downloaded capsule is **77fe01870feb3c22c8c17feb4c8fbd50**. If md5sum differs, then DO NOT proceed further, as it can brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
 * Push the capsule to your system using ssh or a flash drive. When using a flash drive, It is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
 
   ```
