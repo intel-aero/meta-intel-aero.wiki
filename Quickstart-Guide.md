@@ -185,11 +185,13 @@ _Note: [Following](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limi
 BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the firmware is given below.
 
 ### Prerequisites:
-* The Intel Aero Compute Board should already have a firmware flashed in it.
-* OS is provisioned and boots to shell.
+* The Intel Aero Compute Board should already have a firmware flashed in it
+* OS is provisioned and boots to shell
 
 ### Flash Capsule
-1. Push the capsule to your system using ssh or a flash drive. When using a flash drive, It is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
+* Download the latest [capsule-01.00.09-r0.core2_64.rpm](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)
+* Before you proceed, ensure md5sum of downloaded capsule is 77fe01870feb3c22c8c17feb4c8fbd50. If md5sum differs, then DO NOT proceed further, as it can brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+* Push the capsule to your system using ssh or a flash drive. When using a flash drive, It is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
 
   ```
   root@genericx86-64:~# mkdir temp
@@ -197,13 +199,13 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
   root@genericx86-64:~# cp ~/temp/capsule-1.0-r0.core2_64.rpm /data/
   ```
 
-2. Install rpm:
+* Install rpm:
 
     ```
     root@genericx86-64:~# rpm -ivh capsule-1.0-r0.core2_64.rpm
     ```
 
-3. Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below in the screen and console, followed by an automatic reboot with the new BIOS. 
+* Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below in the screen and console, followed by an automatic reboot with the new BIOS. 
 
   ```
   GoTo FOTA Process Begin.
