@@ -23,4 +23,5 @@ _Download pre-built images from [Intel Download Center](https://downloadcenter.i
     * [USB ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#usb-ssh)
     * [UART](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#uarts1)
     * [Cold Reboot after BIOS update](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#cold-reboot-after-bioscapsule-update)
+    * [No HDMI during OS installation](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#no-hdmi-display-during-os-installation)
 * [Get Help](https://communities.intel.com/community/tech/intel-aero)
