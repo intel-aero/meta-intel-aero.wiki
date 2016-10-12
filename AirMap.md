@@ -1,1 +1,1 @@
-_[AirMap](www.airmap.com): The low-altitude airspace management solution for unmanned aircraft._
+_[AirMap](https://www.airmap.com/): The low-altitude airspace management solution for unmanned aircraft._
