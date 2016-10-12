@@ -181,7 +181,6 @@ There are three ways to get to the console of Intel Aero compute board:
 * Save the file and reboot the board
 * The console logs will now be routed via UART(s1). Keep in mind, with this change the UART(s1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
 
-_Note: [Following](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#uarts1) hardware re-work is needed if there is a need to connect external device **and** get console logs on UART(s1)_
 
 ## Updating the BIOS
 BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the BIOS is given below.
