@@ -25,4 +25,4 @@ _Note: This issue is resolved in release v01.00.02_
 
 ### Cold Reboot after BIOS/Capsule update:
 
-* Per the [BIOS UPDATE](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-bios) procedure, the Intel Aero Compute Board reboots automatically after the completion of the BIOS update process. Currently, a **random** issue is observed where a cold reboot is required after the completion of BIOS udpate process _(i.e. look for message 'Finish FOTA Capsule Update Process')_ on the HDMI display
+* Per the [BIOS UPDATE](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-bios) procedure, the Intel Aero Compute Board reboots automatically after the completion of the BIOS update process. Currently, a **random** issue is observed where a cold reboot is required after the completion of BIOS udpate process _(Following message 'Finish FOTA Capsule Update Process' indicates completion of BIOS update process)_ on the HDMI display
