@@ -1,5 +1,5 @@
 
-_Quick start to setup development machine, get source code, build, flash and setup hardware and logging_
+_Quick start to setup development machine, get source code, build, flash and setup hardware etc._
 
 ***
 
