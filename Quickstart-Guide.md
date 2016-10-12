@@ -78,15 +78,17 @@ Copy meta-intel-aero _conf/local.conf_
 
     bitbake intel-aero-image
 
-### Prepare USB installer [Linux]
+### Prepare USB installer
 
 Pre-build iso image can be download from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files). Before you proceed to prepare a USB installer from pre-built image, ensure the md5sum of latest iso image is **6370ce09aae80bcc583ec5b9cd163b61**
+
+**For Linux**:
 
 _**WARNING: Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!**_
 
     sudo dd if=tmp/deploy/images/intel-aero/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
 
-### Prepare USB installer [Windows]
+**For Windows**:
 Use an application to write a iso image to a removable device, for example Win32 Disk Imager
 
 _**WARNING: Please verify which is the device you want to use. Otherwise you can overwrite a different storage device!!**_
