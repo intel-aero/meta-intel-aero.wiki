@@ -1,9 +1,15 @@
-### Wi-Fi
 _This page has work around/tips/known issues_
+
+***
+
+### Wi-Fi
+
 * **WIFI SSID is not being broadcasted ? Try below commands:**
     * killall NetworkManager
     * /etc/rc1.d/K20autostart-hostapd.sh stop
     * /etc/rc1.d/K20autostart-hostapd.sh start
+
+_Note: This issue is resolved in release v01.00.02_
 
 ### USB ssh
 * **Getting disconnected from usb ssh ?**
