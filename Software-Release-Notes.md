@@ -25,7 +25,6 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
 
 Fixes:
 * Removed multilib from local conf to unblock build compilation issues with meta-ros and meta-uav
-* Added support in Atom ISP to enable hardware flip in vertical/horizontal direction before an image is captured or previewed
 * Fixed auto broadcasting of SSID (Access Point Mode) by disabling network manager, unblocking auto start of host-apd at boot
 
 _Download binaries from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)_
