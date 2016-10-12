@@ -7,7 +7,7 @@ _[AirMap](https://www.airmap.com/): The low-altitude airspace management solutio
 ***
 
 * [AirMap SDK](https://www.airmap.com/intel/) has been integrated in Intel Aero Compute Board BSP Release v01.00.02
-* AirMap Services supported are:
+* AirMap Services supported:
     * Flight Status : Get up to date no fly zones and notification requirements
     * Create Flight : Send flight location and send notifications if needed
     * Telemetry : Update dynamic drone position
