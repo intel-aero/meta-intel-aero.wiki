@@ -13,7 +13,6 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
     * gdb, strace: Adds support for debug tools to aid developers in debug
     * Core build essentials: Adds support for compilers and builds tools on the target device
     * Python essentials: python-pip, python-pyserial, python-json, python-cryptography
-* Enabled kernel driver for Atom ISP
 * Enabled librealsense and included examples such as cpp-capture
 * Added spidev recipe for Intel Aero IMU SPI device support
 * FPGA Firmware: Latest JAM file enables support for Aero RTF Drone
