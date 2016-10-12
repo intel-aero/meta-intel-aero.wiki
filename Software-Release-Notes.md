@@ -4,16 +4,15 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
 ***
 ## Release Notes for v01.00.02
 
-* Features added:
+* Packages or tools added:
     * AirMap SDK
     * OpenCV package
     * PX4 packages such as pymavlink
-* Tools or packages added:
     * Drone Kit: Enables dronekit.io for PX4 use case
     * gdb, strace: Adds support for debug tools to aid developers in debug
     * Core build essentials: Adds support for compilers and builds tools on the target device
     * Python essentials: python-pip, python-pyserial, python-json, python-cryptography
-* Enabled librealsense and included examples such as cpp-capture
+    * Enabled librealsense and included examples such as cpp-capture
 * Added spidev recipe for Intel Aero IMU SPI device support
 * FPGA Firmware: Latest JAM file enables support for Aero RTF Drone
 * Enabled Watchdog functionality to trigger platform reset in case of hard hang
