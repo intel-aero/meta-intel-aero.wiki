@@ -3,9 +3,12 @@ _Quick start to setup development machine, get source code, build, flash and set
 * Ubuntu 14.04.4 LTS (Recommended) development machine
 * Tools required to compile: git, C++ Compiler (g++), makeinfo (or texinfo), gawk, chrpath
 
+***
+
 ## Intel Aero Development Environment Setup:
 Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html) to setup development machine
 
+***
 ## Yocto for Intel Aero
 
 ### Get sources
@@ -51,6 +54,7 @@ Add meta-intel-aero-librealsense support by getting _meta-intel-aero-librealsens
     git clone https://github.com/intel-aero/meta-intel-aero-librealsense.git
     cd meta-intel-aero-librealsense; git checkout v01.00.02; cd $POKYSRC
 
+***
 
 ### Set environment
 
@@ -78,6 +82,8 @@ Copy meta-intel-aero _conf/local.conf_
 
     bitbake intel-aero-image
 
+***
+
 ### Prepare USB installer
 
 Pre-build iso image can be download from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files). Before you proceed to prepare a USB installer from pre-built image, ensure the md5sum of latest iso image is **6370ce09aae80bcc583ec5b9cd163b61**
@@ -99,6 +105,7 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
 * Select the appropriate device to write to from the dropdown menu
 * Select 'write' to write raw disk image to USB disk and wait to finish
 
+***
 
 ### Flash Intel Aero Image
 **Hardware Prerequisites**:
@@ -129,6 +136,8 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
 * In the following “GRUB” menu, select ‘boot’ option to boot the Image from USB installer
 * Intel Aero will boot Linux yocto from the USB installer
 
+***
+
 ## Log into Intel Aero:
 * via HDMI: The platform will enter shell directly without need for any credentials
 * via UART:
@@ -136,6 +145,8 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
     `user: root`
 
     `password: <press enter>`
+
+***
 
 ## How to get to a console:
 There are three ways to get to the console of Intel Aero compute board:
@@ -181,6 +192,7 @@ There are three ways to get to the console of Intel Aero compute board:
 * Save the file and reboot the board
 * The console logs will now be routed via UART(s1). Keep in mind, with this change the UART(s1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
 
+***
 
 ## Updating the BIOS
 BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the BIOS is given below.
@@ -231,3 +243,4 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 
 **CAUTION**: 
 * **DO NOT** remove power from the Intel Aero board Compute Board during capsule update process. The BIOS might get corrupted and the Compute Board may not boot again. [ Read this](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery#below-symptoms-indicate-that-the-platform-is-bricked-in-other-words-does-not-boot) to confirm if the board is bricked. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
+***
