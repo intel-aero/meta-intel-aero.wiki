@@ -84,7 +84,7 @@ Pre-build iso image can be download from [Intel Download Center](https://downloa
 
 _**WARNING: Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!**_
 
-    sudo dd if=tmp/deploy/images/genericx86_64/intel-aero-image-genericx86-64.iso of=/dev/sdX bs=1M
+    sudo dd if=tmp/deploy/images/intel-aero/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
 
 ### Prepare USB installer [Windows]
 Use an application to write a iso image to a removable device, for example Win32 Disk Imager
