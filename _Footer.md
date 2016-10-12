@@ -1,1 +1,1 @@
-Intel Aero Compute Board
+Latest Software Released v01.00.02
