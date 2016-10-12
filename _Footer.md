@@ -1,1 +1,1 @@
-Latest Software Released v01.00.02
+Latest Software Released v01.00.02 on 10/11/2016
