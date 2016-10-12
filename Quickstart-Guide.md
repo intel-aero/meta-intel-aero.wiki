@@ -140,31 +140,31 @@ There are three ways to get to the console of Intel Aero compute board:
 ### via HDMI:
 Hardware Prerequisites:
 * USB Hub (Self powered)
-* Micro USB male to USB A female OTG Cable
+* USB 3.0 Micro-B male to USB Type-A female Cable, provided with Intel Aero Compute Board
 * HDMI Monitor
 * Micro HDMI to HDMI cable
 * USB Keyboard
 * USB Mouse (optional)
 
 Procedure:
-* Connect micro HDMI end of cable to the Intel Aero board and other end of the cable to HDMI monitor
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc
-* Connect power adapter and power on the Intel Aero board. At the grub menu, press enter to boot (OS will boot if no response is received within 10 seconds)
-* Intel Aero will boot to console prompt on the HDMI monitor
+* Connect micro HDMI end of cable to the Intel Aero Compute Board and other end of the cable to HDMI monitor
+* Connect USB3.0 Micro-B end of the cable to USB 3.0 OTG port of the board. Connect the other end of the cable to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc
+* Connect the wall power adapter to power-on the Intel Aero board. At the GRUB menu, press enter to boot (OS will boot if no response is received within 3 seconds)
+* Intel Aero Compute Board will boot to console prompt on the HDMI monitor. If this is first boot, it may take up to 60 seconds.
 
 ### via ssh:
 Hardware Prerequisite:
 * Micro-B to standard A USB cable.
 
 Procedure:
-* Connect micro B end of USB OTG cable to USB 3.0 OTG port of the board. Connect the other end to your Linux host machine
-* Connect power adapter and power on the Intel Aero board
+* Connect USB Micro-B end of the cable to USB 3.0 OTG port of the Intel Aero Compute Board. Connect the other end to your Linux host machine
+* Connect the wall power adapter to power-on the Intel Aero Compute Board
 * Ensure networking is disabled on the host (avoids auto-managing of usb0 interface)
 * On Linux host, run below command to assign IP address to usb0 interface:
 
     ``sudo ifconfig usb0 192.168.7.1``
 
-* Intel Aero IP for usb0 interface is 192.168.7.2. Run below command to ssh into Intel Aero board from Linux host machine:
+* Intel Aero IP for usb0 interface is 192.168.7.2. Run below command to ssh into Intel Aero Compute Board from Linux host machine:
 
     ``ssh root@192.168.7.2``
 
