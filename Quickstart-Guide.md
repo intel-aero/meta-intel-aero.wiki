@@ -184,35 +184,35 @@ _Note: [Following](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limi
 ## Updating the BIOS
 BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the BIOS is given below.
 
-### Prerequisites:
+**Prerequisites**:
 * The Intel Aero Compute Board should already have a firmware flashed in it
 * OS is provisioned and boots to shell
 
-### Flash Capsule
+**Flash Capsule**:
 * Latest capsule/BIOS - capsule-01.00.09-r0.core2_64.rpm can be downloaded from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)
 * Before you proceed, ensure md5sum of downloaded capsule is **77fe01870feb3c22c8c17feb4c8fbd50**. If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
-* Push the capsule to your system using ssh or a flash drive. When using a flash drive, It is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
+* Push the capsule to your system using ssh or a flash drive. When using a flash drive, it is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
 
   ```
-  root@genericx86-64:~# mkdir temp
-  root@genericx86-64:~# mount -t vfat /dev/sda1 ~/temp
-  root@genericx86-64:~# cp ~/temp/capsule-1.0-r0.core2_64.rpm /data/
+  root@intel-aero:~# mkdir temp
+  root@intel-aero:~# mount -t vfat /dev/sda1 ~/temp
+  root@intel-aero:~# cp ~/temp/capsule-1.0-r0.core2_64.rpm /data/
   ```
 
 * Install rpm:
 
     ```
-    root@genericx86-64:~# rpm -ivh capsule-1.0-r0.core2_64.rpm
-    root@genericx86-64:~# sync
+    root@intel-aero:~# rpm -ivh capsule-1.0-r0.core2_64.rpm
+    root@intel-aero:~# sync
     ```
 
-    In case capsule is already installed, you can remove the capsule with below command
+    In case capsule is already installed, it can be removed with below command
     ```
-    root@genericx86-64:~# rpm -e <capsule_version>
+    root@intel-aero:~# rpm -e <capsule_version>
     ```
 
 
-* Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below in the screen and console, followed by an automatic reboot with the new BIOS. 
+* Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below on the HDMI screen followed by an automatic reboot with the udpated BIOS. 
 
   ```
   GoTo FOTA Process Begin.
