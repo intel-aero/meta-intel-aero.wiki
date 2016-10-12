@@ -1,3 +1,6 @@
+
+_This page contains information debugging and recovery of Intel Aero Compute Board_
+
 ***
 
 ## Debug
