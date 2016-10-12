@@ -182,7 +182,7 @@ Procedure:
 _Note: [Following](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#uarts1) hardware re-work is needed if there is a need to connect external device **and** get console logs on UART(s1)_
 
 ## Updating the BIOS
-BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the firmware is given below.
+BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the BIOS is given below.
 
 ### Prerequisites:
 * The Intel Aero Compute Board should already have a firmware flashed in it
