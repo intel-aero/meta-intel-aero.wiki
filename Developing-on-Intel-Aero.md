@@ -1,6 +1,9 @@
 _Prior to developing on Intel-Aero, familarize yourself with yocto [project quick start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)_
-# Develop on Intel Aero
-## Example to add a layer:
+
+***
+
+## Develop on Intel Aero
+### Example to add a layer:
 Include recipe to enable librealsense 
 
 * git clone https://github.com/intel-aero/meta-intel-aero-librealsense
@@ -13,14 +16,20 @@ Test librealsense
 * Run export DISPLAY=:0
 * Run ./cpp-capture
 
-## Example to create a new recipe:
+***
+
+### Example to create a new recipe:
 * Follow [YoctoProject Guide](http://www.yoctoproject.org/docs/current/dev-manual/dev-manual.html#new-recipe-writing-a-new-recipe)
 
-## Example to create a new recipe from existing source via devtool(Reference Yocto Project):
+***
+
+### Example to create a new recipe from existing source via devtool(Reference Yocto Project):
 * [devtool](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK) is a Yocto tool that simplifies application development by generating recipes from source code, deploying resulting package and even allows building of image with that package included
 * Follow [YoctoProject Guide for creating a recipe from existing source](https://wiki.yoctoproject.org/wiki/Application_Development_with_Extensible_SDK#Creating_a_recipe_from_existing_source)
 
-## Developing an application:
+***
+
+### Developing an application:
 _This section shows how to develop a simple Hello World C application on Intel Aero board (Referred from [Yocto Project](https://www.yoctoproject.org/sites/default/files/ypdd-2016.04-san_diego_1.pdf))._ _Set up your development environment as described in [Intel Aero Development Environment Setup](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#intel-aero-development-environment-setup) section and then follow below procedure._
 * Create a directory for new application in meta-intel-aero layer:
 
