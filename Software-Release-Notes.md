@@ -8,7 +8,7 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
     * AirMap SDK
     * OpenCV package
     * PX4 packages such as pymavlink
-    * Drone Kit: Enables dronekit.io for PX4 use case
+    * Drone Kit: Enables dronekit.IO for PX4 use case
     * gdb, strace: Adds support for debug tools to aid developers in debug
     * Core build essentials: Adds support for compilers and builds tools on the target device
     * Python essentials: python-pip, python-pyserial, python-json, python-cryptography
