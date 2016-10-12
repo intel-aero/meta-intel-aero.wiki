@@ -99,7 +99,7 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
 
 
 ### Flash Intel Aero Image
-Hardware Prerequisites:
+**Hardware Prerequisites**:
 * USB Hub (Self powered)
 * USB drive with ISO image - Follow above [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer-linux) procedure 
 * Micro USB male to USB A female OTG Cable
@@ -138,7 +138,7 @@ Hardware Prerequisites:
 ## How to get to a console:
 There are three ways to get to the console of Intel Aero compute board:
 ### via HDMI:
-Hardware Prerequisites:
+**Hardware Prerequisites**:
 * USB Hub (Self powered)
 * USB 3.0 Micro-B male to USB Type-A female Cable, provided with Intel Aero Compute Board
 * HDMI Monitor
@@ -146,17 +146,17 @@ Hardware Prerequisites:
 * USB Keyboard
 * USB Mouse (optional)
 
-Procedure:
+**Procedure**:
 * Connect micro HDMI end of cable to the Intel Aero Compute Board and other end of the cable to HDMI monitor
 * Connect USB3.0 Micro-B end of the cable to USB 3.0 OTG port of the board. Connect the other end of the cable to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc
 * Connect the wall power adapter to power-on the Intel Aero board. At the GRUB menu, press enter to boot (OS will boot if no response is received within 3 seconds)
 * Intel Aero Compute Board will boot to console prompt on the HDMI monitor. If this is first boot, it may take up to 60 seconds.
 
 ### via ssh:
-Hardware Prerequisite:
+**Hardware Prerequisite**:
 * Micro-B to standard A USB cable.
 
-Procedure:
+**Procedure**:
 * Connect USB Micro-B end of the cable to USB 3.0 OTG port of the Intel Aero Compute Board. Connect the other end to your Linux host machine
 * Connect the wall power adapter to power-on the Intel Aero Compute Board
 * Ensure networking is disabled on the host (avoids auto-managing of usb0 interface)
@@ -169,10 +169,10 @@ Procedure:
     ``ssh root@192.168.7.2``
 
 ### via UART(S1):
-Hardware Prerequisite:
+**Hardware Prerequisite**:
 * USB to TTL serial cable
 
-Procedure:
+**Procedure**:
 * Following is the pin configuration of UART(s1) located on the power connector cable: Black is ground, Blue is TX and Yellow is RX. Connect the USB-TTL serial cable to your host and other end of cable(i.e TTL) to UART breakout with correct mapping of GND,TX and RX.
 * Boot to console and edit /etc/inittab file
 * Replace line 's0:12345:respawn:/bin/start_getty 115200 ttyS0' with 's1:12345:respawn:/bin/start_getty 115200 ttyS1'
