@@ -11,7 +11,7 @@ _Download pre-built images from [Intel Download Center](https://downloadcenter.i
     * [Prepare USB Installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer)
     * [Flash Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image)
     * [Get console logs](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console)
-    * [Log into Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#log-into-intel-aero)
+    * [Log into Intel Aero Board](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#log-into-intel-aero)
     * [Update BIOS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-bios)
 * [Contributing to Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Contributing-to-intel-aero)
 * [Developing on Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Developing-on-Intel-Aero)
