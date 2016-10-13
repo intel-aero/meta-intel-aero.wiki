@@ -8,6 +8,7 @@ Release Date| BSP Release Version | BIOS Version | Git Tag
 Aug-18, 2016 | v01.00.01 | v01.00.03 | v01.00.01
 Oct-11, 2016 | v01.00.02 | v01.00.09 | v01.00.02
 
+_Download pre-built images from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)_
 
 ***
 ## Release Notes for v01.00.02
