@@ -3,6 +3,7 @@
 _Download pre-built images from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files), [prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer) and [flash](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image) Intel Aero Compute Board_
 ***
 * [Intel Aero](http://www.intel.com/aero)
+* [Software Release Notes](https://github.com/intel-aero/meta-intel-aero/wiki/Software-Release-Notes)
 * [Quickstart Guide](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide)
     * [One Time Pre-Requisites](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#one-time-pre-requisites)
     * [Setup Development Environment](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#intel-aero-development-environment-setup)
@@ -25,6 +26,6 @@ _Download pre-built images from [Intel Download Center](https://downloadcenter.i
     * [Cold Reboot after BIOS update](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#cold-reboot-after-bioscapsule-update)
     * [No HDMI during OS installation](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#no-hdmi-display-during-os-installation)
 * [Developer Support](https://communities.intel.com/community/tech/intel-aero)
-* [Software Release Notes](https://github.com/intel-aero/meta-intel-aero/wiki/Software-Release-Notes)
+
 
 ***
