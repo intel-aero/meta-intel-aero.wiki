@@ -3,10 +3,10 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
 ***
 
 ## Release Software Configuration 
-Release Date| BIOS Version | Git Tag
----|--- | ---
-Aug-18, 2016 | v01.00.03 | v01.00.01
-Oct-11, 2016 | v01.00.09 | v01.00.02
+Release Date| BSP Release Version | BIOS Version | Git Tag
+---|---|---|---|
+Aug-18, 2016 | v01.00.01 | v01.00.03 | v01.00.01
+Oct-11, 2016 | v01.00.02 | v01.00.09 | v01.00.02
 
 
 ***
