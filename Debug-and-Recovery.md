@@ -70,10 +70,14 @@ $ target remote 192.168.7.2:2345
 * If splash screen for 'Intel Aero Platform for UAVs' is not observed **and**
 * If no LEDs are ON **or** the board is stuck with blue LED always ON
 
+***
+
 **How to proceed under above conditions**:
 * Reboot several times to confirm above symptoms persists
 * Confirm the Power good LED (D48) does not turn ON at all
 * [Get help](https://communities.intel.com/community/tech/intel-aero )
+
+***
 
 **How to proceed if OS is corrupted (in other words 'kernel does not fully boot')**:
 If the platform displays splash screen, however stuck or hung during the OS boot; sync to stable source code via [git tag](https://github.com/intel-aero/meta-intel-aero/tags) and [build a image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#build-intel-aero-image). Follow  [prepare a USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) instructions to [flash the OS again](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image).
