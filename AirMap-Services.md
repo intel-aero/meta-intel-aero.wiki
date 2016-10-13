@@ -13,8 +13,8 @@ _[AirMap](https://www.airmap.com/): The low-altitude airspace management solutio
     * Coverage of over 180 countries with local regulations
     * Get up to date weather updates and no-fly zones
     * Discover local flight notification requirements
-    * Flight Status : Get up to date no fly zones and notification requirements
     * Create Flight : Send flight location and send notifications if needed
+    * Flight Status : Get up to date no fly zones and notification requirements
     * Send automated flight operation notifications
     * Share flight information
     * Telemetry : Update dynamic drone position
