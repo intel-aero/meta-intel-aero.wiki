@@ -20,6 +20,7 @@ _Download pre-built images from [Intel Download Center](https://downloadcenter.i
     * [Wi-Fi AP/Station Mode](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi)
     * [FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
     * [AirMap Services](https://github.com/intel-aero/meta-intel-aero/wiki/AirMap-Services)
+    * [Hardware Media Acceleration](https://github.com/intel-aero/meta-intel-aero/wiki/Hardware-Media-Acceleration)
 * [Known Limitations & Work Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds)
     * [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wifi)
     * [USB ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#usb-ssh)
