@@ -9,7 +9,7 @@ _This page provides more information on how to enable more functionality on Inte
     * Use following command to test the connection: ping 192.168.1.2
     * Response expected from above command:
 
-        `PING 192.168.1.2 (192.168.0.2): 56 data bytes`
+        `PING 192.168.1.2 (192.168.1.2): 56 data bytes`
 
         `64 bytes from 192.168.1.2: seq=0 ttl=64 time=5.652 ms`
 
