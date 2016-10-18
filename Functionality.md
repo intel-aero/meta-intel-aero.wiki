@@ -3,8 +3,8 @@ _This page provides more information on how to enable more functionality on Inte
 
 ## AP (Access Point) Mode:
 * **Connect to the Intel-Aero board (Access Point Mode)**
-    * By default at boot, device behaves as an access point. It provides SSID CR_AP-MAC.
-    * Scan the network for SSID: CR_AP-MAC, from the endpoint device.
+    * By default at boot, device behaves as an access point. It provides SSID CR_AP-\<MAC>.
+    * Scan the network for SSID: CR_AP-\<MAC>, from the endpoint device.
     * Use WPA2 PSK: 1234567890 to connect to Intel-Aero
     * Use following command to test the connection: ping 192.168.1.2
     * Response expected from above command:
