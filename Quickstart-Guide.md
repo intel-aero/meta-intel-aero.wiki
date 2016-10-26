@@ -213,7 +213,6 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
   ```
   root@intel-aero:~# mkdir temp
   root@intel-aero:~# mount -t vfat /dev/sda1 ~/temp
-  root@intel-aero:~# cp ~/temp/capsule-1.0-r0.core2_64.rpm /data/
   ```
 
 * Install rpm:
