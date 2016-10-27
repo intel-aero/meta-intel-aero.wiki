@@ -221,6 +221,13 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
     root@intel-aero:~# rpm -ivh <capsule-file>
     root@intel-aero:~# sync
     ```
+    Below message indicates rpm being successfully installed in /boot/
+    ```
+    Preparing...                  ##################################################### [100%]
+        1. capsule                ##################################################### [100%]
+
+    Double check installation by confirming BIOSUPDATE.fv is located in /boot/
+    ```
 
     In case capsule is already installed, it can be removed with below command
     ```
