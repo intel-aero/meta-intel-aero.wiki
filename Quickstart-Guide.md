@@ -90,7 +90,7 @@ Copy meta-intel-aero _conf/local.conf_
 
 ### Prepare USB installer
 
-Download latest ISO from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files) and before you proceed, ensure md5sum of downloaded capsule is same as listed on the Download Center .If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Try downloading the images again or contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+Download latest ISO from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files) and before you proceed, ensure md5sum of downloaded ISO is same as listed on the Download Center .If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Try downloading the images again or [build you own image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#get-sources) or contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
 
 **For Linux**:
 
