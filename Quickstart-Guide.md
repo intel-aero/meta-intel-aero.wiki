@@ -90,6 +90,8 @@ Copy meta-intel-aero _conf/local.conf_
 
 ### Prepare USB installer
 
+Download latest ISO from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files) and before you proceed, ensure md5sum of downloaded capsule is same as listed on the Download Center .If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Try downloading the images again or contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+
 **For Linux**:
 
 _**WARNING: Please verify which is the path of the block device you want to modify (Replace sdX accordingly). Otherwise you can destroy your build system's hard disk!!**_
@@ -204,7 +206,7 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 * OS is provisioned and boots to shell
 
 **Flash Capsule**:
-* Download latest capsule/BIOS from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files) and before you proceed, ensure md5sum of downloaded capsule is same as listed on Download Center . If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+* Download latest capsule/BIOS from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files) and before you proceed, ensure md5sum of downloaded capsule is same as listed on Download Center . If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Try downloading the capsule again or contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
 * Push the capsule to your system using ssh or a flash drive. When using a flash drive, it is assumed that the it has a known partition file system (i.e. vfat) and that the "rpm" file has been copied into the root folder of the flash drive. The USB flash drive has to be connected to the Intel Aero Compute Board through a hub and pushed in as follows:_
 
   ```
