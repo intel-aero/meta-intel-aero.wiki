@@ -8,6 +8,7 @@ _Download pre-built images from [Intel Download Center](https://downloadcenter.i
     * [One Time Pre-Requisites](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#one-time-pre-requisites)
     * [Setup Development Environment](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#intel-aero-development-environment-setup)
     * [Get Source & Build](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#get-sources)
+    * [Download latest Images](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)
     * [Prepare USB Installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer)
     * [Flash Intel Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image)
     * [Log into Intel Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#log-into-intel-aero)
