@@ -26,6 +26,7 @@ Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.o
 
 Initialize build environment variables
 
+    cd poky
     export TEMPLATECONF=meta-intel-aero/conf/
     source oe-init-build-env
 
