@@ -205,10 +205,10 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 ## Updating the FPGA Firmware
 Follow below instructions to program the on board FPGA respectively
 
-### Connect to external Flight Controller:
+* Connect to external Flight Controller:
     * root@intel-aero:/# jam -aprogram /etc/aero_compute_board_only_fpga.jam
 
-### Ready to Fly Drone (RTF):
+* Ready to Fly Drone (RTF):
     * root@intel-aero:/# jam -aprogram /etc/aero_RTF_kit_fpga.jam
 
 ***
