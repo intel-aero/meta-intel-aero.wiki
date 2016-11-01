@@ -5,7 +5,7 @@ Latest Software (BIOS & OS image) BSP Released v01.00.03 on 11/01/2016
 
 * [Intel Aero](http://www.intel.com/aero)
 * [Software Release Notes](https://github.com/intel-aero/meta-intel-aero/wiki/Software-Release-Notes)
-* [Upgrade To Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Official-Release)
+* [Upgrade To Latest Software Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Official-Release)
 * [Quickstart Guide](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide)
     * [One Time Pre-Requisites](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#one-time-pre-requisites)
     * [Setup Development Environment](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#intel-aero-development-environment-setup)
