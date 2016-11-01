@@ -205,7 +205,7 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 ## Updating the FPGA Firmware
 Follow below instructions to program the on board FPGA respectively
 
-* Connect to external Flight Controller:
+* Connect [Compute board](https://software.intel.com/en-us/aero/dev-kit) to external Flight Controller:
     * root@intel-aero:/# jam -aprogram /etc/aero_compute_board_only_fpga.jam
 
 ***
