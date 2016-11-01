@@ -199,13 +199,21 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 
 **CAUTION**: 
 * **DO NOT** remove power from the Intel Aero board Compute Board during capsule update process. The BIOS might get corrupted and the Compute Board may not boot again. [ Read this](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery#below-symptoms-indicate-that-the-platform-is-bricked-in-other-words-does-not-boot) to confirm if the board is bricked. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
+
 ***
 
 ## Updating the FPGA Firmware
 Follow below instructions to program the on board FPGA respectively
 
 ### Connect to external Flight Controller:
-    * A
+    * root@intel-aero:/# jam -aprogram /etc/aero_compute_board_only_fpga.jam
 
-### Ready to Fly Drone (RTF)
-    * A
+### Ready to Fly Drone (RTF):
+    * root@intel-aero:/# jam -aprogram /etc/aero_RTF_kit_fpga.jam
+
+***
+
+## Updating the Intel PX4 Firmware for RTF
+Follow below instructions to program Intel PX4 firmware for ready to fly drone
+
+    * root@intel-aero:/# aerofc_update.sh nuttx-aerofc-v1-default.px4
