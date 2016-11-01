@@ -4,6 +4,7 @@ _Download pre-built images from [Intel Download Center](https://downloadcenter.i
 ***
 * [Intel Aero](http://www.intel.com/aero)
 * [Software Release Notes](https://github.com/intel-aero/meta-intel-aero/wiki/Software-Release-Notes)
+* [Upgrade Intel Aero To Released Software](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-Intel-Aero-To-Released-Software)
 * [Quickstart Guide](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide)
     * [One Time Pre-Requisites](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#one-time-pre-requisites)
     * [Setup Development Environment](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#intel-aero-development-environment-setup)
