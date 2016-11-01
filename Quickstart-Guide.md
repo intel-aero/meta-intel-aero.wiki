@@ -17,71 +17,19 @@ Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.o
 
 ### Get sources
 
-To get Yocto **krogoth** branch run the following commands
-
-    git clone -b krogoth http://git.yoctoproject.org/git/poky
-    cd poky; export POKYSRC=`pwd`
-    cd meta-yocto-bsp; git checkout e93596fe74927e2e2f4dd7f671994ccb9744cff8; cd $POKYSRC
-
-Add open embedded support by getting _meta-openembedded_ layer
-
-    git clone -b krogoth git://git.openembedded.org/meta-openembedded
-    cd meta-openembedded; git checkout 851a064b53dca3b14dd33eaaaca9573b1a36bf0e; cd $POKYSRC
-
-Add Intel Aero support by getting _meta-intel-aero_ layer
-
-    git clone https://github.com/intel-aero/meta-intel-aero
-    cd meta-intel-aero;git checkout -b krogoth v01.00.02;cd $POKYSRC
-
-Add Intel Aero Connectivity support by getting _meta-intel-aero-connectivity_ layer
-
-    git clone https://github.com/intel-aero/meta-intel-aero-connectivity
-    cd meta-intel-aero-connectivity; git checkout -b krogoth v01.00.02;cd $POKYSRC
-
-Add meta-uav support by getting _meta-uav_ layer
-
-    git clone https://github.com/intel-aero/meta-uav.git
-    cd meta-uav; git checkout v01.00.02; cd $POKYSRC
-
-Add meta-qt4 support by getting _meta-qt4_ layer
-
-    git clone git://git.yoctoproject.org/meta-qt4.git
-    cd meta-qt4; git checkout fc9b050569e94b5176bed28b69ef28514e4e4553; cd $POKYSRC
-
-Add meta-qt5 support by getting _meta-qt5_ layer
-
-    git clone git://github.com/meta-qt5/meta-qt5.git
-    cd meta-qt5; git checkout 9aa870eecf6dc7a87678393bd55b97e21033ab48; cd $POKYSRC
-
-Add meta-intel-aero-librealsense support by getting _meta-intel-aero-librealsense_ layer
-
-    git clone https://github.com/intel-aero/meta-intel-aero-librealsense.git
-    cd meta-intel-aero-librealsense; git checkout v01.00.02; cd $POKYSRC
+    mkdir intel_aero; cd intel_aero;
+    repo init -u https://github.com/intel-aero/intel-aero-manifest.git
+    repo sync -j4
 
 ***
-
 ### Set environment
 
 Initialize build environment variables
 
+    export TEMPLATECONF=meta-intel-aero/conf/
     source oe-init-build-env
 
-Add below layers by adding absolute path to _conf/bblayers.conf_
-
-    BBLAYERS += "${TOPDIR}/../meta-qt4"
-    BBLAYERS += "${TOPDIR}/../meta-qt5"
-    BBLAYERS += "${TOPDIR}/../meta-uav"
-    BBLAYERS += "${TOPDIR}/../meta-intel-aero"
-    BBLAYERS += "${TOPDIR}/../meta-intel-aero-connectivity"
-    BBLAYERS += "${TOPDIR}/../meta-intel-aero-librealsense"
-    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-oe"
-    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-python"
-    BBLAYERS += "${TOPDIR}/../meta-openembedded/meta-networking"
-
-Copy meta-intel-aero _conf/local.conf_
-
-    cp $POKYSRC/meta-intel-aero/conf/local.conf conf/local.conf
-
+***
 ### Build Intel Aero Image
 
     bitbake intel-aero-image
