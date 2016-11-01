@@ -12,6 +12,10 @@ Nov-01, 2016 | v01.00.03 | v01.00.11 | v01.00.03
 _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Official-Release)_
 
 ***
+## Release Notes for v01.00.03
+WIP
+
+***
 ## Release Notes for v01.00.02
 
 * Packages or tools added:
