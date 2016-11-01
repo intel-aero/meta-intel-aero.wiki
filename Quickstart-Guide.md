@@ -221,8 +221,8 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
     ```
     Below message indicates rpm being successfully installed in /boot/
     ```
-    Preparing...                  ################################################# [100%]
-        1. capsule                ################################################# [100%]
+    Preparing...                  ############################################ [100%]
+        1. capsule                ############################################ [100%]
 
     Double check installation by confirming BIOSUPDATE.fv is located in /boot/
     ```
