@@ -9,7 +9,7 @@ Aug-18, 2016 | v01.00.01 | v01.00.03 | v01.00.01
 Oct-11, 2016 | v01.00.02 | v01.00.09 | v01.00.02
 Nov-01, 2016 | v01.00.03 | v01.00.11 | v01.00.03
 
-_[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Official-Release)_
+_[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release)_
 
 ***
 ## Release Notes for v01.00.03
