@@ -16,6 +16,8 @@ Latest Software (BIOS & OS image) BSP Released v01.00.03 on 11/01/2016
     * [Log Into Intel Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#log-into-intel-aero)
     * [Get Console/Debug Logs](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console)
     * [Update BIOS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-bios)
+    * [Update FPGA Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-fpga-firmware)
+    * [Update Intel PX4 Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-intel-px4-firmware-for-rtf)
 * [Contributing to Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Contributing-to-intel-aero)
 * [Developing on Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Developing-on-Intel-Aero)
 * [Debug and Recovery](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery)
