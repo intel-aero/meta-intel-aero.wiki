@@ -10,18 +10,18 @@ _This page contains instructions on how to upgrade to official release_
 * [Update FPGA Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-fpga-firmware)
 
 ## Verify Aero is running upgraded official release:
-* Run below command on console prompt to verify BIOS version:
+* Run below command on console prompt to check BIOS version:
 
         root@intel-aero:~# dmesg | grep DMI
 
-  You are running latest official BIOS if output of above command contains string:
+  Return of version string (see below) confirms that Compute Board is updated with latest official BIOS:
 
  _`BIOS Aero-01.00.11 10/24/2016`_.
 
-* Run below command on console prompt to verify OS version:
+* Run below command on console prompt to check OS version:
 
         root@intel-aero:~# cat /proc/version
 
-  You are running latest official OS if output of above command contains string:
+  Return of version string (see below) confirms that Compute Board is updated with latest official OS:
 
  _`Fri Oct 28 17:58:08 PDT 2016`_.
