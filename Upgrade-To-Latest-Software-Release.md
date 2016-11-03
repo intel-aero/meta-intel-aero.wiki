@@ -12,7 +12,7 @@ _This page contains instructions on how to upgrade to official release_
 ## Verify Aero is running upgraded official release:
 * Run below command on console prompt to verify BIOS version:
 
-        root@intel-aero:~#dmesg | grep DMI
+        root@intel-aero:~# dmesg | grep DMI
 
   You are running latest official BIOS if output of above command contains string:
 
@@ -20,7 +20,7 @@ _This page contains instructions on how to upgrade to official release_
 
 * Run below command on console prompt to verify OS version:
 
-        root@intel-aero:~#cat /proc/version
+        root@intel-aero:~# cat /proc/version
 
   You are running latest official OS if output of above command contains string:
 
