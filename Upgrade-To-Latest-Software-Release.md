@@ -14,7 +14,7 @@ _This page contains instructions on how to upgrade to official release_
 
         root@intel-aero:~# dmesg | grep DMI
 
-  Return of version string (see below) confirms that Compute Board is updated with latest official BIOS:
+  Return of version string as shown below confirms that Compute Board is updated with latest official BIOS:
 
  _`BIOS Aero-01.00.11 10/24/2016`_.
 
@@ -22,6 +22,6 @@ _This page contains instructions on how to upgrade to official release_
 
         root@intel-aero:~# cat /proc/version
 
-  Return of version string (see below) confirms that Compute Board is updated with latest official OS:
+  Return of version string as shown below confirms that Compute Board is updated with latest official OS:
 
  _`Fri Oct 28 17:58:08 PDT 2016`_.
