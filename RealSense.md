@@ -1,7 +1,7 @@
 _This page contains examples on how to use RealSense (R200) Camera._
 
 # RealSense Examples:
-* Intel Aero SW has librealsense examples located at `/usr/share/librealsense/examples/`.
+* Intel Aero SW comes with librealsense sample examples located at `/usr/share/librealsense/examples/`.
 * These examples can be invoked as follows:
 
         /usr/share/librealsense/examples/cpp-capture
