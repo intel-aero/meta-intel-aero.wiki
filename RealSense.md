@@ -1,5 +1,17 @@
 _This page contains examples on how to use RealSense (R200) Camera._
 
+# Hardware Pre-requisites:
+* [Intel® RealSense™ camera (R200)](http://click.intel.com/intel-realsense-developer-kit-r200.html)
+* HDMI Monitor
+* Micro HDMI to HDMI cable
+
+# Setup Environment:
+* Connect the Intel® RealSense™ camera (R200) to the Intel Aero Compute board.
+* Connect Intel Aero Compute Board to HDMI monitor via Micro HDMI to HDMI cable and boot the board.
+* On the console prompt, export the Display environment variable:
+
+        export DISPLAY=:0
+
 # RealSense Examples:
 * Intel Aero SW comes with librealsense sample examples located at `/usr/share/librealsense/examples/`.
 * These examples can be invoked as follows:
