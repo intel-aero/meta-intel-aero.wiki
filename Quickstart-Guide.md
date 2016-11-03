@@ -209,7 +209,7 @@ Follow below instructions to program the on board FPGA respectively
 ### Connect [Compute board](https://software.intel.com/en-us/aero/dev-kit) to external Flight Controller:
     * root@intel-aero:~# jam -aprogram /etc/aero_compute_board_only_fpga.jam
 
-### Ready to Fly Drone (RTF):
+### Ready to Fly Drone ([RTF](https://software.intel.com/en-us/realsense/aero)):
     * root@intel-aero:~# jam -aprogram /etc/aero_RTF_kit_fpga.jam
 
 ***
