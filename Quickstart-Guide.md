@@ -214,7 +214,7 @@ Follow below instructions to program the on board FPGA respectively
 
 ***
 
-## Updating the Intel PX4 Firmware for RTF
+## Updating the Intel PX4 Firmware for Ready To Fly Drone
 Follow below instructions to program Intel PX4 firmware for ready to fly drone
 
     * root@intel-aero:/# aerofc_update.sh nuttx-aerofc-v1-default.px4
