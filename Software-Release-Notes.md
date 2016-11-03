@@ -12,8 +12,27 @@ Nov-01, 2016 | v01.00.03 | v01.00.11 | v01.00.03
 _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release)_
 
 ***
-## Release Notes for v01.00.03
-WIP
+## Release Notes for v01.00.03:
+
+Following are only applicable for [Intel Aero Compute Board](https://software.intel.com/en-us/aero/dev-kit):
+
+* MAVLINK bridge between UART and WiFi
+* Intel Aero Compute Board JAM file to connect external PX4 module
+* Packages or tools added: 
+    * Mavros: Mavlink communication node for ROS 
+    * ROS Comm package: ROS communications related packages
+* Integrated Aero Flight Controller (PX4) firmware binary as part of ISO
+* Added utility to the ISO, which enables update of Aero Flight Controller (PX4) firmware
+* Added spidev support for IMU and FPGA
+
+Following are only applicable for [Intel Ready To Fly Drone](https://software.intel.com/en-us/realsense/aero)(RTF):
+
+* RTF drone FPGA JAM with following functionality enabled:
+    * Fix GPS pins of FPGA firmware for Aero RTF kit
+    * RTF kit with external compass pins swapped
+* Implemented soft power off button support for RTF drone
+* Implemented visual notification of shutdown for Intel Aero board
+
 
 ***
 ## Release Notes for v01.00.02
