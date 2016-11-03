@@ -207,16 +207,16 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 Follow below instructions to program the on board FPGA respectively
 
 ### Connect [Compute board](https://software.intel.com/en-us/aero/dev-kit) to external Flight Controller:
-    * root@intel-aero:/# jam -aprogram /etc/aero_compute_board_only_fpga.jam
+    * root@intel-aero:~# jam -aprogram /etc/aero_compute_board_only_fpga.jam
 
 ### Ready to Fly Drone (RTF):
-    * root@intel-aero:/# jam -aprogram /etc/aero_RTF_kit_fpga.jam
+    * root@intel-aero:~# jam -aprogram /etc/aero_RTF_kit_fpga.jam
 
 ***
 
 ## Updating the Intel PX4 Firmware for Ready To Fly Drone
 Follow below instructions to program Intel PX4 firmware for ready to fly drone
 
-    * root@intel-aero:/# aerofc_update.sh nuttx-aerofc-v1-default.px4
+    * root@intel-aero:~# aerofc_update.sh nuttx-aerofc-v1-default.px4
 
 ***
