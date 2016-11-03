@@ -14,7 +14,7 @@ _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wik
 ***
 ## Release Notes for v01.00.03:
 
-Following are only applicable for [Intel Aero Compute Board](https://software.intel.com/en-us/aero/dev-kit):
+Following is only applicable for [Intel Aero Compute Board](https://software.intel.com/en-us/aero/dev-kit):
 
 * Implemented MavLink bridge between UART and WiFi
 * Integrated Intel Aero Compute Board JAM file to connect external PX4 module
@@ -25,7 +25,7 @@ Following are only applicable for [Intel Aero Compute Board](https://software.in
 * Added utility to the ISO, which enables update of Aero Flight Controller (PX4) firmware
 * Added spidev support for IMU and FPGA
 
-Following are only applicable for [Intel Ready To Fly Drone](https://software.intel.com/en-us/realsense/aero)(RTF):
+Following is only applicable for [Intel Ready To Fly Drone](https://software.intel.com/en-us/realsense/aero)(RTF):
 
 * Integrated RTF drone FPGA JAM file with following functionality:
     * GPS
