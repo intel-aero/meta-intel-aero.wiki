@@ -12,18 +12,6 @@ _This page contains steps to test hardware media acceleration feature._
 
         export DISPLAY=:0
 
-# Camera preview:
-* ## RGB Camera:
-    * For Full-HD preview:
-
-            gst-launch-1.0 v4l2src device=/dev/video13 ! xvimagesink
-    * For VGA preview
-
-            gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
-
-* ## Depth Camera:
-        gst-launch-1.0 v4l2src device=/dev/video11 ! xvimagesink
-
 # Capture, store, and playback:
  * For unlimited stream capture (Press CTRL-C to stop capture) and store:
 
