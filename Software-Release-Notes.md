@@ -16,8 +16,8 @@ _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wik
 
 Following are only applicable for [Intel Aero Compute Board](https://software.intel.com/en-us/aero/dev-kit):
 
-* MAVLINK bridge between UART and WiFi
-* Intel Aero Compute Board JAM file to connect external PX4 module
+* Implemented MavLink bridge between UART and WiFi
+* Integrated Intel Aero Compute Board JAM file to connect external PX4 module
 * Packages or tools added: 
     * Mavros: Mavlink communication node for ROS 
     * ROS Comm package: ROS communications related packages
@@ -27,9 +27,9 @@ Following are only applicable for [Intel Aero Compute Board](https://software.in
 
 Following are only applicable for [Intel Ready To Fly Drone](https://software.intel.com/en-us/realsense/aero)(RTF):
 
-* RTF drone FPGA JAM with following functionality enabled:
-    * Fix GPS pins of FPGA firmware for Aero RTF kit
-    * RTF kit with external compass pins swapped
+* Integrated RTF drone FPGA JAM file with following functionality:
+    * GPS
+    * External compass
 * Implemented soft power off button support for RTF drone
 * Implemented visual notification of shutdown for Intel Aero board
 
