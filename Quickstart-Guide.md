@@ -148,7 +148,7 @@ There are three ways to get to the console of Intel Aero compute board:
 ***
 
 ## Updating the BIOS
-BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distributed as “rpm” packages. The procedure to update the BIOS is given below.
+BIOS firmware updates for the Intel Aero Compute Board, called “capsules” are distributed as “rpm” packages. The procedure to update the BIOS is given below.
 
 **Prerequisites**:
 * The Intel Aero Compute Board should already have a firmware flashed in it
@@ -182,7 +182,7 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
     ```
 
 
-* Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below on the HDMI screen followed by an automatic reboot with the udpated BIOS. 
+* Reboot the Intel Aero Compute Board and you should see the BIOS update messages as below on the HDMI screen followed by an automatic reboot with the updated BIOS. 
 
   ```
   GoTo FOTA Process Begin.
@@ -199,23 +199,23 @@ BIOS Firmware updates to the Intel-Aero Board, called “capsules” are distrib
 ```
 
 **CAUTION**: 
-* **DO NOT** remove power from the Intel Aero board Compute Board during capsule update process. The BIOS might get corrupted and the Compute Board may not boot again. [ Read this](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery#below-symptoms-indicate-that-the-platform-is-bricked-in-other-words-does-not-boot) to confirm if the board is bricked. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
+* **DO NOT** remove power from the Intel Aero Compute Board during capsule update process. The BIOS might get corrupted and the Compute Board may not boot again. [ Read this](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery#below-symptoms-indicate-that-the-platform-is-bricked-in-other-words-does-not-boot) to confirm if the board is bricked. In this situation, please contact Intel via [this forum](https://communities.intel.com/community/tech/intel-aero ).
 
 ***
 
 ## Updating the FPGA Firmware
-Follow below instructions to program the on board FPGA respectively
+Follow below instructions to program the on board FPGA
 
-### Connect [Compute board](https://software.intel.com/en-us/aero/dev-kit) to external Flight Controller:
+### Connect [Compute board](https://software.intel.com/en-us/aero/dev-kit) to external flight controller:
     * root@intel-aero:~# jam -aprogram /etc/aero_compute_board_only_fpga.jam
 
-### Ready to Fly Drone ([RTF](https://software.intel.com/en-us/realsense/aero)):
+### For use with the Intel Aero Ready to Fly Drone ([RTF](https://software.intel.com/en-us/realsense/aero)):
     * root@intel-aero:~# jam -aprogram /etc/aero_RTF_kit_fpga.jam
 
 ***
 
-## Updating the Intel PX4 Firmware for Ready To Fly Drone
-Follow below instructions to program Intel PX4 firmware for ready to fly drone
+## Updating the Dronecode PX4 firmware for the Intel Aero Ready To Fly Drone
+Follow below instructions to program Dronecode PX4 autopilot firmware for the Intel Aero Ready to Fly Drone
 
     * root@intel-aero:~# aerofc_update.sh nuttx-aerofc-v1-default.px4
 
