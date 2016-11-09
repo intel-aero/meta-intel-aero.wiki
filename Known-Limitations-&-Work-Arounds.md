@@ -38,3 +38,5 @@ _Note: This issue is resolved in BSP release v01.00.02. For more information fol
 * OR permanently disable MAVLINK Bridge by deleting following files:
 
 `/etc/rc[1-5].d/S71mavlink_bridge`
+
+***
