@@ -6,20 +6,20 @@ _This page provides more information on how to enable more functionality on Inte
     * By default at boot, device behaves as an access point. It provides SSID CR_AP-\<MAC>.
     * Scan the network for SSID: CR_AP-\<MAC>, from the endpoint device.
     * Use WPA2 PSK: 1234567890 to connect to Intel-Aero
-    * Use following command to test the connection: ping 192.168.1.2
+    * Use following command on endpoint device to test the connection: ping 192.168.1.1
     * Response expected from above command:
 
-        `PING 192.168.1.2 (192.168.1.2): 56 data bytes`
+        `PING 192.168.1.1 (192.168.1.1): 56 data bytes`
 
-        `64 bytes from 192.168.1.2: seq=0 ttl=64 time=5.652 ms`
+        `64 bytes from 192.168.1.1: seq=0 ttl=64 time=5.652 ms`
 
-        `64 bytes from 192.168.1.2: seq=1 ttl=64 time=2.962 ms`
+        `64 bytes from 192.168.1.1: seq=1 ttl=64 time=2.962 ms`
 
-        `64 bytes from 192.168.1.2: seq=2 ttl=64 time=4.811 ms`
+        `64 bytes from 192.168.1.1: seq=2 ttl=64 time=4.811 ms`
 
-        `64 bytes from 192.168.1.2: seq=3 ttl=64 time=3.064 ms`
+        `64 bytes from 192.168.1.1: seq=3 ttl=64 time=3.064 ms`
 
-        `64 bytes from 192.168.1.2: seq=4 ttl=64 time=3.750 ms`
+        `64 bytes from 192.168.1.1: seq=4 ttl=64 time=3.750 ms`
 
 ## Station Mode:
 * **Connect to the Intel-Aero board (Station Mode)**
