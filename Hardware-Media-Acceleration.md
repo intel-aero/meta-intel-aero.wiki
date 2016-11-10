@@ -63,6 +63,9 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
         gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5013
 
-  _**Note**: Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your Windows host by running `ipconfig/all` on command prompt and change the above command with appropriate IP address._
+  _**Notes**_:
+
+ 1.  Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your Windows host by running `ipconfig/all` on command prompt and change the above command with appropriate IP address.
+ 2.  Above commands are for VGA (640x480) resolution at 30 FPS. Frame size and Frame rate parameters in the above commands can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
 
 
