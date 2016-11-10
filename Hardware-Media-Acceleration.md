@@ -46,7 +46,7 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
 ## Procedure:
 * Connect your Windows Host PC to Intel Aero WiFi access point as described in [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#ap-access-point-mode).
-* Make sure you have disabled any sort of firewall.
+* Make sure you have disabled any sort of firewall/VPN on your Windows Host PC.
 * Open command prompt on Windows host PC and:
 
         cd C:\gstreamer\1.0\x86\bin
