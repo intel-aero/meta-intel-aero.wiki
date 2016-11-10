@@ -42,6 +42,8 @@ _This page contains steps to test hardware media acceleration feature._
 * A Windows Host PC with WiFi
 * Install gstreamer on your windows machine by following [this link](https://gstreamer.freedesktop.org/data/pkg/windows/1.10.0/). If your Windows machine is 32 bit, use "gstreamer-1.0-x86-1.10.0.msi" and if your Windows machine is 64-bit, use "gstreamer-1.0-x86_64-1.10.0.1.msi".
 
+_**Note**: It may be possible that video stream is blocked by firewall. In that case, you may want to disable the firewall on the host PC_
+
 ## Procedure:
 * Connect your Windows Host PC to Intel Aero WiFi access point as described in [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#ap-access-point-mode).
 * Make sure you have disabled any sort of firewall.
