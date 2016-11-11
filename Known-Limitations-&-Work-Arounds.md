@@ -31,7 +31,7 @@ _Note: This issue is resolved in BSP release v01.00.02. For more information fol
 ***
 ### Disable MAVLINK Bridge:
 
-* Run below command to disable MAVLINK bridge to free up HSUART. _Note: Have to run at everyboot_
+* Run below command (at every reboot) to disable MAVLINK bridge to free up HSUART
 
 ``root@intel-aero:~# /etc/init.d/mavlink_bridge.sh stop``
 
