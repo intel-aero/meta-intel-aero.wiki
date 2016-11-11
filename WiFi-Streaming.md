@@ -19,7 +19,7 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
                 /etc/init.d/mavlink_bridge.sh restart
 
-* Make sure you have disabled any sort of firewall/VPN on your Windows Host PC.
+* Make sure you have disabled any sort of firewall/VPN on your Host PC.
 * Launch QGroundControl on Host PC. It will open into the flight path mode. You need to click on the QGC Icon to get at the configuration area as shown below:
 
    ![](https://github.com/intel-aero/images/blob/master/1.jpg)
