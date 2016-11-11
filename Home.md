@@ -22,11 +22,11 @@ Latest Official Software (BIOS & OS image) BSP Released is v01.00.03 on 11/01/20
 * [Debug and Recovery](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery)
 * Functionality
     * [Wi-Fi AP/Station Mode](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi)
+    * [WiFi Streaming](https://github.com/intel-aero/meta-intel-aero/wiki/WiFi-Streaming)
     * [FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
     * [AirMap Services](https://github.com/intel-aero/meta-intel-aero/wiki/AirMap-Services)
     * [RealSense](https://github.com/intel-aero/meta-intel-aero/wiki/RealSense)
     * [Hardware Media Acceleration](https://github.com/intel-aero/meta-intel-aero/wiki/Hardware-Media-Acceleration)
-    * [WiFi Streaming](https://github.com/intel-aero/meta-intel-aero/wiki/WiFi-Streaming)
 * [Known Limitations & Work Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds)
 * [Developer Support](https://communities.intel.com/community/tech/intel-aero)
 
