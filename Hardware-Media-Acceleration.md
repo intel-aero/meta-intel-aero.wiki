@@ -38,34 +38,4 @@ _This page contains steps to test hardware media acceleration feature._
         gst-launch-1.0 filesrc location=encoded_video.mp4 ! qtdemux ! vaapidecode ! fpsdisplaysink
 
 # WiFi streaming:
-## Pre-requisites:
-* A Windows Host PC with WiFi
-* Install gstreamer on your windows machine by following [this link](https://gstreamer.freedesktop.org/data/pkg/windows/1.10.0/). If your Windows machine is 32 bit, use "gstreamer-1.0-x86-1.10.0.msi" and if your Windows machine is 64-bit, use "gstreamer-1.0-x86_64-1.10.0.1.msi".
-
-_**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
-
-## Procedure:
-* Connect your Windows Host PC to Intel Aero WiFi access point as described in [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#ap-access-point-mode).
-* Make sure you have disabled any sort of firewall/VPN on your Windows Host PC.
-* Open command prompt on Windows host PC and:
-
-        cd C:\gstreamer\1.0\x86\bin
-
-  or
-
-      cd C:\gstreamer\1.0\x86_64\bin
-
-* Launch gstreamer on Windows host PC first:
-
-        gst-launch-1.0.exe -e udpsrc port=5013 caps = "application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)H264, a-framerate=(string)30.000000, a-framesize=(string)640-480" ! rtph264depay ! avdec_h264 ! autovideosink
-
-* Then launch gstreamer on Intel Aero:
-
-        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5013
-
-  _**Notes**_:
-
- 1.  Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your Windows host by running `ipconfig/all` on command prompt and change the above command with appropriate IP address.
- 2.  Above commands are for VGA (640x480) resolution at 30 FPS. Frame size and Frame rate parameters in the above commands can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
-
-
+  For WiFi streaming use case, please follow [this link](https://github.com/intel-aero/meta-intel-aero/wiki/WiFi-Streaming).
