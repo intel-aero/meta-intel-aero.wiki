@@ -26,7 +26,7 @@ _Note: This issue is resolved in BSP release v01.00.02. For more information fol
 ***
 ### No HDMI display during OS installation:
 
-* Intermittent issue with loss of HDMI display is observed during OS installation. Due to this issue, several attempts may be required to successfully flash the board.
+* Intermittent issue with loss of HDMI display is observed during OS installation. Due to this issue, several attempts may be required to successfully flash the board
 
 ***
 ### Disable MAVLINK Bridge:
