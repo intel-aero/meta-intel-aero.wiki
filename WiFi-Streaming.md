@@ -9,7 +9,7 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
 ## Procedure:
 * Connect your Host PC to Intel Aero WiFi access point as described in [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#ap-access-point-mode).
-* Verify the IP address assigned by Intel Aero to your host PC is `192.168.1.2`. If not, then follow these sub-steps (otherwise proceed further):
+* Verify that the IP address assigned by Intel Aero to your host PC is `192.168.1.2`. If not, then follow these sub-steps (otherwise proceed further):
       * ssh on to Intel Aero (192.168.1.1) using username ‘root’.
       * Open `/etc/init.d/mavlink_bridge.sh` file using vi and look for below line:
 
