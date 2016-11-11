@@ -45,6 +45,10 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
  1.  Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your host PC and change the above command with appropriate IP address.
  2.  Above commands are for VGA (640x480) resolution at 30 FPS. Frame size and Frame rate parameters in the above commands can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
 
+* Once you launch gstreamer command on Intel Aero, go back to flight path mode (as shown in the image below) and you will start seeing video stream at the bottom left corner.
+
+   ![](https://github.com/intel-aero/images/blob/master/5.JPG)
+
 # WiFi streaming using Gstreamer:
 ## Pre-requisites:
 * A Windows Host PC with WiFi
