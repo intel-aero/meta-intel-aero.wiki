@@ -15,7 +15,7 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
                 mavlink_bridge.py 192.168.1.2 &
       * Change the IP address 192.168.1.2 in the above line to the IP address that has been assigned to your Host PC.
-      * Restart `mavlink_bridge.sh`:
+      * Restart `mavlink_bridge.sh` using below command on Intel Aero console:
 
                 /etc/init.d/mavlink_bridge.sh restart
 
