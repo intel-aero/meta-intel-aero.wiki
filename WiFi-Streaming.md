@@ -38,7 +38,7 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
 * Then ssh on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero:
 
-        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5600
+        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5600
 
  _**Notes**_:
 
