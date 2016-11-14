@@ -1,5 +1,11 @@
 _This page has work around/tips/known issues_
 
+* [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wi-fi)
+* [USB-ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#usb-ssh)
+* [Cold Reboot after BIOS Update](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#cold-reboot-after-bioscapsule-update)
+* [No HDMI display](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#no-hdmi-display-during-os-installation)
+* [Disbale MavLink](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#disable-mavlink-bridge)
+
 ***
 
 ### Wi-Fi
