@@ -97,6 +97,9 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
 
 ## Log into Intel Aero:
 * via HDMI: The platform will enter shell directly without need for any credentials
+
+    `sh-4.3#`
+
 * via UART:
 
     `user: root`
@@ -121,6 +124,9 @@ There are three ways to get to the console of Intel Aero compute board:
 * Connect USB3.0 Micro-B end of the cable to USB 3.0 OTG port of the board. Connect the other end of the cable to the USB hub or USB Keyboard. If you use USB Hub (make sure USB hub is powered), you can connect multiple devices to the Intel Aero board such as USB mouse, USB flash drive, etc
 * Connect the wall power adapter to power-on the Intel Aero board. At the GRUB menu, press enter to boot (OS will boot if no response is received within 3 seconds)
 * Intel Aero Compute Board will boot to console prompt on the HDMI monitor. If this is first boot, it may take up to 60 seconds.
+* Below is the sample prompt
+
+    `sh-4.3#`
 
 ### via ssh:
 **Hardware Prerequisite**:
@@ -148,6 +154,9 @@ There are three ways to get to the console of Intel Aero compute board:
 * Replace line 's0:12345:respawn:/bin/start_getty 115200 ttyS0' with 's1:12345:respawn:/bin/start_getty 115200 ttyS1'
 * Save the file and reboot the board
 * The console logs will now be routed via UART(s1). Keep in mind, with this change the UART(s1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
+* Below is prompt on UART:
+
+    `root@intel-aero:~#`
 
 ***
 
