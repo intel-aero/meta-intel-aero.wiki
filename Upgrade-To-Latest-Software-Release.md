@@ -4,12 +4,16 @@ _This page contains instructions on how to upgrade to official release_
 
 ## Upgrade to official release:
 * Download pre-built images from [Intel Download Center](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t)
-* [Update BIOS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-bios)
+* [Update BIOS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-bios) - Check if BIOS update is needed based on [latest official release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release#verify-latest-release-version)
 * [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer)
 * [Flash OS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image) on Intel Aero Compute Board
 * [Update FPGA Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-fpga-firmware)
 
 ## Verify Latest Release Version:
+
+***
+
+### BIOS:
 * Run below command on console prompt to check BIOS version:
 
         root@intel-aero:~# dmesg | grep DMI
@@ -18,6 +22,9 @@ _This page contains instructions on how to upgrade to official release_
 
  _`BIOS Aero-01.00.11 10/24/2016`_.
 
+***
+
+### OS:
 * Run below command on console prompt to check OS version:
 
         root@intel-aero:~# cat /proc/version
@@ -25,3 +32,6 @@ _This page contains instructions on how to upgrade to official release_
   Below string confirms that Compute Board is updated with latest official OS:
 
  _`Fri Oct 28 17:58:08 PDT 2016`_.
+
+
+***
