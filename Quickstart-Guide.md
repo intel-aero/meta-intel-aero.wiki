@@ -13,7 +13,7 @@ _Quick start to setup development machine, get source code, build, flash and set
 
 ***
 
-## Intel Aero Development Environment Setup:
+## Intel Aero Development Environment Setup
 Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html) to setup development machine
 
 ***
