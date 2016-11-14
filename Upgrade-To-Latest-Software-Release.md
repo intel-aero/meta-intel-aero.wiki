@@ -9,7 +9,7 @@ _This page contains instructions on how to upgrade to official release_
 * [Flash OS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image) on Intel Aero Compute Board
 * [Update FPGA Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-fpga-firmware)
 
-## Verify Latest Release:
+## Verify Latest Release Version:
 * Run below command on console prompt to check BIOS version:
 
         root@intel-aero:~# dmesg | grep DMI
