@@ -14,7 +14,7 @@ _This page contains instructions on how to upgrade to official release_
 ***
 
 ### BIOS:
-* Run below command on console prompt to check BIOS version:
+* Run below command on console prompt to check current BIOS version:
 
         root@intel-aero:~# dmesg | grep DMI
 
@@ -25,7 +25,7 @@ _This page contains instructions on how to upgrade to official release_
 ***
 
 ### OS:
-* Run below command on console prompt to check OS version:
+* Run below command on console prompt to check current OS version:
 
         root@intel-aero:~# cat /proc/version
 
