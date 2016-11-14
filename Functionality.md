@@ -23,7 +23,10 @@ _This page provides more information on how to enable more functionality on Inte
 
 ## Station Mode:
 * **Connect to the Intel-Aero board (Station Mode)**
-    * At boot Intel-Aero behaves as a access point (by default). To switch to station mode use command "./etc/init.d/autostart-supplicant.sh start"
+    * At boot Intel-Aero behaves as a access point (by default). To switch to station mode use command:
+
+        `./etc/init.d/autostart-supplicant.sh start`
+
     * SSID 'CR_AP-\<MAC>' will no more be broadcasted and now device is able to scan and connect itself to access points that are available and visible to the board. By default, you will automatically be connected to an open network, if one is available.
     * You also can connect to a secured Access Point using, below commands:
         * Run command: wpa_cli –iwlan0 --> This opens an interactive shell to perform below steps
