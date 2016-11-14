@@ -5,7 +5,11 @@ _Quick start to setup development machine, get source code, build, flash and set
 
 ## One Time Pre-requisites 
 * Ubuntu 14.04.4 LTS (Recommended) development machine
-* Tools required to compile: git, C++ Compiler (g++), makeinfo (or texinfo), gawk, chrpath
+* Tools required to compile: git, C++ Compiler (g++), makeinfo (or texinfo), gawk, chrpath:
+
+        sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev xterm
+
+* Alternatively, you can follow below detailed Intel Aero Development Environment Setup.
 
 ***
 
