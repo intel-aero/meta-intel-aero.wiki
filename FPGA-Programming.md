@@ -1,4 +1,3 @@
-
 # MAX 10 FPGA Programming
 _References used in this page are from [Altera.com](https://www.altera.com/)_
 
@@ -8,7 +7,7 @@ Intel Aero Dev Kit has integrated a MAX10 FPGA [10M08SAM153](https://www.altera.
 * JAM STAPL player, which is provided as part of the OS Image
     
    ```
-root@genericx86-64:/# jam
+root@intel-aero:/# jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 Usage:  jam [options] <filename>
@@ -26,7 +25,7 @@ Available options:
 * Firmware converted to the JAM file format, a sample firmware is located in /etc folder.
 
     ```
-root@genericx86-64:/# ls /etc/*.jam
+root@intel-aero:/# ls /etc/*.jam
 /etc/aerofc_fpga.jam
     ```
 For FPGA Fundamentals you can refer to Altera's [online training](https://www.altera.com/support/training/curricula.html) or check out the Documentation section at the end.
@@ -49,11 +48,11 @@ It is assumed that the flash drive has a known partition file system (i.e. vfat)
 On Aero Board:
 
 ```
-Poky (Yocto Project Reference Distro) 2.1.1 genericx86-64 /dev/ttyS1
-genericx86-64 login: root
-root@genericx86-64:~# mkdir temp
-root@genericx86-64:~# mount -t vfat /dev/sda1 ~/temp
-root@genericx86-64:~# cp ~/temp/my_fpga_firmware.jam /home/root/
+Poky (Yocto Project Reference Distro) 2.1.1 intel-aero /dev/ttyS1
+intel-aero login: root
+root@intel-aero:~# mkdir temp
+root@intel-aero:~# mount -t vfat /dev/sda1 ~/temp
+root@intel-aero:~# cp ~/temp/my_fpga_firmware.jam /home/root/
 ```
 
 ## Flashing the MAX10
@@ -62,7 +61,7 @@ A sample JAM file is provided in /etc/aerofc_fpga.jam. The preferred flashing me
 JAM firmware file will provide the supported actions that can be specified by '-a'. A quick command to check available actions is:
 
 ```
-root@genericx86-64:~# grep ACTION /etc/aerofc_fpga.jam
+root@intel-aero:~# grep ACTION /etc/aerofc_fpga.jam
 ACTION __PROGRAM__ = L0, DO_BLANK_CHECK OPTIONAL, DO_VERIFY RECOMMENDED,
 ACTION __BLANKCHECK__ = L17,
 ACTION __VERIFY__ = L18,
@@ -76,7 +75,7 @@ The expected output from the actions specified through '-a' is as follows (the i
 * **PROGRAM**: This will program and verify for correctness the JAM file specified.
 
     ```
-root@genericx86-64:/etc# jam -aprogram aerofc_fpga.jam
+root@intel-aero:/etc# jam -aprogram aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
@@ -102,7 +101,7 @@ Exit code = 0... Success
     Programmed Device:
 
     ```
-root@genericx86-64:/etc# jam -ablankcheck aerofc_fpga.jam
+root@intel-aero:/etc# jam -ablankcheck aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
@@ -115,7 +114,7 @@ Exit code = 9... Device is not blank
     Blank Device:
 
     ```
-root@genericx86-64:/etc# jam -ablankcheck aerofc_fpga.jam
+root@intel-aero:/etc# jam -ablankcheck aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
@@ -132,7 +131,7 @@ Exit code = 0... Success
 * **VERIFY**: This will ensure that the contents as interpreted by the JAM player where successfully flashed into the FPGA.
 
     ```
-root@genericx86-64:/etc# jam -averify aerofc_fpga.jam
+root@intel-aero:/etc# jam -averify aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
@@ -149,7 +148,7 @@ Exit code = 0... Success
 * **ERASE**:
 
     ```
-root@genericx86-64:/etc# jam -aerase aerofc_fpga.jam
+root@intel-aero:/etc# jam -aerase aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
@@ -162,7 +161,7 @@ Exit code = 0... Success
 * **READ_USERCODE**: When enabled in the jam file , it programs a user defined code that can be used for tracking purposes or version control, if not used the application will return 'FFFFFFFF'.
 
     ```
-root@genericx86-64:/etc# jam -aread_usercode aerofc_fpga.jam
+root@intel-aero:/etc# jam -aread_usercode aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
@@ -174,7 +173,7 @@ Exit code = 0... Success
 * **CHECK_IDCODE**: returns the 32-bit ID code register from the FPGA.
 
     ```
-root@genericx86-64:/etc# jam -acheck_idcode aerofc_fpga.jam
+root@intel-aero:/etc# jam -acheck_idcode aerofc_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
 
