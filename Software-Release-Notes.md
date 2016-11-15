@@ -5,9 +5,13 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
 ## BSP Build Components 
 Release Date| BSP Release Version | BIOS Version | OS Version (Git Tag)
 ---|---|---|---|
-Aug-18, 2016 | v01.00.01 | v01.00.03 | v01.00.01
-Oct-11, 2016 | v01.00.02 | v01.00.09 | v01.00.02
-Nov-01, 2016 | v01.00.03 | v01.00.11 | v01.00.03
+Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01
+Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02
+Nov-01, 2016 | v01.00.03 | 01.00.11 | v01.00.03
+
+Corresponding files from Download Center:
+* BIOS Binary/Capsule: capsule-_\<BIOS Version>_\-r0.core2_64.rpm
+* OS Image : intel-aero-image-intel-aero-_\<OS Version>_\.iso
 
 _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release)_
 
