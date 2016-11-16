@@ -1,0 +1,70 @@
+Intel Aero compute board has LEDs that can be controlled via GPIO Sysfs interface.
+
+# Tricolor LED:
+This LED is located on the top view of [Aero compute board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). It can be configured as:
+
+## Red
+The GPIO number for red LED is **437**. You can use below commands on Intel Aero console to turn this LED on:
+
+    echo 437 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio437/direction
+    echo 1 > /sys/class/gpio/gpio437/value
+
+To turn it off:
+
+    echo 0 > /sys/class/gpio/gpio437/value
+    echo 437 > /sys/class/gpio/unexport
+
+## Green
+The GPIO number for green LED is **341**. You can use below commands on Intel Aero console to turn this LED on:
+
+    echo 341 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio341/direction
+    echo 1 > /sys/class/gpio/gpio341/value
+
+To turn it off:
+
+    echo 0 > /sys/class/gpio/gpio341/value
+    echo 341 > /sys/class/gpio/unexport
+
+## Blue
+The GPIO number for blue LED is **347**. You can use below commands on Intel Aero console to turn this LED on:
+
+    echo 347 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio347/direction
+    echo 1 > /sys/class/gpio/gpio347/value
+
+To turn it off:
+
+    echo 0 > /sys/class/gpio/gpio347/value
+    echo 347 > /sys/class/gpio/unexport
+
+# Orange LED:
+This LED is located on the bottom view of [Aero compute board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). 
+
+The GPIO number for orange LED is **507**. You can use below commands on Intel Aero console to turn this LED on:
+
+    echo 507 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio507/direction
+    echo 1 > /sys/class/gpio/gpio507/value
+
+To turn it off:
+
+    echo 0 > /sys/class/gpio/gpio507/value
+    echo 507 > /sys/class/gpio/unexport
+
+# Sample script to toggle the LEDs:
+
+    #!/bin/sh
+
+    gpios="437 397 403 507"
+
+    for i in $gpios; do
+      echo $i > /sys/class/gpio/export
+      echo out > /sys/class/gpio/gpio$i/direction
+      echo 1 > /sys/class/gpio/gpio$i/value
+      sleep 1
+      echo 0 > /sys/class/gpio/gpio$i/value
+      sleep 1
+      echo $i > /sys/class/gpio/unexport
+    done
