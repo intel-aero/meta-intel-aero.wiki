@@ -1,3 +1,4 @@
+
 Intel Aero compute board has LEDs that can be controlled via GPIO Sysfs interface.
 
 # Tricolor LED:
