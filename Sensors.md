@@ -1,0 +1,13 @@
+_This page contains information about sensors available on Intel Aero._
+
+# Inertial Measurement Unit (IMU) Sensor:
+Intel Aero compute board comes with [BMI 160 sensor](http://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 3 (SPI3) chip select 0 (CS0). Hence, it can be accessed via spidev as `/dev/spidev3.0`
+
+In order to create an application to use this sensor users can follow the kernel documentation to use spidev from userspace [spidev_fdx](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/spi/spidev_fdx.c?id=refs/tags/v4.4.32)
+
+# Magnetometer Sensor:
+Intel Aero compute board comes with [BMM 150 sensor](http://www.mouser.com/ds/2/783/BST-BMM150-DS001-01-786480.pdf). This sensor is connected to Atom SoC via _I2C interface_ at slave address _0x12_.
+
+# Pressure Sensor:
+Intel Aero compute board comes with [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C interface_ at slave address _0x76_.
+
