@@ -6,8 +6,16 @@ Intel Aero compute board comes with [BMI 160 sensor](http://www.mouser.com/ds/2/
 In order to create an application to use this sensor users can follow the kernel documentation to use spidev from userspace [spidev_fdx](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/spi/spidev_fdx.c?id=refs/tags/v4.4.32)
 
 # Magnetometer Sensor:
-Intel Aero compute board comes with [BMM 150 sensor](http://www.mouser.com/ds/2/783/BST-BMM150-DS001-01-786480.pdf). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x12_.
+Intel Aero compute board comes with [BMM 150 sensor](http://www.mouser.com/ds/2/783/BST-BMM150-DS001-01-786480.pdf). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x12_. In order to communicate with this sensor, please use below linux i2c commands:
+
+    i2cdetect -y -r 2
+    i2cset -y 2 0x12 DATA-ADDRESS [VALUE] ... [MODE]
+    i2cget -y 2 0x12 [DATA-ADDRESS [MODE]]
 
 # Pressure Sensor:
-Intel Aero compute board comes with [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C2 interface_ on bus 2 at slave address _0x76_.
+Intel Aero compute board comes with [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C2 interface_ on bus 2 at slave address _0x76_. In order to communicate with this sensor, please use below linux i2c commands:
+
+    i2cset -y 2 0x76 DATA-ADDRESS [VALUE] ... [MODE]
+    i2cget -y 2 0x76 [DATA-ADDRESS [MODE]]
+
 
