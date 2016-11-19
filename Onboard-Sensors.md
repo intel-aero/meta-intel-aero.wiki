@@ -14,7 +14,17 @@ Intel Aero compute board comes with [BMI 160 sensor](http://www.mouser.com/ds/2/
         cd sample_apps
         make spi
 
-* Spi transfer app binary `spitr` will be located in folder `sample_apps/spi_tools`.
+* Sample app binary for Spi transfer `spitr` will be located in folder `sample_apps/spi_tools`.
+* An example to communicate with BMI 160 is shown below:
+
+        ./spitr -b 3 -c 0 -d 0x80 -w 2
+where,
+
+    * -b is for spi bus
+    * -c is for chip select
+    * -d is the data value
+    * -w is for number of words
+         
 
 _Note_:
 Users can also follow [linux sample program](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/spi/spidev_fdx.c?id=refs/tags/v4.4.32) showing an example on how to use spidev interface.
