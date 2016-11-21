@@ -37,14 +37,3 @@ _Note: This issue is resolved in BSP release v01.00.02. For more information fol
 * Intermittent issue with loss of HDMI display is observed during OS installation. Due to this issue, several attempts may be required to successfully flash the board
 
 ***
-### Disable MAVLINK Bridge:
-
-* Run below command (at every reboot) to disable MAVLINK bridge to free up HSUART
-
-``root@intel-aero:~# /etc/init.d/mavlink_bridge.sh stop``
-
-* OR permanently disable MAVLINK Bridge by deleting following files:
-
-`/etc/rc[1-5].d/S71mavlink_bridge`
-
-***
