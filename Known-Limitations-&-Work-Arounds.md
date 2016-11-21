@@ -2,7 +2,8 @@ _This page has work around/tips/known issues_
 
 ***
 
-* [Wi-Fi](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wi-fi)
+* [Wi-Fi SSID](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wi-fi)
+* [Wi-Fi Cold Boot](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wi-fi-cold-boot-issue)
 * [USB ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#usb-ssh)
 * [Cold Reboot after BIOS Update](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#cold-reboot-after-bioscapsule-update)
 * [No HDMI display](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#no-hdmi-display-during-os-installation)
@@ -10,7 +11,7 @@ _This page has work around/tips/known issues_
 
 ***
 
-### Wi-Fi
+### Wi-Fi SSID
 
 * **WIFI SSID is not being broadcasted ? Try below commands:**
     * killall NetworkManager
