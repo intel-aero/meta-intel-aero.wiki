@@ -44,3 +44,24 @@ _This page provides more information on how to enable more functionality on Inte
         * quit --> exit wpa_cli
 
     * _Note: To switch back to AP mode use command "./etc/init.d/autostart-hostapd.sh start"_
+
+***
+
+## Prerequisites To Connect External Flight Controller(FC):
+
+***
+###
+
+1. [Update](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#connect-compute-board-to-external-flight-controller) FPGA firmware to enable communication between HSUART and FC
+
+2. Disable MAVLINK bridge:
+
+* Run below command (at every reboot) to disable MAVLINK bridge to free up HSUART
+
+    ``root@intel-aero:~# /etc/init.d/mavlink_bridge.sh stop``
+
+* OR permanently disable MAVLINK Bridge by deleting following files:
+
+    `/etc/rc[1-5].d/S71mavlink_bridge`
+
+***
