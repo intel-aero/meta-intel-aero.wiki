@@ -20,6 +20,14 @@ _This page has work around/tips/known issues_
 _Note: This issue is resolved in BSP release v01.00.02. For more information follow [BSP Build Components](https://github.com/intel-aero/meta-intel-aero/wiki/Software-Release-Notes#bsp-build-components)_
 
 ***
+### Wi-Fi Cold-Boot Issue
+
+* **Occasionally during cold boot, network controller fails to enumerate causing WIFI to not work:**
+    * Work around for this issue is to issue warm reboot command
+    * Issue `reboot` command at the console prompt, to initiate a warm reset to the compute board
+    * Run `lspci` command at the console prompt to check if network controller has been enumerated after warm reset
+
+***
 ### USB ssh
 
 * **Getting disconnected from usb ssh ?**
