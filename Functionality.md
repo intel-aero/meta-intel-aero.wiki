@@ -64,4 +64,6 @@ _This page provides more information on how to enable more functionality on Inte
 
     `/etc/rc[1-5].d/S71mavlink_bridge`
 
+`Note: HSUART can be accessed at node /dev/ttyS1`
+
 ***
