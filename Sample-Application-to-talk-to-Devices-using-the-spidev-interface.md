@@ -8,6 +8,8 @@ Intel Aero Compute board (Aero1) has the following devices which can be accessed
 
 Aero BSP Releases contain an application **spi_xfer** under `/usr/bin/` folder on the Aero platform, which can be used at the shell command prompt as illustrated by the following example:
 
+`    # spi_xfer -b 3 -c 0 -d 0x80 -w 2`
+
 where,
 
     * -b is for spi bus
