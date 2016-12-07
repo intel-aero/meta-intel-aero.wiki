@@ -1,4 +1,4 @@
-_This page contains information about Sample Apps available on Intel Aero._
+_This page contains information about the **spi_xfer** Sample App available on Intel Aero._
 
 Intel Aero Compute board (Aero1) has the following devices which can be accessed as spidev devices from the SoC:
 
