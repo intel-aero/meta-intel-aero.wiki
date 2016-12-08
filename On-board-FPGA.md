@@ -75,8 +75,8 @@ Once the busy bit is cleared, send the I2C STOP
 
 Addr(Hex)|Addr(Dec)|Regsiter Name|Reg. Type|Bit7|Bit6|Bit5|Bit4|Bit3|Bit2|Bit1|Bit0
 ---|---|---|---|---|---|---|---|---|---|---|---
-00|00|FPGA_REV_L|R |TBD|||||||| |
-01|01|FPGA_REV_H|R |TBD|||||||| |
+00|00|FPGA_REV_L|R|TBD|||||||||
+01|01|FPGA_REV_H|R|TBD|||||||||
 02|02|ADC0_REG_L|R|D7|D6|D5|D4|D3|D2|D1|D0
 03|03|ADC0_REG_H|R|0|0|0|0|D11|D10|D9|D8
 04|04|ADC1_REG_L|R|D7|D6|D5|D4|D3|D2|D1|D0
