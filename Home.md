@@ -19,7 +19,6 @@ Latest Official Software (BIOS & OS image) BSP Released is v01.00.03 on 11/01/20
     * [Update FPGA Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-fpga-firmware)
     * [Update PX4 Firmware (only for Aero Ready to Fly Drone)](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-dronecode-px4-firmware-for-the-intel-aero-ready-to-fly-drone)
 * [Contributing to Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Contributing-to-intel-aero)
-    * [On-board FPGA](http://github.com/intel-aero/meta-intel-aero/wiki/WiFi-Streaming)
 * [Developing on Intel-Aero](https://github.com/intel-aero/meta-intel-aero/wiki/Developing-on-Intel-Aero)
 * [Debug and Recovery](https://github.com/intel-aero/meta-intel-aero/wiki/Debug-and-Recovery)
 * [Functionality](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality)
