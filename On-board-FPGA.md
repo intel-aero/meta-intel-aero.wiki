@@ -132,7 +132,8 @@ Addr(Hex)|Addr(Dec)|Regsiter Name|Reg. Type|Bit7|Bit6|Bit5|Bit4|Bit3|Bit2|Bit1|B
 34|52|PWM1_DUTY_H|RW
 35|53|PWM2_DUTY_L|RW
 36|54|PWM2_DUTY_H|RW
-37|55|PWM3_DUTY_L|RW38|56|PWM3_|DUTY_H|RW
+37|55|PWM3_DUTY_L|RW
+38|56|PWM3_DUTY_H|RW
 39|57|PWM4_DUTY_L|RW
 3A|58|PWM4_DUTY_H|RW
 3B|59|PWM5_DUTY_L|RW
@@ -150,3 +151,9 @@ Addr(Hex)|Addr(Dec)|Regsiter Name|Reg. Type|Bit7|Bit6|Bit5|Bit4|Bit3|Bit2|Bit1|B
 47|71|PWM11_DUTY_L|RW
 48|72|PWM11_DUTY_H|RW
 49|73|GPIO_REG|R/W|i/p|i/p|i/p|i/p|o/p|o/p|o/p|o/p
+
+## Limitations
+* IPs available in the FPGA Release are sample implementation and are not optimized
+* Currently the transfer rate across `spidev` interface is limited to 2 bytes at a time
+* FPGA on compute boards work reliably upto a speed of 1MHz and not more than that
+* Sample app provided will have to poll the status registers in place of interrupts
