@@ -17,15 +17,15 @@ To turn it off:
     echo 437 > /sys/class/gpio/unexport
 
 ## Green
-The GPIO number for green LED is **341**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
+The GPIO number for green LED is **397**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
 
     echo 341 > /sys/class/gpio/export
-    echo out > /sys/class/gpio/gpio341/direction
-    echo 1 > /sys/class/gpio/gpio341/value
+    echo out > /sys/class/gpio/gpio397/direction
+    echo 1 > /sys/class/gpio/gpio397/value
 
 To turn it off:
 
-    echo 0 > /sys/class/gpio/gpio341/value
+    echo 0 > /sys/class/gpio/gpio397/value
     echo 341 > /sys/class/gpio/unexport
 
 ## Blue
