@@ -3,8 +3,8 @@ _This page provides more information on how to enable more functionality on Inte
 
 ## AP (Access Point) Mode:
 * **Connect to the Intel-Aero board (Access Point Mode)**
-    * By default at boot, device behaves as an access point. It provides SSID CR_AP-\<MAC>.
-    * Scan the network for SSID: CR_AP-\<MAC>, from the endpoint device.
+    * By default at boot, device behaves as an access point. It provides SSID Aero-\<MAC>.
+    * Scan the network for SSID: Aero-\<MAC>, from the endpoint device.
     * Use WPA2 PSK: 1234567890 to connect to Intel-Aero
     * Use following command on endpoint device to test the connection: ping 192.168.1.1
     * Response expected from above command:
@@ -21,13 +21,15 @@ _This page provides more information on how to enable more functionality on Inte
 
         `64 bytes from 192.168.1.1: seq=4 ttl=64 time=3.750 ms`
 
+**_Note: For releases prior to v01.00.04 the SSID will be 'CR_AP-\<MAC>' instead of 'Aero-\<MAC>'_**
+
 ## Station Mode:
 * **Connect to the Intel-Aero board (Station Mode)**
     * At boot Intel-Aero behaves as a access point (by default). To switch to station mode use command:
 
         `./etc/init.d/autostart-supplicant.sh start`
 
-    * SSID 'CR_AP-\<MAC>' will no more be broadcasted and now device is able to scan and connect itself to access points that are available and visible to the board. By default, you will automatically be connected to an open network, if one is available.
+    * SSID 'Aero-\<MAC>' will no more be broadcasted and now device is able to scan and connect itself to access points that are available and visible to the board. By default, you will automatically be connected to an open network, if one is available.
     * You also can connect to a secured Access Point using, below commands:
         * Run command: wpa_cli –iwlan0 --> This opens an interactive shell to perform below steps
             * scan --> Scan for all available networks or request new BSS scan
@@ -54,15 +56,15 @@ _This page provides more information on how to enable more functionality on Inte
 
 1. [Update](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#connect-compute-board-to-external-flight-controller) FPGA firmware to enable communication between HSUART and FC
 
-2. Disable MAVLINK bridge:
+2. Disable MAVLINK Router:
 
-* Run below command (at every reboot) to disable MAVLINK bridge to free up HSUART
+* Run below command (at every reboot) to disable MAVLINK Router to free up HSUART
 
-    ``root@intel-aero:~# /etc/init.d/mavlink_bridge.sh stop``
+    ``root@intel-aero:~# /etc/init.d/mavlink_routerd.sh stop``
 
-* OR permanently disable MAVLINK Bridge by deleting following files:
+* OR permanently disable MAVLINK Router by deleting following files:
 
-    `/etc/rc[1-5].d/S71mavlink_bridge`
+    `/etc/rc[1-5].d/S71mavlink_routerd`
 
 `Note: HSUART can be accessed at node /dev/ttyS1`
 
