@@ -8,12 +8,25 @@ Release Date| BSP Release Version | BIOS Version | OS Version (Git Tag)
 Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01
 Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02
 Nov-01, 2016 | v01.00.03 | 01.00.11 | v01.00.03
+Dec-20, 2016 | v01.00.04 | 01.00.12 | v01.00.04
 
 Corresponding files from Download Center:
 * BIOS Binary/Capsule: capsule-_\<BIOS Version>_\-r0.core2_64.rpm
 * OS Image : intel-aero-image-intel-aero-_\<OS Version>_\.iso
 
 _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release)_
+
+***
+
+## Release Notes for v01.00.04:
+
+* Integrated AirMap SDK version 1.8
+* Added Mav-Ros communication package with MAVLink protocol
+* Added clean single source support between python version 3 & 2
+* Added LED support to indicate start and end of OS initialization
+* Enabled spidev kernel support for accessing CAN controller MCP2515 on Intel Aero board
+* Added support to get version information of BIOS, Linux Image, AirMap and FPGA
+* Replaced MAVLINK bridge with MavLink Router. It uses less CPU and enables features such as broadcasting etc.
 
 ***
 ## Release Notes for v01.00.03:
