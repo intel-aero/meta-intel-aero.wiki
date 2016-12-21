@@ -1,6 +1,6 @@
 **Welcome to the meta-intel-aero wiki!**
 ***
-Latest Official Software (BIOS & OS image) BSP Released is v01.00.03 on 11/01/2016
+Latest Official Software (BIOS & OS image) BSP Released is v01.00.04 on 12/20/2016
 ***
 
 * [Intel Aero](http://www.intel.com/aero)
