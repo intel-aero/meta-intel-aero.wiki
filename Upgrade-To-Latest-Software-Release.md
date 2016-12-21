@@ -13,7 +13,22 @@ _This page contains instructions on how to upgrade to official release_
 ## Verify Latest Release Version:
 
 ***
+###**For Release 01.00.04 and up, use following command:**
 
+        root@intel-aero:~# get_aero_version.py
+
+  Below string confirms that Compute Board is updated with latest official BSP:
+
+        BIOS_VERSION = Aero-01.00.12_Prod
+
+        OS_VERSION = v01.00.04
+
+        AIRMAP_VERSION = 1.8
+
+        FPGA_VERSION = unknown
+
+***
+### For releases prior to v01.00.04, use below commands
 ### BIOS:
 * Run below command on console prompt to check current BIOS version:
 
