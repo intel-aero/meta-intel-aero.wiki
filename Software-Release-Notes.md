@@ -24,7 +24,7 @@ Following is applicable for [Intel Aero Compute Board](https://software.intel.co
 
 
 * Integrated AirMap SDK version 1.8
-* Enabled message protocol for Mav-Ros
+* Enabled message protocol for Mavros
 * Renamed Aero SSID to Aero_\<MAC_Address\>
 * Updated LED visual indication to reflect various stages of boot process
 * Enabled spidev kernel support for accessing CAN controller on Intel Aero board
