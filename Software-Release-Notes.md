@@ -33,6 +33,7 @@ Following is applicable for [Intel Aero Compute Board](https://software.intel.co
 Following is only applicable for [Intel Ready To Fly Drone](https://software.intel.com/en-us/realsense/aero)(RTF):
 * PX4 firmware updated to enable monitoring of battery voltage
 * Replaced MAVLINK bridge with MavLink Router. It uses less CPU and enables features such as broadcasting etc.
+* Fixed: WiFi enumeration failure during during cold boot
 
 ***
 ## Release Notes for v01.00.03:
