@@ -4,20 +4,10 @@ _This page contains information about sensors available on Intel Aero._
 Intel Aero compute board includes [BMI 160 sensor](http://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 3 (SPI3) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev3.0`
 
 ## Sample app to access BMI 160:
-* Sample app to access this sensor via spidev can be cloned from [https://github.com/icpda/sample_apps](https://github.com/icpda/sample_apps).
 
-        git clone https://github.com/icpda/sample_apps.git
-
-* Copy the `sample_apps` folder on Intel Aero board via USB flash drive.
-* Change directory to sample_apps folder on Intel Aero console and compile the code:
-
-        cd sample_apps
-        make spi
-
-* Sample app binary for Spi transfer `spitr` will be located in folder `sample_apps/spi_tools`.
 * An example to communicate with BMI 160 is shown below:
 
-        ./spitr -b 3 -c 0 -d 0x80 -w 2
+        root@intel-aero~# spi_xfer -b 3 -c 0 -d 0x80 -w 2
 where,
 
     * -b is for spi bus
@@ -41,5 +31,3 @@ Intel Aero compute board includes [MS5611 pressure sensor](http://www.te.com/usa
 
     i2cset -y 2 0x76 DATA-ADDRESS [VALUE] ... [MODE]
     i2cget -y 2 0x76 [DATA-ADDRESS [MODE]]
-
-
