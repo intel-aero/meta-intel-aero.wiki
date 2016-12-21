@@ -26,14 +26,15 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
    ![](https://github.com/intel-aero/images/blob/master/4.jpg)
 
-* Then ssh on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero:
+* Then ssh on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate QGC streaming before running below command):
 
         gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5600
 
  _**Notes**_:
 
  1.  Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your host PC and change the above command with appropriate IP address.
- 2.  Above commands are for VGA (640x480) resolution at 15 FPS. Frame size and Frame rate parameters in the above commands can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
+ 2.  Above commands are for VGA (640x480) resolution at 15 FPS. Frame size and Frame rate parameters in the above commands 
+can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
 
 * Once you launch gstreamer command on Intel Aero, go back to flight path mode (as shown in the image below) and you will start seeing video stream from Intel Aero at the bottom left corner in QGroundControl window.
 
