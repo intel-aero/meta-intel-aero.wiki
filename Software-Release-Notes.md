@@ -20,6 +20,8 @@ _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wik
 
 ## Release Notes for v01.00.04:
 
+Following is applicable for [Intel Aero Compute Board](https://software.intel.com/en-us/aero/dev-kit):
+
 * Integrated AirMap SDK version 1.8
 * Renamed Aero SSID to Aero_\<MAC_Address\>
 * Added Mav-Ros communication package with MAVLink protocol
