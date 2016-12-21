@@ -28,6 +28,7 @@ _Note: This issue is resolved in BSP release v01.00.02. For more information fol
     * Issue `reboot` command at the console prompt, to initiate a warm reset to the compute board
     * Run `lspci` command at the console prompt to check if network controller has been enumerated after warm reset
 
+_Note: This issue is resolved in BSP release v01.00.04. For more information follow [BSP Build Components](https://github.com/intel-aero/meta-intel-aero/wiki/Software-Release-Notes#bsp-build-components)_
 ***
 ### USB ssh
 
