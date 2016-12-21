@@ -21,11 +21,15 @@ _[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wik
 ## Release Notes for v01.00.04:
 
 * Integrated AirMap SDK version 1.8
+* Renamed Aero SSID to Aero_\<MAC_Address\>
 * Added Mav-Ros communication package with MAVLink protocol
 * Added clean single source support between python version 3 & 2
 * Added LED support to indicate start and end of OS initialization
 * Enabled spidev kernel support for accessing CAN controller MCP2515 on Intel Aero board
 * Added support to get version information of BIOS, Linux Image, AirMap and FPGA
+
+Following is only applicable for [Intel Ready To Fly Drone](https://software.intel.com/en-us/realsense/aero)(RTF):
+* PX4 firmware updated to enable monitoring of battery voltage
 * Replaced MAVLINK bridge with MavLink Router. It uses less CPU and enables features such as broadcasting etc.
 
 ***
