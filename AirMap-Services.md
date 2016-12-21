@@ -6,7 +6,7 @@ _[AirMap](https://www.airmap.com/): The low-altitude airspace management solutio
 
 ***
 
-* [AirMap SDK](https://www.airmap.com/intel/) has been integrated in Intel Aero Compute Board BSP Release v01.00.02
+* [AirMap SDK](https://www.airmap.com/intel/) is available on Intel Aero Compute Board BSP 
 * AirMap Services supported:
     * Connect to extensive database of flight advisories
     * Access drone flight restrictions from airports, national parks, power plants, schools, and many more
