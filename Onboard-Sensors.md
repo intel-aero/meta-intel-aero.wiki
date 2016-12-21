@@ -27,7 +27,11 @@ Intel Aero compute board includes [BMM 150 sensor](http://www.mouser.com/ds/2/78
     i2cget -y 2 0x12 [DATA-ADDRESS [MODE]]
 
 ## Pressure Sensor:
-Intel Aero compute board includes [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C2 interface_ on bus 2 at slave address _0x76_. In order to communicate with this sensor, please use below linux i2c commands:
+Intel Aero compute board includes [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x76_. In order to communicate with this sensor, please use below linux i2c commands:
 
     i2cset -y 2 0x76 DATA-ADDRESS [VALUE] ... [MODE]
     i2cget -y 2 0x76 [DATA-ADDRESS [MODE]]
+
+## CAN Controller
+Intel Aero compute board includes [MCP2515 CAN controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801G.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev1.0`
+
