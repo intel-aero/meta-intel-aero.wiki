@@ -8,6 +8,7 @@ _This page contains instructions on how to upgrade to official release_
 * [Prepare USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#prepare-usb-installer)
 * [Flash OS](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image) on Intel Aero Compute Board
 * [Update FPGA Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-fpga-firmware)
+* [Update PX4 Firmware](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#updating-the-dronecode-px4-firmware-for-the-intel-aero-ready-to-fly-drone)
 
 ## Verify Latest Release Version:
 
