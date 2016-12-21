@@ -58,11 +58,11 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
       cd C:\gstreamer\1.0\x86_64\bin
 
-* Launch gstreamer on Windows host PC first:
+* Launch gstreamer on Windows host PC:
 
         gst-launch-1.0.exe -e udpsrc port=5013 caps = "application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)H264, a-framerate=(string)30.000000, a-framesize=(string)640-480" ! rtph264depay ! avdec_h264 ! autovideosink
 
-* Then Putty (ssh) on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero:
+* Then Putty (ssh) on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero [Initiate gst-launch prior to running below command):
 
         gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5013
 
