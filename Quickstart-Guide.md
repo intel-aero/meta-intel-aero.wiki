@@ -230,8 +230,10 @@ Follow below instructions to program the on board FPGA
 ***
 
 ## Updating the Dronecode PX4 firmware for the Intel Aero Ready To Fly Drone
+
 Follow below instructions to program Dronecode PX4 autopilot firmware for the Intel Aero Ready to Fly Drone
-    * root@intel-aero:~# cd /etc/px4-fw
-    * root@intel-aero:~# aerofc_update.sh nuttx-aerofc-v1-default.px4
+
+    root@intel-aero:~# cd /etc/px4-fw
+    root@intel-aero:~# aerofc_update.sh nuttx-aerofc-v1-default.px4
 
 ***
