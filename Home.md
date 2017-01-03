@@ -24,7 +24,7 @@ Latest Official Software (BIOS & OS image) BSP Released is v01.00.04 on 12/20/20
 * [Functionality](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality)
     * [Wi-Fi AP/Station Mode](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#wi-fi)
     * [Prerequisites to Connect to External Flight Controller](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#prerequisites-to-connect-external-flight-controllerfc)
-    * [WiFi Streaming (using QGroundControl)](https://github.com/intel-aero/meta-intel-aero/wiki/WiFi-Streaming)
+    * [WiFi Streaming (using QGroundControl and Gstreamer)](https://github.com/intel-aero/meta-intel-aero/wiki/WiFi-Streaming)
     * [FPGA Programming](https://github.com/intel-aero/meta-intel-aero/wiki/FPGA-Programming)
     * [AirMap Services](https://github.com/intel-aero/meta-intel-aero/wiki/AirMap-Services)
     * [RealSense](https://github.com/intel-aero/meta-intel-aero/wiki/RealSense)
