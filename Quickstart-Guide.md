@@ -223,7 +223,7 @@ Follow below instructions to program the on board FPGA
     * root@intel-aero:~# cd /etc
     * root@intel-aero:~# jam -aprogram aero_compute_board_only_fpga.jam
 
-### For use with the Intel Aero Ready to Fly Drone ([RTF](https://software.intel.com/en-us/realsense/aero)):
+### For use with the Intel Aero Ready to Fly Drone ([RTF](https://software.intel.com/en-us/aero/drone-dev-kit)):
     * root@intel-aero:~# cd /etc
     * root@intel-aero:~# jam -aprogram aero_RTF_kit_fpga.jam
 
