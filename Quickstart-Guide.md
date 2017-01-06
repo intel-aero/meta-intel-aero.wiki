@@ -109,7 +109,7 @@ _**WARNING: Please verify which is the device you want to use. Otherwise you can
 ***
 
 ## How to get to a console:
-There are three ways to get to the console of Intel Aero compute board:
+There are three ways to get to the console of Intel Aero Compute Board:
 ### via HDMI:
 **Hardware Prerequisites**:
 * USB Hub (Self powered)
@@ -219,7 +219,7 @@ BIOS firmware updates for the Intel Aero Compute Board, called “capsules” ar
 ## Updating the FPGA Firmware
 Follow below instructions to program the on board FPGA
 
-### Connect [Compute board](https://software.intel.com/en-us/aero/dev-kit) to external flight controller:
+### Connect [Compute Board](https://software.intel.com/en-us/aero/dev-kit) to external flight controller:
     * root@intel-aero:~# cd /etc
     * root@intel-aero:~# jam -aprogram aero_compute_board_only_fpga.jam
 
