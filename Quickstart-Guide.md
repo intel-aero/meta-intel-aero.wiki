@@ -43,7 +43,7 @@ Initialize build environment variables
 
 ### Prepare USB installer
 
-Download latest ISO from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files) and before you proceed, ensure md5sum of downloaded ISO is same as listed on the Download Center .If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Try downloading the images again or [build your own image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#get-sources) or contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
+Download latest ISO from [Intel Download Center](https://downloadcenter.intel.com/download/26500/UAV-installation-files-for-Intel-Aero-Platform) and before you proceed, ensure md5sum of downloaded ISO is same as listed on the Download Center .If md5sum differs, then DO NOT proceed to next step, as it may brick your board. Try downloading the images again or [build your own image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#get-sources) or contact us to [get help](https://communities.intel.com/community/tech/intel-aero)
 
 **For Linux**:
 
