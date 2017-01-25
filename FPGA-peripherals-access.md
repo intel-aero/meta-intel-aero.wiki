@@ -1,4 +1,4 @@
-This page provides ways to access and details of register map for the various IP blocks inside the FPGA found on the Aero1 platform. The peripheral controllers inside the FPGA include I2C, UART, PWM, GPIO and ADC.
+This page provides ways to access and details of register map for the various IP blocks inside the FPGA found on the Aero platform. The peripheral controllers inside the FPGA include I2C, UART, PWM, GPIO and ADC.
 
 FPGA block sits on SPI bus 1 with Chip Select 1 and is accessible using the `spidev` interface. A sample application has been provided to illustrate the communication to the FPGA over the spidev interface.
 
