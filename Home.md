@@ -32,7 +32,7 @@ Latest Official Software (BIOS & OS image) BSP Released is v01.00.04 on 12/20/20
     * [Hardware Media Acceleration](https://github.com/intel-aero/meta-intel-aero/wiki/Hardware-Media-Acceleration)
     * [LEDs](https://github.com/intel-aero/meta-intel-aero/wiki/LEDs)
     * [Onboard Sensors](https://github.com/intel-aero/meta-intel-aero/wiki/Onboard-Sensors)
-    * [SoC GPIOs](https://github.com/intel-aero/meta-intel-aero/wiki/Processor-GPIOs)
+    * [Processor GPIOs](https://github.com/intel-aero/meta-intel-aero/wiki/Processor-GPIOs)
 * [Known Limitations & Work Arounds](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds)
 * [Developer Support](https://communities.intel.com/community/tech/intel-aero)
 
