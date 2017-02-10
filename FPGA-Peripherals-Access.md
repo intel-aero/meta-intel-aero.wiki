@@ -4,6 +4,19 @@ FPGA block sits on SPI bus 1 with Chip Select 1 and is accessible using the `spi
 
 Below are some examples on modifying some of the IP blocks in the FPGA.
 
+## SPI Address / Command Byte
+
+| D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| RW | A6 | A5 | A4 | A3 | A2 | A1 | A0 |
+
+Bit[7] – Command Bit (1 - Read operation, 0 – Write Operation)
+
+Bit[6:0] -  Register Address of the SPI Internal registers.
+
+
+
+
 
 ## PWM
 
