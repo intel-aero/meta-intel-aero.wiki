@@ -1,7 +1,7 @@
-The following Aero compute board SoC GPIOs are available:
+The following Aero Compute Board Processor GPIOs are available:
 
-| SoC GPIO Name | Kernel GPIO # |
-| ------------- |:-------------:|
+| Processor GPIO Name | Kernel GPIO # |
+|:-------------:|:-------------:|
 | CPU_GPIO_01   | GPIO-486      |
 | CPU_GPIO_03   | GPIO-350      |
 | CPU_GPIO_04   | GPIO-481      |
