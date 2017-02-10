@@ -1,4 +1,4 @@
-Intel Aero compute board includes [MCP2515 CAN controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801G.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev1.0`
+The Intel Aero Compute Board includes a [MCP2515 CAN controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801G.pdf). and MCP2562 transceiver.  This sensor is connected to Atom SoC via _SPI interface_ on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev1.0`
 
 ### Sample app to access MCP2515 controller:
 
