@@ -9,6 +9,11 @@ _Quick start to setup development machine, get source code, build, flash and set
 
         sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev xterm
 
+* Install repo
+        curl http://commondatastorage.googleapis.com/git-repo-downloads/repo
+        chmod a+x repo
+        sudo mv repo /usr/bin/
+
 * For detailed Intel Aero Development Environment setup see below section
 
 ***
