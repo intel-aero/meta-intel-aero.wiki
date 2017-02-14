@@ -1,8 +1,6 @@
-This page provides ways to access and details of register map for the various IP blocks inside the FPGA found on the Aero platform. The peripheral controllers inside the FPGA include I2C, UART, PWM, GPIO and ADC.
+This page provides a sample FPGA configuration which contains example implementations of several standard electrical interfaces. These include PWM, ADC, I2C, and UART.  All are accessible via the Intel® Atom™ processor using its SPI bus.  
 
-FPGA block sits on SPI bus 1 with Chip Select 1 and is accessible using the `spidev` interface. A sample application has been provided to illustrate the communication to the FPGA over the spidev interface.
-
-Below are some examples on modifying some of the IP blocks in the FPGA.
+FPGA block sits on SPI bus 1 with Chip Select 1 and is accessible using the `spidev` interface. Below are some examples on modifying some of the IP blocks in the FPGA.
 
 ## SPI Address / Command Byte
 
