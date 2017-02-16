@@ -1,6 +1,6 @@
 _Currently, only the sample FPGA binary is available. Source files will be available soon._
 
-This page provides a sample FPGA configuration which contains example implementations of several standard electrical interfaces. These include PWM, ADC, I2C, and UART.  All are accessible via the Intel® Atom™ processor using its SPI bus.
+This page provides a [Sample FPGA Configuration](https://communities.intel.com/thread/111463) which contains example implementations of several standard electrical interfaces. These include PWM, ADC, I2C, and UART.  All are accessible via the Intel® Atom™ processor using its SPI bus.
 
 FPGA block sits on SPI bus 1 with Chip Select 1 and is accessible using the `spidev` interface. Below are some examples on modifying some of the IP blocks in the FPGA.
 
