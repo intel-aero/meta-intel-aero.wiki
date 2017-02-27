@@ -1,6 +1,6 @@
-A sample FPGA configuration is provided [here](https://communities.intel.com/thread/111463). This sample can be built using Altera Quartus Lite available [here](http://dl.altera.com/?edition=lite&platform=windows&download_manager=direct). 
+A sample FPGA configuration is available for reference [link](https://communities.intel.com/thread/111463). [Altera Quartus Lite](http://dl.altera.com/?edition=lite&platform=windows&download_manager=direct) is used to compile the project. 
 
-The sample FPGA configuration contains implementations of several standard electrical interfaces. These include PWM, ADC, I2C, and UART.  All are accessible via the Intel® Atom™ processor using its SPI bus.
+The project contains implementations of several standard electrical interfaces. These include PWM, ADC, I2C, and UART.  All are accessible via the Intel® Atom™ processor using its SPI bus.
 
 FPGA block sits on SPI bus 1 with Chip Select 1 and is accessible using the `spidev` interface. Below are some examples on modifying some of the IP blocks in the FPGA.
 
