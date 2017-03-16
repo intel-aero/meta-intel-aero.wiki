@@ -1,4 +1,4 @@
-[Sample FPGA configurations](https://github.com/intel-aero/intel-aero-fpga) is available for reference.  [Altera Quartus Lite](http://dl.altera.com/?edition=lite&platform=windows&download_manager=direct) is used to compile the project. 
+[Sample FPGA configurations](https://github.com/intel-aero/intel-aero-fpga/tree/master/aero_sample) is available for reference.  [Altera Quartus Lite](http://dl.altera.com/?edition=lite&platform=windows&download_manager=direct) is used to compile the project. 
 
 The project contains implementations of several standard electrical interfaces. These include PWM, ADC, I2C, and UART.  All are accessible via the Intel® Atom™ processor using its SPI bus.
 
