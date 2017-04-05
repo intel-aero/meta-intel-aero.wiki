@@ -148,11 +148,6 @@ On Ubuntu:
   FPGA_VERSION = unknown
   ```
 
-## Flash intel aero flight controller
-__________ TODO
-
-## Flash fpga
-__________ TODO
 
 # [Connection](#connection)
 ## Connect with ssh over Wifi AP for Intel's Yocto build
