@@ -1,3 +1,31 @@
+# [About Intel Aero](01-About-Intel-Aero)
+* Is Intel Aero right for me?
+* Aero ressources : specifications, pdfs, forums
+* OS and SW development methods
+* What’s in the box, what’s not in the box
+
+# [Initial setup](02-Initial-setup)
+* Hardware
+* Connection
+* Flashing
+
+# [First flight, IRL and simulated](03-First-flight)
+* Qgroundcontrol
+* Gazebo simulated environment
+* SITL simulated environment
+* Where to go next : programming models
+
+
+# [Autonomous drone programming in Python](04-Autonomous-drone-programming-in-Python)
+* Why Python
+* DroneKit hello world 
+* IO access
+
+# [Third party services](09-Third-party-services)
+* Airmap
+
+
+# [Temporary documentation, for reference]()
 **Welcome to the meta-intel-aero wiki!**
 ***
 Latest Official Software (BIOS & OS image) BSP Released is v01.00.04 on 12/20/2016
