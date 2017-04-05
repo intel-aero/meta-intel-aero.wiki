@@ -155,11 +155,11 @@ There are three ways to get to the console of Intel Aero Compute Board:
 * USB to TTL serial cable
 
 **Procedure**:
-* Following is the pin configuration of UART(s1) located on the power connector cable: Black is ground, Blue is TX and Yellow is RX. Connect the USB-TTL serial cable to your host and other end of cable(i.e TTL) to UART breakout with correct mapping of GND,TX and RX.
+* Following is the pin configuration of UART(ttyS1) located on the power connector cable: Black is ground, Blue is RX and Yellow is TX. Connect the USB-TTL serial cable to your host and other end of cable(i.e TTL) to UART breakout with correct mapping of GND,TX and RX.
 * Boot to console and edit /etc/inittab file
 * Replace line 's0:12345:respawn:/bin/start_getty 115200 ttyS0' with 's1:12345:respawn:/bin/start_getty 115200 ttyS1'
 * Save the file and reboot the board
-* The console logs will now be routed via UART(s1). Keep in mind, with this change the UART(s1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
+* The console logs will now be routed via UART(ttyS1). Keep in mind, with this change the UART(ttyS1) is being used for console logs and cannot be used to connect or communicate with other external devices such as flight controller etc
 * Use [following](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#log-into-intel-aero) credentials to log in onto the UART prompt:
 
     `root@intel-aero:~#`
