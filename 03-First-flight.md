@@ -172,9 +172,6 @@ in Figure 8.
 PLEASE NOTE: Once you have made any modifications to the Flight Mode settings, the default features and factory settings which are assumed in this guide will no longer apply.
 
 
-# Gazebo simulated environment - PRIVATE
-# SITL simulated environment - PRIVATE
-
 
 
 \* _Intel and the Intel logo are trademarks of Intel Corporation in the U.S. and/or other countries. Other names and brands may be claimed as the property of others. © 2017 Intel Corporation._
