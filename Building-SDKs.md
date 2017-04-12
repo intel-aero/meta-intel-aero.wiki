@@ -3,14 +3,16 @@ Yocto Project SDKs allows you to develop for a target whose OS image was also bu
 
 **The Standard SDK** provides a cross-development toolchain and libraries tailored to the contents of a specific image. You would use the Standard SDK if you want a traditional cross development toolchain experience.
 
-**The Extensible SDK** (eSDK) has tools that allow you to easily add new applications and libraries to an image, modify the source of an existing component and test changes on the target hardware. The main benefit over the standard SDK is improved team workflow due to tighter integration with the OpenEmbedded build system.
+**The Extensible SDK** (eSDK) has tools that allow you to easily add new applications and libraries to an image, modify the source of an existing component and test changes on the target hardware. The main benefit over the standard SDK is improved team workflow due to web based updates and tighter integration with the OpenEmbedded build system.
 
 We recommend that you use the Extensible SDK. This [wiki page](https://wiki.yoctoproject.org/wiki/Extensible_SDK) has links to documentation on building and using eSDKs.
 
-## Building SDKs
-SDKs are built using the same bitbake environment that is used to build the OS image.
+## Building
+SDKs are built using the same bitbake environment that is used to build the OS image. The result is a shell script installer.
 
 For the standard SDK `bitbake intel-aero-image -c populate_sdk` 
 
-And eSDK `bitbake intel-aero-image -c populate_sdk_ext`
+or for eSDK `bitbake intel-aero-image -c populate_sdk_ext`
 
+### Extensible SDK Configuration
+When building an eSDK, you have two main options **full** and **minimal**. Minimal installers are about 35GB and require network connectivity to download components on demand. Full installers are much larger (usually over 1GB and even larger, depending on complexity of the image) but fully self contained. Typically you go for a minimal installer if you are in a position to deliver web based updates. Full details on configuration can be found in this [wiki article](https://wiki.yoctoproject.org/wiki/Developer_Workflow_Improvements#Build_and_Publish_eSDK).
