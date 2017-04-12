@@ -7,7 +7,7 @@ Yocto Project SDKs allows you to develop for a target whose OS image was also bu
 
 We recommend that you use the Extensible SDK. This [wiki page](https://wiki.yoctoproject.org/wiki/Extensible_SDK) has links to documentation on building and using eSDKs.
 
-## Building
+## Building SDK Installers
 SDKs are built using the same bitbake environment that is used to build the OS image. The result is a shell script installer.
 
 For the standard SDK `bitbake intel-aero-image -c populate_sdk` 
