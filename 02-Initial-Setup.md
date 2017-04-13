@@ -3,13 +3,13 @@
 If you use the wall socket power adapter, connect the cable as described in [the first page](https://github.com/guermonprez/IntelAero1/wiki/01-About-Intel-Aero#wall-socket-power-adapter).
 If you use a LiPo battery, refer to the manual of your charger and battery to safely charge your LiPo battery. Then connect the battery to Intel Aero XT60 connector.
 
-A long press of the power button should switch on Intel aero. You'll ear a bip and see light coming from the arm LEDs.
+A short press of the power button should switch on Intel aero. You'll hear a bip and see light coming from the arm LEDs.
 
 ## Connecting cables
 Connect:
 * OTG USB cable to aero
-* USB hub to OTG cable
-* keyboard, mouse and boot key to the hub (see next chapter on how to build this key)
+* USB hub to OTG cable (optional, only needed if keyboard and USB thumb drive are used at the same time)
+* keyboard, mouse and USB thumb drive (see next chapter on how to build this key)
 * micro HDMI cable to aero
 
 ![USB-OTG and microHDMI connected](/intel-aero/Documents/raw/master/doc_photos/cables_usb-hdmi-connected_small.jpg)
@@ -17,7 +17,7 @@ Connect:
 [link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_usb-hdmi-connected.jpg)
 
 ## Plugging / Unplugging the fan
-* If you use the Intel Compute Board, there is a passive heat-sink and no fan. It is ok as long as you don't run complex codes that would cause Aero to heat and require a fan. If you do, we recommend you install a temporary fan (ex: USB powered fan) during development.
+* If you use the Intel Compute Board, there is a passive heat-sink and no fan. It is ok as long as you don't run complex code that would cause Aero to heat and require a fan. If you do, we recommend you install a temporary fan (ex: USB powered fan) during development.
 * If you use the Intel Aero Ready to Fly kit, a fan is included. If you plan to leave the drone on your desk all day and do not plan to run complex codes that would cause the board to heat, unplugging the fan may be an option. To do so, unscrew the top screws, slightly open the lid and unplug the fan connector.
 
 # [Flashing](#flashing)
@@ -27,11 +27,11 @@ Both will need to be flashed.
 
 But the Compute Board also has a FPGA, in charge of routing the IOs between the processor (SoC, System-on-Chip to be precise) and the motors plus flight controller. In certain cases, the FPGA will need to be flashed too.
 
-If you have the Intel Aero Ready To Fly kit, you have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do PX4 development or want to change some FC settings).
+If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do PX4 development or want to change some FC settings).
 
 To summarize:
 1. .rpm for the BIOS (the rpm is in fact just unpacking the UEFI file to the /boot partition, the BIOS will upgrade itself from there).
-2. .iso files for the linux operating system
+2. .iso files for the Linux operating system
 3. .jam for the FPGA, in certain cases
 4. .px4 for the Flight Controller, in certain cases
 
@@ -46,28 +46,23 @@ md5sum intel-aero-image-intel-aero.iso
 ![md5sum on linux](/intel-aero/Documents/raw/master/doc_photos/install_01_md5sum_linux.png)
 
 On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and check the "md5 hash" option:
+
+
 ![md5sum on windows](/intel-aero/Documents/raw/master/doc_photos/install_01_md5_windows.png)
-
-
-___________ where are the jam and px4 ? __________
 
 ## Choice of operating system images
 As explained in the [About Intel Aero](01-About-Intel-Aero#os-and-sw-development-methods), Intel is providing a Yocto filesystem image and supporting it.
 
 You may also want to build your own Yocto filesystem image, as Yocto Project is designed to help you build your own customized image. Be aware that this process may take hours of compilation and more than 50Gb of disk.
 
-The community may provide some documentations on how to install Ubuntu 16.04 on Aero using a bootable USB key, but it is not supported by Intel.
+The community may provide some documentation on how to install Ubuntu 16.04 on Aero using a bootable USB drive, but it is not supported by Intel.
 
 In all cases, you will end up with an *.iso file. You will then flash it on a USB key and boot Intel Aero from this key.
 
 ## Flashing the BIOS
-* Format a USB key with Fat32 and put the .rpm file on it
-* Insert the USB key in the USB hub connected to Intel Aero
-* Using a keyboard and HDMI screen on Aero, mount the USB key by typing:
+* Copy the .rpm file to the board, either via ssh or by a USB drive and install with the `rpm` command.
   ```shell
-  root@intel-aero:~# mkdir /temp
-  root@intel-aero:~# mount -t vfat /dev/sda1 /temp
-  root@intel-aero:~# rpm -ivh /temp/capsule*
+  root@intel-aero:~# rpm -ivh capsule*.rpm
   root@intel-aero:~# reboot
   ```
   It will copy some files to the /boot directory.
@@ -87,75 +82,66 @@ In all cases, you will end up with an *.iso file. You will then flash it on a US
   ```
 * Check the BIOS version:
   ```shell
-  get_aero_version.py
+  aero-get-version.py
   ```
   You should see a message like:
   ```shell
   BIOS_VERSION = Aero-01.00.12_Prod
-  OS_VERSION = v01.00.04
+  OS_VERSION = v1.2
   AIRMAP_VERSION = 1.8
-  FPGA_VERSION = unknown
+  FPGA_VERSION = 0xc0
   ```
 
 ## Creating a usb key to flash the Operating System
-On Windows:
+For Linux, Windows and MacOS you can use [Etcher](https://etcher.io/).
+* Insert the removable/USB disk to the windows machine (it will be formated)
+* Launch Etcher
+* Select the .iso file, the USB drive and click on the "Flash" button
+* Wait for the image to be written and verified
+
+There are other tools available for specific operating systems.
+
+Win32 on Windows:
 * Download and install [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
 * Insert the removable/USB disk to the windows machine (it will be formated)
 * Launch Win32 Disk Imager and select the iso file under Image file. The tool is looking for *.img files, and our image is an *.iso file. So change the extension filter, bottom right of the window.
-![win32 disk imager](/intel-aero/Documents/raw/master/doc_photos/install_02_flash_windows_filter.png)
 * Select the appropriate device to write to from the dropdown menu
 * Click 'write' to write raw disk image to USB disk and wait to finish
-![win32 disk imager](/intel-aero/Documents/raw/master/doc_photos/install_01_md5_windows.png)
 
-On Ubuntu:
+On Linux or MacOS:
 * Insert the removable/USB disk to the linux machine
 * In a terminal, type:
   ```shell
-  sudo dd if=Downloads/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1k
+  sudo dd if=/path/to/your/image/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
   ```
   Where X is the letter of your USB key (be careful not to format the USB key and not your main disk !). It may take a few minutes.
 
-## Flash Intel Aero operating system
-
-* As with the BIOS update, use a keyboard and screen
-* Just after powering on the board, type ESC to enter the BIOS menu
-![BIOS](/intel-aero/Documents/raw/master/doc_photos/install_bios_bootmanager.jpg)
-
-* Boot from USB
-![BIOS](/intel-aero/Documents/raw/master/doc_photos/install_bios_usb.jpg)
-
-* Select install
-![GRUB](/intel-aero/Documents/raw/master/doc_photos/install_yocto_grub.jpg)
-
-* You may have to press Y+enter twice during the installation process to confirm you want to overwrite the Intel Aero disk (called eMMC).
-![FLASH](/intel-aero/Documents/raw/master/doc_photos/install_yocto_question.jpg)
-
-* End of flashing, proposing to remove the USB key and reboot
-![End](/intel-aero/Documents/raw/master/doc_photos/install_yocto_end.jpg)
-
-* After reboot, you should see a terminal, fullscreen
-![Terminal](/intel-aero/Documents/raw/master/doc_photos/install_yocto_terminal.jpg)
-
-* Check the OS version:
-  ```shell
-  get_aero_version.py
-  ```
-  You should see a message like:
-  ```shell
-  BIOS_VERSION = Aero-01.00.12_Prod
-  OS_VERSION = v01.00.04
-  AIRMAP_VERSION = 1.8
-  FPGA_VERSION = unknown
-  ```
-
-
 # [Connection](#connection)
 ## Connect with ssh over Wifi AP for Intel's Yocto build
-By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>'. You can now remove the screen-keyboard from Aero and do the next steps over ssh from your laptop.
+By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>'. You can connect to it and log in via ssh. Connect your laptop to the wifi and ssh to intel-aero.local.  On windows the local name may not work, in which case you will need to ssh to the specific IP, either 192.168.8.1 (newer releases) or 192.168.1.1 (older releases).
 
-Connect your laptop to the wifi and ssh to the IP 192.168.1.1 (on Windows, use putty ssh client).
+## Flash Intel Aero Linux distribution
 
-If you have installed Ubuntu, the Wifi card should have been recognized correctly and you'll have to connect Aero to your Wifi network.
+* With Intel Aero powered and WiFi already working, plug the usb drive on it. Unlike with previous releases, starting with [v1.2](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.2) you don't need USB hub, keyboard and external monitor
+* Connect the USB drive to Intel Aero using the OTG cable
+* Connect to Intel Aero via Wi-Fi
+* Open a terminal on your computer and log in via ssh
+* In order to update versions before v1.2 you will need to run the following commands (from v1.2 going forward these will not be needed since the tools are already installed on this image):
+
+```bash
+mkdir -p /tmp/{iso,newroot}
+mount -o ro /dev/sda1 /tmp/iso
+mount -o loop,ro /tmp/iso/rootfs.img /tmp/newroot
+/tmp/newroot/usr/sbin/aero-reboot-update.py
+```
+
+The command above will verify you have a valid USB drive connected, do some sanity checks and reboot into the update image. It uses the RGB LED on Aero Compute Board and, in case of the RTF, the LEDs next to the power button to convey feedback about the update progress. The RGB LED may be difficult to see on the RTF since it's inside the case. You can look to the hole through each the FAN cable is passing in order to check the color of the RGB LED.
+
+1. Before rebooting the RGB LED will become yellow rather than the usual green: this means the board started the reboot progress and takes ~20 seconds. If the BIOS was not updated yet, the reboot command may get stuck. You can remove power and power it on again
+1. When board is rebooted the RGB LED becomes green again
+![RGB Led on RTF]()
+1. During the update process the RGB LED and the LEDs next to the power button (on RTF) will blink slowly at 1Hz. The time taken by the update process may vary, but should take around 3minutes
+1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version
 
 ## Change to Wifi client to have internet access for Intel's Yocto build
 * To switch to Wifi client mode use the command:
@@ -202,20 +188,7 @@ If you have installed Ubuntu, the Wifi card should have been recognized correctl
   ```
 
 ## Alternative: Connect with ssh over USB
-Most users will prefer the keyboard-screen method, or the ssh-wifi method.
-
-But it is also possible to use a USB cable between Aero and your PC.
-Aero will be seen as a USB device from your PC and a new network interface will appear.
-By configuring this interface with a static IP, you'll be able to ssh to Aero over USB.
-
-Example from a linux workstation (a USB network interface called "enp0s20u5" appeared after plugging the USB cable): 
-```shell
-sudo ifconfig enp0s20u5 192.168.7.1
-ssh root@192.168.7.2
-```
-You will be connected as root on "intel-aero".
-
-Note: as you are connected to aero network interface on top of your regular internet access, your PC may have problems accessing both networks in parallel (if you use Ubuntu on your workstation, disabling network manager will solve this problem). That is why the Wifi method is the preferred method.
-
+It is possible to use a USB cable between Aero and your PC.
+Aero will be seen as a USB device from your PC and a new network interface will appear. IP will be assigned to your host computer via DHCP and you can use the link local name to connect via ssh to Aero: intel-aero.local.
 
 
