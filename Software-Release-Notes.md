@@ -5,11 +5,11 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
 ## BSP Build Componentes 
 Release Date| BSP Release Version | BIOS Version | OS Version (Git Tag) | Release Notes
 ---|---|---|---|---|
-Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.01)
-Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.02)
-Nov-01, 2016 | v01.00.03 | 01.00.11 | v01.00.03 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.03)
-Dec-20, 2016 | v01.00.04 | 01.00.12 | v01.00.04 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.04)
 Apr-13, 2017 | v1.2 | 01.00.12 | v1.2 | [Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.2)
+Dec-20, 2016 | v01.00.04 | 01.00.12 | v01.00.04 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.04)
+Nov-01, 2016 | v01.00.03 | 01.00.11 | v01.00.03 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.03)
+Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.02)
+Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.01)
 
 
 Corresponding files from Download Center:
