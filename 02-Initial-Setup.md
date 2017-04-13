@@ -142,7 +142,7 @@ jam -aprogram /etc/fpga/<firmware>.jam
 
 In which `<firmware>` is one of the firmwares above.
 
-## Flashing the Flight Controller (RTF-only)
+## Flashing the Flight Controller (RTF only)
 
 Intel Aero RTF is supported by PX4 and ArduPilot. On the current release there's the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 
