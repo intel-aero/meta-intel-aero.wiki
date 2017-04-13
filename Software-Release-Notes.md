@@ -9,6 +9,7 @@ Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01
 Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02
 Nov-01, 2016 | v01.00.03 | 01.00.11 | v01.00.03
 Dec-20, 2016 | v01.00.04 | 01.00.12 | v01.00.04
+Apr-13, 2017 | v1.2 | 01.00.12 | v1.2
 
 Corresponding files from Download Center:
 * BIOS Binary/Capsule: capsule-_\<BIOS Version>_\-r0.core2_64.rpm
