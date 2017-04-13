@@ -86,22 +86,23 @@ propellers.
 
       2. To disarm the motors, press the left gimbal stick toward the bottom left. Hold for about 2 seconds. (Figure 7) The motors will stop spinning.
 
-   5. Choose the appropriate Flight Mode
-      1. INDOOR FLIGHTS: use Manual flight mode (mode 0).
+   5. Choose the appropriate Flight Mode. Mode numbers below correspond to the default mode assignment. Always have a GCS connected and check modes are as expected before flight. QGroundControl is the recommended GCS.
+      1. INDOOR FLIGHTS: use __Stabilized__ (mode 0) or __Altitude Hold__ (mode 1).
        _Manual flight mode requires reasonable piloting skills. Until you are experienced, use caution while operating in this mode._
-      2. OUTDOOR FLIGHTS: use either __Position Hold (GPS)__ (mode 2) or __Manual__ (mode 0).
-       _It is recommended to use __Position Hold (GPS)__ (mode 2) when flying outdoors for greater flight stability. Note that this mode relies upon the drone locking onto a GPS signal. For best performance, place the drone in an area that has clear line of sight to the sky and wait at least 2 minutes before attempting to fly in __Position Hold (GPS)__ mode. This will allow the drone to achieve GPS signal lock. To see the GPS signal strength status, follow the instructions on page 7 “For Developers and Advanced Users” to install and use the QGroundControl application._
+      2. OUTDOOR FLIGHTS: use any of the 3 modes: __Stabilized__ (mode 0), __Altitude Hold__ (mode 1) or __Position Hold (GPS)__ (mode 2). 
+       _It is recommended to use __Position Hold (GPS)__ (mode 2) when flying outdoors for greater flight stability. Note that this mode relies upon the drone locking onto a GPS signal. For best performance, place the drone in an area that has clear line of sight to the sky and wait for 3D lock and low HDOP before attempting to fly in __Position Hold (GPS)__ mode. Connect a GCS to the drone to check everything is ok (see instructions on page 7 “For Developers and Advanced Users” to install and use the QGroundControl application)._
 
-4. Takeoff: Slowly increase throttle by pushing the left gimbal stick upward. When flying in Manual flight mode, be especially prepared to compensate for any unwanted yaw and tilt during takeoff.
+4. Takeoff: Slowly increase throttle by pushing the left gimbal stick upward. When flying in Stabilized flight mode, be especially prepared to compensate for any drift by controlling pitch and roll stick. On __Altitude Hold__ or __Position Hold (GPS)__ the drone will only takeoff after the throttle stick (left one) is more or less above the middle level.
 
 5. Land the Drone
    1. It is easier to land the drone using __Position Hold (GPS)__ flight mode, which allows for a more controlled rate of decent and stability.
-   2. Landing safely in __Manual__ flight mode requires reasonable piloting skills. Be prepared to control the rate of decent to minimize hard impact with the landing surface.
+   2. Landing safely in __Stabilized__ flight mode requires reasonable piloting skills. Be prepared to control the rate of decent to minimize hard impact with the landing surface.
 
 6. Automated Landing (Optional)
-   1. The drone is pre-programmed at the factory to RETURN TO HOME if communication between the remote control transmitter and the drone is lost. RETURN TO HOME is an automated landing procedure that will fly the drone from wherever it is when the transmitter’s signal was lost back to the location from where it first took off, subject to remaining battery power.
+   1. The drone is pre-programmed at the factory to RETURN TO LAUNCH if communication between the remote control transmitter and the drone is lost. RETURN TO LAUNCH is an automated landing procedure that will fly the drone from wherever it is when the transmitter’s signal was lost back to the location from where it first took off, subject to remaining battery power.
    2. You can force this procedure by turning OFF the remote control transmitter while the drone is in flight. Turning ON the transmitter will allow you to regain communications with the drone.
    3. This feature may not be available if you make changes to the Flight Modes programmed at the factory.
+   4. Other failsafe options like commanding the drone to land rather than returning to launch can be selected on the GCS
 
 7. Turn OFF / Power Down
    1. Always turn OFF the drone before turning off the transmitter.
@@ -118,7 +119,7 @@ These troubleshooting tips are for basic usage. For additional troubleshooting t
 
    * _The orange LED on the remote control receiver is blinking:_
 
-     This indicates the remote control transmitter and receiver are not properly bound (paired). To bind the transmitter and receiver, follow the Power OFF procedures outlined in the Getting Started Guide. Then first turn on the drone (receiver). After a few seconds, the receiver’s orange LED will begin to blink indicating it is waiting to bind. With the LED blinking, turn ON the transmitter while holding down the black panic/bind/trainer button that is immediately adjacent to the Flight Mode toggle switch on the top-left of the transmitter (see Figure 4). If the binding process is successful, the receiver’s orange LED will have a steady orange glow. This binding will be remembered in the future as long as the transmitter is always turned on before the drone is turned on. More information on the binding process can be found in the user guide for the [Spektrum SPM4648 DXMX receiver, found online](https://www.spektrumrc.com/ProdInfo/Files/SPM4648-Manual-EN.pdf)
+    This indicates the remote control transmitter and receiver are not properly bound (paired) or that at any moment after turining the receiver on it lost connection to the trasmitter. This can happen if the receiver is turned on before the transmitter or if they are in fact not bound. To bind the transmitter and receiver, turn ON the transmitter while holding down the black panic/bind/trainer button that is immediately adjacent to the Flight Mode toggle switch on the top-left of the transmitter (see Figure 4). If the binding process is successful, the receiver’s orange LED will have a steady orange glow. The binding may fail if there are other nearby transmitters of the same mode. This binding will be remembered in the future as long as the transmitter is always turned on before the drone is turned on. To avoid having to bind it again when you the RTF was turned on before the transmitter, you can just turn everything off and on again on the correct order. More information on the binding process can be found in the user guide for the [Spektrum SPM4648 DXMX receiver, found online](https://www.spektrumrc.com/ProdInfo/Files/SPM4648-Manual-EN.pdf)
 
    * _The orange LED on the remote control receiver is ON and steady, but the transmitter does not appear to control the receiver:_
 
@@ -138,13 +139,13 @@ These troubleshooting tips are for basic usage. For additional troubleshooting t
 
 # [QGroundControl](#qgroundcontrol)
 
-The Intel Aero Ready to Fly Drone was tuned, calibrated, and flight tested before it shipped from the factory. It is ready to fly. Flight performance may improve by calibrating the drone again using the [QGroundControl](http://qgroundcontrol.com) application to take into account modifications made to the drone and for magnetic fields specific to your flight location.
+The Intel Aero Ready to Fly Drone was tuned, calibrated, and flight tested before it shipped from the factory. After updating the flight stack (i.e. not using the one from factory) it is **required** to calibrate it again as the tunning parameters may have changed on the upstream repositories. Even without updating, flight performance may improve by calibrating the drone again using the [QGroundControl](http://qgroundcontrol.com) application.
 
 To re-calibrate the drone using QGroundControl:
 1. Download and install the QGroundControl software application (QGC) onto a laptop. Please read all instructions and release notes for your laptop’s operating system. The Intel Aero Ready to Fly Drone was tested with QGroundControl using a laptop running QGC for Windows*. Support for the Aero Ready to Fly Drone is available in QGroundControl version 3.1.0 and newer.
 
 2. Connect your device running QGC to the Intel Aero Ready to Fly Drone using WiFi:
-   1. The WiFi access point SSID for the drone will appear as “CR_AP_xxxxx” or “Aero-xxxxx” where xxxxx will be the MAC address of the drone.
+   1. The WiFi access point SSID for the drone will appear as "CR_AP_xxxxx" or "Aero-xxxxx" where xxxxx will be the MAC address of the drone. If it's "CR_AP_xxxxx" you have an old version and it's highly recommended to go through the update procedure.
    2. The passkey for the Aero WiFi access point is “1234567890”.
    3. Disable any firewall or VPN service on the laptop which is running QGC.
 
@@ -166,7 +167,7 @@ in Figure 8.
 5. Modifying Flight Modes
    The Flight Mode toggle switch (Figure 4) is pre-programmed to
 
-   __0: Manual 1: Altitude Hold 2: Position Hold (GPS)__
+   __0: Stabilized 1: Altitude Hold 2: Position Hold (GPS)__
 
    These modes are recognized by the PX4 flight control software. It is recommended to use __Position Hold (GPS)__ flight mode (outdoors only) until you become familiar with the flight characteristics of the Intel Aero Ready to Fly Drone. For indoor flights where GPS is not available, the Flight Mode switch must be set to Manual flight mode. Other PX4 flight modes can be programmed using the QGroundControl application (qgroundcontrol.com).
 PLEASE NOTE: Once you have made any modifications to the Flight Mode settings, the default features and factory settings which are assumed in this guide will no longer apply.
