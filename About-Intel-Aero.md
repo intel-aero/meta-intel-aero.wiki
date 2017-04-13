@@ -6,9 +6,9 @@ Intel Aero is a set of components to help drone developers design and build thei
 
 Typically, a professional drone project targeting production and certification would require a collaboration between hardware and software specialists. Both could start working in parallel and end up with a product using Intel Aero Compute Board, probably Intel RealSense 3D sensors, your choice of motors, propellers frame and a software you would develop for your specific needs.
 
-As a professional, you'll have to follow the laws and regulations of your country. As an example, consult the [Federal Aviation Authority](https://www.faa.gov/uas/) website on Unmanned Aircraft Systems.
+As a professional, you'll have to follow the laws and regulations of your country. As an example, for US consult the [Federal Aviation Authority](https://www.faa.gov/uas/) website on Unmanned Aircraft Systems.
 
-# [Intel Aero: ressources, support, links](#intel-aero-ressources-support-links)
+# [Intel Aero: resources, support, links](#intel-aero-ressources-support-links)
 
 Intel Aero Ready to Fly Drone:
 * [Intel Aero Ready to Fly Drone: Product page](https://software.intel.com/en-us/aero/drone-dev-kit)
@@ -50,21 +50,21 @@ Assembling:
 # [OSes and SW development methods](#oses-and-sw-development-methods)
 
 ## OSes
-By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with a Yocto build already flashed. [Yocto project](https://www.yoctoproject.org/) is an open source set of tools for embedded professionals. It's great to know Yocto is fully supported by Intel on Intel Aero, as it is a well know in the aerospace industry. It means you have a clear path to production with Yocto. You can also benefit from [WindRiver](https://www.windriver.com/announces/yocto-project/wind-river_yocto-fact-sheet.pdf)'s commercial support and enhancements in terms of security, performance and manageability. The UEFI BIOS is maintained by (InsydeH20)[https://www.insyde.com/insydeh2o-intel-aero].
+By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with a Yocto Project build already flashed. [Yocto project](https://www.yoctoproject.org/) is an open source set of tools for embedded professionals. The UEFI BIOS is maintained by (InsydeH20)[https://www.insyde.com/insydeh2o-intel-aero].
 
-That said, many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). Intel is not supporting nor shipping Ubuntu on Intel Aero, but the community may publish recipes on how to install Ubuntu manually. Ubuntu on Intel Aero will NOT allow you to access the cameras from the Computer Vision kit (due to kernel patches not being ported), but you can buy a USB-OTG connected (Intel RealSense ZR300](https://click.intel.com/intelr-realsensetm-development-kit-featuring-the-zr300.html) or the older [R200](https://click.intel.com/intelr-realsensetm-developer-kit-r200-2141.html) and plug it with the Intel Aero Compute Board or Intel Aero Ready to Fly Drone with a USB-OTG cable during development.
+Many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). Intel is not supporting nor shipping Ubuntu on Intel Aero, but the community may publish recipes on how to install Ubuntu manually. Ubuntu and other Linux distros may be installed on Intel Aero, but some functionality may or may not work, notably the
+the cameras from the Computer Vision kit.
 
 ## Development languages
 You are then free to code in the language of your choice. Typical choices by drone software developers include:
-* Python high level programming and prototyping, with a proposed selection of libraries for flight control and computer vision
 * C/C++ programming
+* Python high level programming and prototyping, with a proposed selection of libraries for flight control and computer vision
 * ROS, the [Robotic Operating System](http://www.ros.org/). A basic installation is provided by Intel on our Yocto binary build.
 
 ## Development environments
 In terms of development environment, you can:
-* Code on Intel Aero itself, with a keyboard and HDMI screen connected. The hardware capabilities are sufficient to support a desktop environment but you may want to use your development workstation instead.
-* Code on your workstation and upload the code to Intel Aero for execution. You can then use the IDE of your choice.
-* Code on Intel Aero in command line over ssh, using an editor like nano or vim.
+* Code on your workstation and upload the code to Intel Aero for execution. You can then use the IDE of your choice. This is the commended approach as you can use all the tools from your host machine rather than depending on the development libraries installed on Aero Compute Board.
+* The standard installation also ships with a minimum set of development tools which makes it possible to do some experiments on the board itself. For this case use case it's suggested to connect via ssh and do changes locally or use sftp/sshfs to edit files in your editor of choice
 * Code on your workstation only, if you do not have Intel Aero hardware. Simulators like Gazebo and SITL are available to simulate the drone and flight controller.
 
 
@@ -124,7 +124,7 @@ As LiPo batteries are difficult to ship and most drone developers already have t
 LiPo battery specifications:
 * capacity 4S, 4000+ mAh
 * connector XT60
-* size __________
+* size ______
 
 Most LiPo batteries require a LiPo charger-balancer. Some "smart batteries" have a cell balancer included and only require a power adapter.
 
@@ -135,21 +135,20 @@ In case you plan to fly with your drone: airlines have strict rules regarding th
 The Intel Aero Compute Board already has a wall socket power adapter and cabling, as it is designed to be used as a software development platform standing on your desk.
 
 There is no power adapter provided for the Ready to Fly kit, but you may want to add one if you plan to code for long periods of time and don't want to handle LiPo batteries.
-* Power adapter requirements:
-  * __________ volts
-  * __________ amp
-  * _________ plug
-* Power adapter cable: The Ready to Fly kit already has a XT60 male connector for the LiPo battery.
-But the power supply you'll find will mostly have a 5.5mm male barrel jack plug. That's why you'll need to buy or build a XT60 female to jack 5.5 female cable.
+* Recommended power adapter specs:
+  * 5V - 16V (12+ V recommended if using for bench testing the motors)
+  * 4A
+* Power adapter cable: The Ready to Fly kit already has a XT60 male connector for the LiPo battery,
+but the power supply you'll find will mostly have a 5.5mm male barrel jack plug. That's why you'll need to buy or build a XT60 female to jack 5.5 female cable.
 
 Important: DO NOT PLUG IN wall adapter & battery at the same time.
 
-![Intel Aero Ready to Fly XT60 connector](/intel-aero/Documents/raw/master/doc_photos/cables_XT60_small.jpg)
+[Intel Aero Ready to Fly XT60 connector](/intel-aero/Documents/raw/master/doc_photos/cables_XT60_small.jpg)
 
 [link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_XT60.jpg)
 
 ![Power supply jack connector](/intel-aero/Documents/raw/master/doc_photos/cables_jack_small.jpg)
 
-[link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_jack.jpg)
+![link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_jack.jpg)
 
 
