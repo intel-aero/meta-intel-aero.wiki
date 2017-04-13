@@ -35,8 +35,7 @@ To summarize:
 3. .jam for the FPGA, in certain cases
 4. .px4 for the Flight Controller, in certain cases
 
-[downloadcenter.intel.com page to download the UEFI and linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t)
-
+Go to [downloadcenter.intel.com page to download the UEFI and linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t). These are going to be used on the next steps.
 Important note: After downloading files, always check the md5 hash of the file matches the md5 published on Intel's download website. Do not flash if the hashes do not match.
 
 On linux, open a terminal, go to the right folder and type:
@@ -47,17 +46,8 @@ md5sum intel-aero-image-intel-aero.iso
 
 On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and check the "md5 hash" option:
 
-
 ![md5sum on windows](/intel-aero/Documents/raw/master/doc_photos/install_01_md5_windows.png)
 
-## Choice of operating system images
-As explained in the [About Intel Aero](01-About-Intel-Aero#os-and-sw-development-methods), Intel is providing a Yocto filesystem image and supporting it.
-
-You may also want to build your own Yocto filesystem image, as Yocto Project is designed to help you build your own customized image. Be aware that this process may take hours of compilation and more than 50Gb of disk.
-
-The community may provide some documentation on how to install Ubuntu 16.04 on Aero using a bootable USB drive, but it is not supported by Intel.
-
-In all cases, you will end up with an *.iso file. You will then flash it on a USB key and boot Intel Aero from this key.
 
 ## Flashing the BIOS
 * Copy the .rpm file to the board, either via ssh or by a USB drive and install with the `rpm` command.
@@ -92,35 +82,29 @@ In all cases, you will end up with an *.iso file. You will then flash it on a US
   FPGA_VERSION = 0xc0
   ```
 
-## Creating a usb key to flash the Operating System
+## Flashing Intel Aero Linux Distribution
+
+### Create an USB drive to flash the Operating System
 For Linux, Windows and MacOS you can use [Etcher](https://etcher.io/).
 * Insert the removable/USB disk to the windows machine (it will be formated)
 * Launch Etcher
 * Select the .iso file, the USB drive and click on the "Flash" button
 * Wait for the image to be written and verified
 
-There are other tools available for specific operating systems.
+There are other tools available for specific operating systems, if it's preferred. Windows users can use [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and Linux/MacOS users can use the following command in the terminal:
 
-Win32 on Windows:
-* Download and install [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
-* Insert the removable/USB disk to the windows machine (it will be formated)
-* Launch Win32 Disk Imager and select the iso file under Image file. The tool is looking for *.img files, and our image is an *.iso file. So change the extension filter, bottom right of the window.
-* Select the appropriate device to write to from the dropdown menu
-* Click 'write' to write raw disk image to USB disk and wait to finish
-
-On Linux or MacOS:
-* Insert the removable/USB disk to the linux machine
-* In a terminal, type:
   ```shell
   sudo dd if=/path/to/your/image/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
   ```
-  Where X is the letter of your USB key (be careful not to format the USB key and not your main disk !). It may take a few minutes.
 
-# [Connection](#connection)
-## Connect with ssh over Wifi AP for Intel's Yocto build
+Where X is the letter of your USB key (be careful not to format the USB key and not your main disk !). It may take a few minutes.
+
+### Connect with ssh over Wi-fi AP
 By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>'. You can connect to it and log in via ssh. Connect your laptop to the wifi and ssh to intel-aero.local.  On windows the local name may not work, in which case you will need to ssh to the specific IP, either 192.168.8.1 (newer releases) or 192.168.1.1 (older releases).
 
-## Flash Intel Aero Linux distribution
+By default the **Wi-Fi password is 1234567890**.
+
+### Flash Intel Aero Linux distribution
 
 * With Intel Aero powered and WiFi already working, plug the usb drive on it. Unlike with previous releases, starting with [v1.2](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.2) you don't need USB hub, keyboard and external monitor
 * Connect the USB drive to Intel Aero using the OTG cable
@@ -143,7 +127,40 @@ The command above will verify you have a valid USB drive connected, do some sani
 1. During the update process the RGB LED and the LEDs next to the power button (on RTF) will blink slowly at 1Hz. The time taken by the update process may vary, but should take around 3minutes
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version
 
-## Change to Wifi client to have internet access for Intel's Yocto build
+## Flashing the FPGA
+
+Aero comes with 3 FPGA firmwares that can be used, all of them under the `/etc/fpga/` directory.
+
+* `aero-rtf.jam`: this is for use with RTF
+* `aero-rtf-recovery.jam`: this is for use with the RTF under special circunstances: it allows Aero to instruct the flight controller to stop on bootloader so we can flash new versions of the firmware even if the firmware stops responding due to a bad update
+* `aero-compute-board.jam`: this should be selected if using only the compute board. Note that the labels that accompany the compute board have no meaning. Check the official documentation for each pin.
+
+Flash the new FPGA firmware:
+```bash
+jam -aprogram /etc/fpga/<firmware>.jam
+```
+
+In which `<firmware>` is one of the firmwares above.
+
+## Flashing the Flight Controller (RTF-only)
+
+Intel Aero RTF is supported by PX4 and ArduPilot. On the current release there's the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
+
+```bash
+aerofc-update.sh nuttx-aerofc-v1-default.px4
+```
+
+You can also flash a new version of the firmware directly from the [PX4 repository](https://github.com/PX4/Firmware/). Follow the instructions on their [wiki](https://dev.px4.io/hardware-intel-aero.html) for that.
+
+Instructions for flashing ArduPilot are going to be provided soon.
+
+## Connect with ssh over USB
+It is possible to use a USB cable between Aero and your PC.
+Aero will be seen as a USB device from your PC and a new network interface will appear. IP will be assigned to your host computer via DHCP and you can use the link local name to connect via ssh to Aero: intel-aero.local.
+
+## Change to Wifi client to have internet access
+In order to have internet access on Aero board it's possible to switch it to client mode so it connects to an Access Point instead of being an Access Point itself.
+
 * To switch to Wifi client mode use the command:
   ```shell
   /etc/init.d/autostart-supplicant.sh start
@@ -186,9 +203,5 @@ The command above will verify you have a valid USB drive connected, do some sani
   update-rc.d -f autostart-hostapd.sh defaults
   reboot
   ```
-
-## Alternative: Connect with ssh over USB
-It is possible to use a USB cable between Aero and your PC.
-Aero will be seen as a USB device from your PC and a new network interface will appear. IP will be assigned to your host computer via DHCP and you can use the link local name to connect via ssh to Aero: intel-aero.local.
 
 
