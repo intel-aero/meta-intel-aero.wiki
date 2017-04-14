@@ -123,7 +123,7 @@ The command above will verify you have a valid USB drive connected, do some sani
 
 1. Before rebooting the RGB LED will become yellow rather than the usual green: this means the board started the reboot progress and takes ~20 seconds. If the BIOS was not updated yet, the reboot command may get stuck. You can remove power and power it on again
 1. When board is rebooted the RGB LED becomes green again
-![RGB Led on RTF]()
+![RGB Led on RTF](https://github.com/intel-aero/Documents/raw/master/doc_photos/rgb-led-rtf.png)
 1. During the update process the RGB LED and the LEDs next to the power button (on RTF) will blink slowly at 1Hz. The time taken by the update process may vary, but should take around 3minutes
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version
 
