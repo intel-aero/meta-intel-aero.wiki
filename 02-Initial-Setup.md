@@ -6,11 +6,20 @@ If you use a LiPo battery, refer to the manual of your charger and battery to sa
 A short press of the power button should switch on Intel aero. You'll hear a bip and see light coming from the arm LEDs.
 
 ## Connecting cables
-Connect:
-* OTG USB cable to aero
+You have the choice between 2 options:
+* connect a USB key only and flash the system
+* connect a USB key, hub, keyboard, mouse and HDMI screen to flash the system and have full local graphical login
+
+Choice 1: Connect a USB key only
+* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3)
+* USB key to OTG USB cable
+
+Choice 2: Connect all devices
+* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3)
 * USB hub to OTG cable (optional, only needed if keyboard and USB thumb drive are used at the same time)
 * keyboard, mouse and USB thumb drive (see next chapter on how to build this key)
 * micro HDMI cable to aero
+
 
 ![USB-OTG and microHDMI connected](/intel-aero/Documents/raw/master/doc_photos/cables_usb-hdmi-connected_small.jpg)
 
