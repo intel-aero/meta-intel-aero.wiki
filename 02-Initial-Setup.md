@@ -109,32 +109,45 @@ Alternate method: There are other tools available for specific operating systems
 Where X is the letter of your USB key (be careful not to format the USB key and not your main disk !). It may take a few minutes.
 
 ### Connect with ssh over Wi-fi AP
-By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>'. You can connect to it and log in via ssh. Connect your laptop to the wifi and ssh to intel-aero.local.  On windows the local name may not work, in which case you will need to ssh to the specific IP, either 192.168.8.1 (newer releases) or 192.168.1.1 (older releases).
+By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
 
-By default the **Wi-Fi password is 1234567890**.
+The IP of Aero is 192.168.8.1 (newer releases) or 192.168.1.1 (older releases). Login is root, no password.
+
+Launch a terminal and connect to aero via ssh. Example:
+```bash
+ssh root@192.168.8.1
+# or ssh root@192.168.1.1 for older releases
+```
 
 ### Flash Intel Aero Linux distribution
 
-* With Intel Aero powered and WiFi already working, plug the usb drive on it. Unlike with previous releases, starting with [v1.2](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.2) you don't need USB hub, keyboard and external monitor
-* Connect the USB drive to Intel Aero using the OTG cable
-* Connect to Intel Aero via Wi-Fi
-* Open a terminal on your computer and log in via ssh
-* In order to update versions before v1.2 you will need to run the following commands (from v1.2 going forward these will not be needed since the tools are already installed on this image):
+Connect the USB drive to Intel Aero using the OTG cable.
 
+If you already have a system with firmware v1.2 or more recent, type the command:
+```bash
+aero-update-reboot.py
+```
+If this command does not work, it means you have an older version. Type:
 ```bash
 mkdir -p /tmp/{iso,newroot}
 mount -o ro /dev/sda1 /tmp/iso
 mount -o loop,ro /tmp/iso/rootfs.img /tmp/newroot
 /tmp/newroot/usr/sbin/aero-reboot-update.py
 ```
+The commands above will verify you have a valid USB drive connected, do some sanity checks and reboot into the update image.
 
-The command above will verify you have a valid USB drive connected, do some sanity checks and reboot into the update image. It uses the RGB LED on Aero Compute Board and, in case of the RTF, the LEDs next to the power button to convey feedback about the update progress. The RGB LED may be difficult to see on the RTF since it's inside the case. You can look to the hole through each the FAN cable is passing in order to check the color of the RGB LED.
-
-1. Before rebooting the RGB LED will become yellow rather than the usual green: this means the board started the reboot progress and takes ~20 seconds. If the BIOS was not updated yet, the reboot command may get stuck. You can remove power and power it on again
-1. When board is rebooted the RGB LED becomes green again
+Here's how to follow the flash progress:
+* If you have a HDMI screen connected to aero, you will see the progress on screen.
+* If you have the Aero Compute Board, the RGB LED on the board will blink and change color.
+* If you have the Aero RTF Drone, the blue LEDs next to the power button to convey feedback about the update progress. The RGB LED may be difficult to see on the RTF since it's inside the case. You can look to the hole through each the FAN cable is passing in order to check the color of the RGB LED.
 ![RGB Led on RTF](https://github.com/intel-aero/Documents/raw/master/doc_photos/rgb-led-rtf.png)
-1. During the update process the RGB LED and the LEDs next to the power button (on RTF) will blink slowly at 1Hz. The time taken by the update process may vary, but should take around 3minutes
-1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version
+
+LED colors and frequencies:
+1. By default the LED is green
+1. Before rebooting the RGB LED will become yellow: this means the board started the reboot progress. It takes ~20 seconds. If the BIOS was not updated yet, the reboot command may get stuck. You can remove power and power it on again.
+1. When board is rebooted the RGB LED becomes green again.
+1. During the update process the RGB LED and the LEDs next to the power button (on RTF) will blink slowly at 1Hz. The time taken by the update process may vary, but should take around 3 minutes.
+1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
 
 ## Flashing the FPGA
 
