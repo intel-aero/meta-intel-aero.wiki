@@ -83,7 +83,7 @@ In terms of development environment, you can:
 | Radio emitter/receiver         |         no        |         YES      |          no          | no |
 | Wifi antennas                  |         YES       |         YES      |          no          | no |
 | Enclosure                      |         no        |         YES      |          no          | YES |
-| Power supply                   |         YES       |         no       |          no          | no |
+| Power supply                   |         no        |         no       |          no          | no |
 | Power supply cable adapter     |         YES       |         no       |          no          | no |
 | OTG USB 2.0 cable              |         YES       |         no       |          no          | no |
 | OTG USB 3.0 cable              |         no        |         no       |          no          | no |
