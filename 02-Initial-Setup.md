@@ -94,13 +94,13 @@ On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diski
 ## Flashing Intel Aero Linux Distribution
 
 ### Create an USB drive to flash the Operating System
-For Linux, Windows and MacOS you can use [Etcher](https://etcher.io/).
+Easy method: For Linux, Windows and MacOS you can use [Etcher](https://etcher.io/).
 * Insert the removable/USB disk to the windows machine (it will be formated)
 * Launch Etcher
 * Select the .iso file, the USB drive and click on the "Flash" button
 * Wait for the image to be written and verified
 
-There are other tools available for specific operating systems, if it's preferred. Windows users can use [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and Linux/MacOS users can use the following command in the terminal:
+Alternate method: There are other tools available for specific operating systems, if it's preferred. Windows users can use [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and Linux/MacOS users can use the following command in the terminal:
 
   ```shell
   sudo dd if=/path/to/your/image/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
