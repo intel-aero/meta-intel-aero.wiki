@@ -177,9 +177,6 @@ You can also flash a new version of the firmware directly from the [PX4 reposito
 Instructions for flashing ArduPilot are going to be provided soon.
 
 After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](/meta-intel-aero/wiki/03-First-flight#qgroundcontrol)
-## Connect with ssh over USB
-It is possible to use a USB cable between Aero and your PC.
-Aero will be seen as a USB device from your PC and a new network interface will appear. IP will be assigned to your host computer via DHCP and you can use the link local name to connect via ssh to Aero: intel-aero.local.
 
 ## Change to Wifi client to have internet access
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to an Access Point instead of being an Access Point itself.
