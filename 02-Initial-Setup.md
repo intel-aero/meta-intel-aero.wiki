@@ -180,6 +180,7 @@ After updating the flight stack, make sure to go through the calibration procedu
 
 ## Change to Wifi client to have internet access
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to an Access Point instead of being an Access Point itself.
+To change the wifi configuration, connect locally to Aero (with keybaord and screen, or direct USB cable).
 
 * To switch to Wifi client mode use the command:
   ```shell
