@@ -10,7 +10,7 @@ That's why we think it is a good solution to prototype quickly and efficiently.
 
 # [DroneKit hello world](#dronekit-hello-world)
 ## Installing
-In this doc we'll use the default Yocto build on the RTF Drone, and Ubuntu on the Compute Baord.
+In this doc we'll use the default Yocto build on the RTF Drone, and Ubuntu on the Compute Board.
 
 In both cases, we propose you login with ssh to the board over the network. If you are not familiar with command line editing, you can edit on your workstation and send the file with scp for local execution.
 
@@ -31,7 +31,7 @@ sudo pip install MAVProxy
 
 ## Flight Controller Hello World
 
-### Intel Aero RTF Kit with Intel Aero Flight Controller:
+### Intel Aero RTF Kit : Intel Aero Flight Controller on Yocto
 On the Yocto build, the flight controller is accessible from /dev/ttyS1 and the malink-router is exposing this serial port as a network service on port 5760. That's why (on the RTF Drone with Yocto) your code should connect to the FC using "tcp:127.0.0.1:5760".
 ```python
 from dronekit import connect, VehicleMode
