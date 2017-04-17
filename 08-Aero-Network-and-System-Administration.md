@@ -1,3 +1,15 @@
+# [Access Point Wifi](#access-point-wifi)
+By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
+
+The IP of Aero is 192.168.8.1 (newer releases) or 192.168.1.1 (older releases). Login is root, no password.
+
+Launch a terminal and connect to aero via ssh. Example:
+```bash
+ssh root@192.168.8.1
+# or ssh root@192.168.1.1 for older releases
+```
+
+
 # [Internet Access](#internet-access)
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to your Access Point instead of being an Access Point itself.
 
