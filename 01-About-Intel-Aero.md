@@ -17,9 +17,11 @@ Intel Aero Ready to Fly Drone:
 * [Intel Aero Ready to Fly Drone: Package contents](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023269.html)
 * [Intel Aero Ready to Fly Drone: Getting started PDF](http://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-rtf-drone-getting-started.pdf)
 * [Intel Aero Ready to Fly Drone: Presentation Video](https://www.youtube.com/watch?v=22tXN2RRK7M)
+* [STP file](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/rtf-frame)
 
 Intel Aero Compute Board:
 * [Intel Aero Compute Board: Product page](https://software.intel.com/en-us/aero/dev-kit)
+* [STL/STP files](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/compute-board)
 
 Intel Aero Vision Kit:
 * [Intel Aero Vision Kit: Product page](https://software.intel.com/en-us/aero/vision-kit)
@@ -27,6 +29,7 @@ Intel Aero Vision Kit:
 
 Intel Aero Enclosure kit:
 * [Intel Aero Enclosure kit](https://software.intel.com/en-us/aero/enclosure)
+* [STL/STP files](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/enclosure-kit)
 
 Support:
 * [This documentation wiki on github](https://github.com/intel-aero/meta-intel-aero/wiki)
