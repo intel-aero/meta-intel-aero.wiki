@@ -17,7 +17,7 @@
 * DroneKit hello world
 * IO access
 
-# [Third party services](09-Third-party-services)
+# [Intel Aero Ecosystem](09-Intel-Aero-Ecosystem)
 * Airmap
 
 
