@@ -36,7 +36,7 @@ Both will need to be flashed.
 
 But the Compute Board also has a FPGA, in charge of routing the IOs between the processor (SoC, System-on-Chip to be precise) and the motors plus flight controller. In certain cases, the FPGA will need to be flashed too.
 
-If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do PX4 development or want to change some FC settings).
+If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. By default Intel is proposing and supporting px4 on Aero Flight Controller, but (ArduPilot.org)[http://ardupilot.org/copter/docs/common-intel-aero-rtf.html] has documented the flashing procedure for ArduPilot.
 
 To summarize:
 1. .rpm for the BIOS (the rpm is in fact just unpacking the UEFI file to the /boot partition, the BIOS will upgrade itself from there).
