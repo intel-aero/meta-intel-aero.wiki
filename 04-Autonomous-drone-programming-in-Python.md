@@ -69,7 +69,7 @@ cd dronekit-python/examples/vehicle_state
 python vehicle_state.py
 ```
 
-# Peripherals
+# [Peripherals](#peripherals)
 
 ## Intel Aero board LEDs
 There's a multicolor LED on top of the board (if the board is in the enclosure, you can see the light from  the white cable hole), and an orange LED under the board.
@@ -109,5 +109,5 @@ gpio.close()
 ```
 
 ## CAN
-The Intel Aero Compute Board includes a MCP2515 CAN controller and MCP2562 CAN transceiver. The controller is connected to the Atom processor via the SPI interface on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as /dev/spidev1.0. (Python spidev libraries)[https://github.com/doceme/py-spidev]
+The Intel Aero Compute Board includes a MCP2515 CAN controller and MCP2562 CAN transceiver. The controller is connected to the Atom processor via the SPI interface on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as /dev/spidev1.0. [Python spidev libraries](https://github.com/doceme/py-spidev)
 
