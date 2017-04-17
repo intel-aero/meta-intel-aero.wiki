@@ -10,9 +10,12 @@
 * Flashing
 
 # [First flight and simulation](03-First-flight)
-* Qgroundcontrol
-* Gazebo simulated environment
-* SITL simulated environment
+* First flight with the remote
+
+# [Autonomous drone programming in Python](04-Autonomous-drone-programming-in-Python)
+* Why Python
+* DroneKit hello world
+* IO access
 
 # [Third party services](09-Third-party-services)
 * Airmap
