@@ -1,4 +1,4 @@
-# Change wifi settings from access point to client to have internet access
+# [Internet Access](#internet-access)
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to your Access Point instead of being an Access Point itself.
 
 To change the wifi configuration, connect locally to Aero (with keybaord and screen, or direct USB cable).
