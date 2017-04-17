@@ -4,7 +4,7 @@ By default Intel is proposing and supporting PX4 on the Aero Flight Controller, 
 # [Airmap](#airmap)
 ## Why Airmap ?
 
-From (Airmap website)[https://www.airmap.com/]: AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.
+From [Airmap website](https://www.airmap.com/): AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.
 
 AirMap SDK is available on Intel Aero Compute Board Yocto build. AirMap Services supported:
 * Connect to extensive database of flight advisories
@@ -18,6 +18,6 @@ AirMap SDK is available on Intel Aero Compute Board Yocto build. AirMap Services
 * Share flight information
 * Telemetry : Update dynamic drone position
 
-Follow documentation at (https://www.airmap.com/intel-docs/)[https://www.airmap.com/intel-docs/] to know how to use above services
+Follow documentation at [https://www.airmap.com/intel-docs/](https://www.airmap.com/intel-docs/) to know how to use above services
 
-Integrate with the AirMap Platform by signing up as a developer at (https://developers.airmap.com/)[https://developers.airmap.com/] to create new applications and manage your AirMap credentials required to authenticate your requests
+Integrate with the AirMap Platform by signing up as a developer at [https://developers.airmap.com/](https://developers.airmap.com/) to create new applications and manage your AirMap credentials required to authenticate your requests
