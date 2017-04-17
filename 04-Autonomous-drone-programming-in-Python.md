@@ -25,6 +25,7 @@ Login:
 
 ### Yocto on the RTF Drone
 ```shell
+cd
 pip install dronekit
 ```
 
