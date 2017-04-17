@@ -64,9 +64,9 @@ On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diski
 * Get an empty USB thumb drive, format it as FAT32 from your workstation and copy the rpm file you got from the [download center](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t) on it.
 * Plug it on aero and type the following commands for the installation:
   ```shell
-  root@intel-aero:~# mount /dev/sda1 /mnt # we mount the drive
-  root@intel-aero:~# rpm -ivh /mnt/capsule*.rpm # install rpm
-  root@intel-aero:~# reboot
+  sh-4.3# mount /dev/sda1 /mnt # we mount the drive
+  sh-4.3# rpm -ivh /mnt/capsule*.rpm # install rpm
+  sh-4.3# reboot
   ```
   It will copy some files to the /boot directory.
 * Reboot, the UEFI BIOS will detect the files and update. You should see:
