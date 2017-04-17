@@ -19,6 +19,9 @@ Flight controller connectivity:
 * On the RTF kit, the FC is accessible with /dev/ttyS1 and a linux service mavlink-router is exposing this serial port as a network port 5760 (mavlink-router is also sensing data to QGroundControl over wifi). From DroneKit or the mavlink library, connect to "tcp:127.0.0.1:5760".
 * On the Compute Board, you could run a SITL FC. This software would typically listen on port 5760.
 
+Login:
+* Yocto: The default setup on Aero is to propose a minimal terminal on the HDMI output, and have aero working as a wifi acces point. It's good enough for initial setup but not convenient for programming: you may want to work from your workstation and have internet access to install packages on aero. We suggest you connect your board to internet using your wifi router using (this procedure)[08-Aero-Network-and-System-Administration#internet-access].
+* Ubuntu: you can login graphically on aero itself, and use the desktop interface of ubuntu to configure, setup the internet access and start coding with the editor of your choice. Or you could login with ssh from your workstation after having configured the network.
 
 ### Yocto on the RTF Drone
 We are supposing you are connected over ssh to the board. 
