@@ -20,7 +20,7 @@ Flight controller connectivity:
 * On the Compute Board, you could run a SITL FC. This software would typically listen on port 5760.
 
 Login:
-* Yocto: The default setup on Aero is to propose a minimal terminal on the HDMI output, and have aero working as a wifi acces point. It's good enough for initial setup but not convenient for programming: you may want to work from your workstation and have internet access to install packages on aero. We suggest you connect your board to internet using your wifi router using (this procedure)[08-Aero-Network-and-System-Administration#internet-access].
+* Yocto: The default setup on Aero is to propose a minimal terminal on the HDMI output, and have aero working as a wifi acces point. It's good enough for initial setup but not convenient for programming: you may want to work from your workstation and have internet access to install packages on aero. We suggest you connect your board to internet using your wifi router using [this procedure](08-Aero-Network-and-System-Administration#internet-access).
 * Ubuntu: you can login graphically on aero itself, and use the desktop interface of ubuntu to configure, setup the internet access and start coding with the editor of your choice. Or you could login with ssh from your workstation after having configured the network.
 
 ### Yocto on the RTF Drone
