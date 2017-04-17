@@ -24,13 +24,11 @@ Login:
 * Ubuntu: you can login graphically on aero itself, and use the desktop interface of ubuntu to configure, setup the internet access and start coding with the editor of your choice. Or you could login with ssh from your workstation after having configured the network.
 
 ### Yocto on the RTF Drone
-We are supposing you are connected over ssh to the board. 
 ```shell
 pip install dronekit
 ```
 
 ### Ubuntu on the Compute Board
-You can be connected locally with a HDMI screen and keybaord or over ssh.
 ```shell
 sudo apt-get install python-pip python-dev python-numpy python-opencv python-serial python-pyparsing python-wxgtk3.0
 git clone https://github.com/dronekit/dronekit-python.git
