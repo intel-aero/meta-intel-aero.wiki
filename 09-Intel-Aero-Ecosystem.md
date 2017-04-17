@@ -1,4 +1,7 @@
-# [Airmap]()
+# [ArduPilot](#ardupilot)
+By default Intel is proposing and supporting PX4 on the Aero Flight Controller, but [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot.
+
+# [Airmap](#airmap)
 ## Why Airmap ?
 
 From (Airmap website)[https://www.airmap.com/]: AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.
