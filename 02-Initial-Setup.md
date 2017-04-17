@@ -182,5 +182,13 @@ Instructions for flashing ArduPilot are going to be provided soon.
 
 After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](/meta-intel-aero/wiki/03-First-flight#qgroundcontrol)
 
-# 
+# [Next steps](#next-steps)
+After flashing, you have a updated working RTF Drone or Compute Board.
 
+By default the Drone is working:
+* network: as a wifi access point, and accepting ssh connections
+* login: presenting a very basic terminal on the display
+
+If you plan to fly with the remote control, go to the [first flight page](03-First-flight).
+
+But if you plan to start coding from your workstation on aero over the network, install software on aero and access internet then you may want to change the network settings of Aero and join the (wifi network of your home/company)[08-Aero-Network-and-System-Administration#internet-access].
