@@ -64,7 +64,6 @@ On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diski
 * We'll use a FAT32 formatted USB thumb drive to copy the file (but you could use scp over wifi). Format the USB drive from your workstation, copy the .rpm to the drive, then plug it on aero.
 * Installation:
   ```shell
-  root@intel-aero:~# mkdir /mnt
   root@intel-aero:~# mount /dev/sda1 /mnt # we mount the drive
   root@intel-aero:~# rpm -ivh /mnt/capsule*.rpm # install rpm
   root@intel-aero:~# reboot
