@@ -47,15 +47,15 @@ To summarize:
 Where to get the files:
 * [downloadcenter.intel.com page to download the .rpm UEFI-BIOS file and .iso linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t).
 * .jam and .px4 are part of the .iso
-Important note: After downloading files, always check the md5 hash of the file matches the md5 published on Intel's download website. Do not flash if the hashes do not match.
 
-On linux, open a terminal, go to the right folder and type:
+Checking the .iso file:
+* After downloading files, always check the md5 hash of the file matches the md5 published on Intel's download website. Do not flash if the hashes do not match.
+* To get the checksum on a linux workstation type:
 ```shell
 md5sum intel-aero-image-intel-aero.iso
 ```
 ![md5sum on linux](/intel-aero/Documents/raw/master/doc_photos/install_01_md5sum_linux.png)
-
-On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and check the "md5 hash" option:
+* On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and check the "md5 hash" option:
 
 ![md5sum on windows](/intel-aero/Documents/raw/master/doc_photos/install_01_md5_windows.png)
 
@@ -182,51 +182,5 @@ Instructions for flashing ArduPilot are going to be provided soon.
 
 After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](/meta-intel-aero/wiki/03-First-flight#qgroundcontrol)
 
-## Change to Wifi client to have internet access
-In order to have internet access on Aero board it's possible to switch it to client mode so it connects to an Access Point instead of being an Access Point itself.
-To change the wifi configuration, connect locally to Aero (with keybaord and screen, or direct USB cable).
-
-* To switch to Wifi client mode use the command:
-  ```shell
-  /etc/init.d/autostart-supplicant.sh start
-  ```
-* Open the command line Wifi tool:
-  ```shell
-  wpa_cli –iwlan0
-  ```
-* Scan Wifi networks, show results, add a network config, select it, set the password, enable and select it, save:
-  ```shell 
-  scan
-  scan_res
-  add_net
-  # will return a number, ex: 1
-  set_net 1 ssid "my_ssid"
-  # note : if your network has spaces, use the mac adress instead
-  set_net 1 bssid "xx:xx:xx:xx:xx:xx"
-  set_net 1 psk "my_password"
-  enable_net 1
-  select_net 1
-  save_config
-  # it will write the config in /etc/wpa_supplicant.conf
-  quit
-  ifconfig wlan0
-  ```
-  The result of ifconfig will give your IP address. Or you can ask your router-dhcp server what IP was assignated to Intel Aero.
-
-* With this method, your PC and Aero both have internet access and you can ssh to Aero.
-  The SSID and password are saved in a file between reboots. But the board will reboot with the AP mode by default.
-  To set the client mode as default after future reboots, type:
-  ```shell
-  update-rc.d -f autostart-hostapd.sh remove
-  update-rc.d -f autostart-supplicant.sh defaults
-  reboot
-  ```
-
-* If you want to switch back to AP mode by default at boot type:
-  ```shell
-  update-rc.d -f autostart-supplicant.sh remove
-  update-rc.d -f autostart-hostapd.sh defaults
-  reboot
-  ```
-
+# 
 
