@@ -170,7 +170,7 @@ In which `<firmware>` is one of the firmwares above.
 
 ## Flashing the Flight Controller (RTF only)
 
-Intel Aero RTF is supported by PX4 and ArduPilot. On the current release there's the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
+The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 
 ```bash
 aerofc-update.sh nuttx-aerofc-v1-default.px4
@@ -178,7 +178,7 @@ aerofc-update.sh nuttx-aerofc-v1-default.px4
 
 You can also flash a new version of the firmware directly from the [PX4 repository](https://github.com/PX4/Firmware/). Follow the instructions on their [wiki](https://dev.px4.io/hardware-intel-aero.html) for that.
 
-Instructions for flashing ArduPilot are going to be provided soon.
+Note: In parallel of the Intel provided PX4 version, [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot.
 
 After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](/meta-intel-aero/wiki/03-First-flight#qgroundcontrol)
 
