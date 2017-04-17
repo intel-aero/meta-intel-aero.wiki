@@ -112,17 +112,6 @@ Alternate method: There are other tools available for specific operating systems
 
 Where X is the letter of your USB key (be careful not to format the USB key and not your main disk !). It may take a few minutes.
 
-### Connect with ssh over Wi-fi AP
-By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
-
-The IP of Aero is 192.168.8.1 (newer releases) or 192.168.1.1 (older releases). Login is root, no password.
-
-Launch a terminal and connect to aero via ssh. Example:
-```bash
-ssh root@192.168.8.1
-# or ssh root@192.168.1.1 for older releases
-```
-
 ### Flash Intel Aero Linux distribution
 
 Connect the USB drive to Intel Aero using the OTG cable.
