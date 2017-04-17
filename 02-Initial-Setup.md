@@ -39,12 +39,14 @@ But the Compute Board also has a FPGA, in charge of routing the IOs between the 
 If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. (By default Intel is proposing and supporting px4 on Aero Flight Controller, but [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot).
 
 To summarize:
-1. .rpm for the BIOS (the rpm is in fact just unpacking the UEFI file to the /boot partition, the BIOS will upgrade itself from there).
+1. .rpm for the BIOS (the rpm is in fact just unpacking the UEFI-BIOS file to the /boot partition, it will upgrade itself from there).
 2. .iso files for the Linux operating system
 3. .jam for the FPGA, in certain cases
 4. .px4 for the Flight Controller, in certain cases
 
-Go to [downloadcenter.intel.com page to download the UEFI and linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t). These are going to be used on the next steps.
+Where to get the files:
+* [downloadcenter.intel.com page to download the .rpm UEFI-BIOS file and .iso linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t).
+* .jam and .px4 are part of the .iso
 Important note: After downloading files, always check the md5 hash of the file matches the md5 published on Intel's download website. Do not flash if the hashes do not match.
 
 On linux, open a terminal, go to the right folder and type:
@@ -59,9 +61,12 @@ On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diski
 
 
 ## Flashing the BIOS
-* Copy the .rpm file to the board, either via ssh or by a USB drive and install with the `rpm` command.
+* We'll use a FAT32 formatted USB thumb drive to copy the file (but you could use scp over wifi). Format the USB drive from your workstation, copy the .rpm to the drive, then plug it on aero.
+* Installation:
   ```shell
-  root@intel-aero:~# rpm -ivh capsule*.rpm
+  root@intel-aero:~# mkdir /tmp/mnt
+  root@intel-aero:~# mount /dev/sda1 /tmp/mnt # we mount the drive
+  root@intel-aero:~# rpm -ivh /tmp/mnt/capsule*.rpm # install rpm
   root@intel-aero:~# reboot
   ```
   It will copy some files to the /boot directory.
