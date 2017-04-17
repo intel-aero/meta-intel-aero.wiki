@@ -191,4 +191,4 @@ By default the Drone is working:
 
 If you plan to fly with the remote control, go to the [first flight page](03-First-flight).
 
-But if you plan to start coding from your workstation on aero over the network, install software on aero and access internet then you may want to change the network settings of Aero and join the (wifi network of your home/company)[08-Aero-Network-and-System-Administration#internet-access].
+But if you plan to start coding from your workstation on aero over the network, install software on aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#internet-access).
