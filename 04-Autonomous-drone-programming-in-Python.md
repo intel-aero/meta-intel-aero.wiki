@@ -8,19 +8,26 @@ Python is a scripting language highly appreciated in the world of scientific and
 
 That's why we think it is a good solution to prototype quickly and efficiently.
 
-# [DroneKit hello world](#dronekit-hello-world)
-## Installing
-In this doc we'll use the default Yocto build on the RTF Drone, and Ubuntu on the Compute Board.
+But the choice is yours. You have access to the board as root and can code in the language of your choice. We also document C/C++ programming following the Yocto Project methods, as it may be interesting for production embedded engineers.
 
-In both cases, we propose you login with ssh to the board over the network. If you are not familiar with command line editing, you can edit on your workstation and send the file with scp for local execution.
+# [DroneKit hello world](#dronekit-hello-world)
+We'll present samples for two setups:
+* Intel Aero Ready To Fly Drone, running _Yocto as provided and supported by Intel_. The RTF kit includes the Intel Aero Flight controller and the R200 Intel Real Sense 3D Camera.
+* Intel Aero Compute board, where you could install Ubuntu/Debian/... (but it comes with Yocto, like the RTF kit). _Ubuntu is not currently supported by Intel on Aero_ and is only partially working on this platform. The Compute Board does not include a flight controller, but you can use a simulated software "SITL" flight controller, and plug the FC of your choice. We'll add various USB devices using the USB OTG port, like RealSense cameras and USB modem.
+
+Flight controller connectivity:
+* On the RTF kit, the FC is accessible with /dev/ttyS1 and a linux service mavlink-router is exposing this serial port as a network port 5760 (mavlink-router is also sensing data to QGroundControl over wifi). From DroneKit or the mavlink library, connect to "tcp:127.0.0.1:5760".
+* On the Compute Board, you could run a SITL FC. This software would typically listen on port 5760.
+
 
 ### Yocto on the RTF Drone
+We are supposing you are connected over ssh to the board. 
 ```shell
 pip install dronekit
 ```
 
 ### Ubuntu on the Compute Board
-Supposing your are using Ubuntu 16.04, install the Ubuntu packages, code samples and Python packages
+You can be connected locally with a HDMI screen and keybaord or over ssh.
 ```shell
 sudo apt-get install python-pip python-dev python-numpy python-opencv python-serial python-pyparsing python-wxgtk3.0
 git clone https://github.com/dronekit/dronekit-python.git
@@ -61,4 +68,46 @@ Here's how to run the (DroneKit demo)[http://python.dronekit.io/examples/vehicle
 cd dronekit-python/examples/vehicle_state
 python vehicle_state.py
 ```
+
+# Peripherals
+
+## Intel Aero board LEDs
+There's a multicolor LED on top of the board (if the board is in the enclosure, you can see the light from  the white cable hole), and an orange LED under the board.
+And here is a sample code to test all the colors:
+
+```python
+import time
+from periphery import GPIO
+
+print "Top LED Blue"
+gpio = GPIO(403, "out")
+gpio.write(bool(1))
+time.sleep(1)
+gpio.write(bool(0))
+gpio.close()
+
+print "Top LED Green"
+gpio = GPIO(397, "out")
+gpio.write(bool(1))
+time.sleep(1)
+gpio.write(bool(0))
+gpio.close()
+
+print "Top LED Red"
+gpio = GPIO(437, "out")
+gpio.write(bool(1))
+time.sleep(1)
+gpio.write(bool(0))
+gpio.close()
+
+print "Bottom LED Orange"
+gpio = GPIO(507, "out")
+gpio.write(bool(1))
+time.sleep(1)
+gpio.write(bool(0))
+gpio.close()
+```
+
+## CAN
+The Intel Aero Compute Board includes a MCP2515 CAN controller and MCP2562 CAN transceiver. The controller is connected to the Atom processor via the SPI interface on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as /dev/spidev1.0. (Python spidev libraries)[https://github.com/doceme/py-spidev]
 
