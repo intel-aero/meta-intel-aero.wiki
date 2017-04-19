@@ -18,6 +18,7 @@ Intel Aero Ready to Fly Drone:
 * [Intel Aero Ready to Fly Drone: Getting started PDF](http://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-rtf-drone-getting-started.pdf)
 * [Intel Aero Ready to Fly Drone: Presentation Video](https://www.youtube.com/watch?v=22tXN2RRK7M)
 * [STP file](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/rtf-frame)
+* [Spare parts](http://us.yuneec.com/intelaerodroneparts)
 
 Intel Aero Compute Board:
 * [Intel Aero Compute Board: Hardware Features and Usage](https://communities.intel.com/servlet/JiveServlet/download/453901-164636/Intel_Aero_Compute_Board_Hardware_Feature_Usage_v1.pdf)
