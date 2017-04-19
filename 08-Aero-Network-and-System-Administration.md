@@ -1,6 +1,17 @@
-# [SysAdmin: Ubuntu Installation](#ubuntu)
+# [SysAdmin: Ubuntu Installation](#sysadmin-ubuntu-installation)
+Ubuntu is not supported by Intel on Aero. We are providing a Yocto based image.
 
-# [Networking: Access Point Wifi](#access-point-wifi)
+But you can install it yourself. You can expect an easy installation (boot, wifi, video, storage, USB OTG work).
+
+As you will likely want to use RealSense cameras (ROS, SLAM, collision avoidance, ... ?), please note:
+* librealsense requires kernel patches. The library is currently supporting Ubuntu 16.04 with kernel 4.4.0. Do not install a newer 16.04.02 and stick to Ubuntu 16.04 original image. Please refer to their [official installation page on Ubuntu](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md)
+* To plug an external RealSense camera like the ZR300 or R200, you will need to use a USB3 OTG cable. Not all OTG cables are the same. We successfully tested the "ACON 638528-001 rev 1.0".
+* RealSense cameras require power. We recommend you use a powered hub.
+* _The RealSense camera of the RTF Drone is currently not supported_.
+
+After you have everything installed, you should see the video devices in /dev/video*
+
+# [Networking: Access Point Wifi](#networking-access-point-wifi)
 By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
 
 The IP of Aero is 192.168.8.1 (newer releases) or 192.168.1.1 (older releases). Login is root, no password.
@@ -12,7 +23,7 @@ ssh root@192.168.8.1
 ```
 
 
-# [Networking: Internet Access](#internet-access)
+# [Networking: Internet Access](#networking-internet-access)
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to your Access Point instead of being an Access Point itself.
 
 To change the wifi configuration, connect locally to Aero (with keybaord and screen, or direct USB cable).
