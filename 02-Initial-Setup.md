@@ -90,7 +90,7 @@ md5sum intel-aero-image-intel-aero.iso
   You should see a message like:
   ```shell
   BIOS_VERSION = Aero-01.00.12_Prod
-  OS_VERSION = v1.2
+  OS_VERSION = v1.3
   AIRMAP_VERSION = 1.8
   FPGA_VERSION = 0xc0
   ```
