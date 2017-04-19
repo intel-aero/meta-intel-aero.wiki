@@ -1,4 +1,6 @@
-# [Access Point Wifi](#access-point-wifi)
+# [SysAdmin: Ubuntu Installation](#ubuntu)
+
+# [Networking: Access Point Wifi](#access-point-wifi)
 By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
 
 The IP of Aero is 192.168.8.1 (newer releases) or 192.168.1.1 (older releases). Login is root, no password.
@@ -10,7 +12,7 @@ ssh root@192.168.8.1
 ```
 
 
-# [Internet Access](#internet-access)
+# [Networking: Internet Access](#internet-access)
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to your Access Point instead of being an Access Point itself.
 
 To change the wifi configuration, connect locally to Aero (with keybaord and screen, or direct USB cable).
