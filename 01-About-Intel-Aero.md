@@ -20,6 +20,7 @@ Intel Aero Ready to Fly Drone:
 * [STP file](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/rtf-frame)
 
 Intel Aero Compute Board:
+* [Intel Aero Compute Board: Hardware Features and Usage](https://communities.intel.com/servlet/JiveServlet/download/453901-164636/Intel_Aero_Compute_Board_Hardware_Feature_Usage_v1.pdf)
 * [Intel Aero Compute Board: Product page](https://software.intel.com/en-us/aero/dev-kit)
 * [STL/STP files](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/compute-board)
 
