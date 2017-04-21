@@ -29,13 +29,13 @@ Initialize repo and all repositories:
 
 1. Initialize repository with our manifest
     ```bash
-    repo init https://github.com/intel-aero/intel-aero-manifest.git
+    repo init -u https://github.com/intel-aero/intel-aero-manifest.git
     ```
 
     This will initialize the repositories to the development master branch. You may want to get a previous version instead. For example, to get version v1.3:
 
     ```bash
-    repo init https://github.com/intel-aero/intel-aero-manifest.git -m v1.3.xml -b refs/tags/v1.3
+    repo init -u https://github.com/intel-aero/intel-aero-manifest.git -m v1.3.xml -b refs/tags/v1.3
     ```
 
 1. Download all repositories
