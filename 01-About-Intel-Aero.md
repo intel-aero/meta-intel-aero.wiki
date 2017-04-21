@@ -55,7 +55,7 @@ Assembling:
 # [OSes and SW development methods](#oses-and-sw-development-methods)
 
 ## OSes
-By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with a Yocto Project build already flashed. [Yocto project](https://www.yoctoproject.org/) is an open source set of tools for embedded professionals. The UEFI BIOS is maintained by (InsydeH20)[https://www.insyde.com/insydeh2o-intel-aero].
+By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with a Yocto Project build already flashed. [Yocto project](https://www.yoctoproject.org/) is an open source set of tools for embedded professionals. The UEFI BIOS is maintained by [InsydeH20](https://www.insyde.com/insydeh2o-intel-aero).
 
 Many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). Intel is not supporting nor shipping Ubuntu on Intel Aero, but the community may publish recipes on how to install Ubuntu manually. Ubuntu and other Linux distros may be installed on Intel Aero, but some functionality may or may not work, notably the
 the cameras from the Computer Vision kit.
