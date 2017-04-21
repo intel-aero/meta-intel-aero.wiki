@@ -16,12 +16,19 @@ By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'A
 
 The IP of Aero is 192.168.8.1 (newer releases) or 192.168.1.1 (older releases). Login is root, no password.
 
-Launch a terminal and connect to aero via ssh. Example:
+Launch a terminal and connect to aero via ssh.
 ```bash
 ssh root@192.168.8.1
 # or ssh root@192.168.1.1 for older releases
 ```
 
+On Linux it's possible to use the link-local name rather than fixed IP. Refer to the documentaiton of your
+distro on how to enable it; it's enabled by default on Fedora and [Archlinux's documentation](https://wiki.archlinux.org/index.php/avahi#Hostname_resolution)
+work on several distros:
+
+```bash
+ssh root@intel-aero.local
+```
 
 # [Networking: Internet Access](#networking-internet-access)
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to your Access Point instead of being an Access Point itself.
