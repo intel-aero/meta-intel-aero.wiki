@@ -169,7 +169,7 @@ You can also flash a new version of the firmware directly from the [PX4 reposito
 
 Note: In parallel of the Intel provided PX4 version, [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot.
 
-After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](/meta-intel-aero/wiki/03-First-flight#qgroundcontrol)
+After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](http://qgroundcontrol.org/setup_view)
 
 # [Next steps](#next-steps)
 After flashing, you have a updated working RTF Drone or Compute Board.
