@@ -57,3 +57,7 @@ You will be changed to the build directory. Now type the following command to bu
 ```bash
 bitbake intel-aero-image
 ```
+
+### Flashing
+
+With the image built, it's time to [flash it.](https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup#flashing)
