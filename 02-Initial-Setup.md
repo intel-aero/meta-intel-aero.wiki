@@ -11,11 +11,11 @@ You have the choice between 2 options:
 * connect a USB key, hub, keyboard, mouse and HDMI screen to flash the system and have full local graphical login
 
 Choice 1: Connect a USB key only
-* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3)
+* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3 - [check the cable reference notes](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-ubuntu-installation))
 * USB key to OTG USB cable
 
 Choice 2: Connect all devices
-* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3)
+* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3 - [check the cable reference notes](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-ubuntu-installation))
 * USB hub to OTG cable (optional, only needed if keyboard and USB thumb drive are used at the same time)
 * keyboard, mouse and USB thumb drive (see next chapter on how to build this key)
 * micro HDMI cable to aero
