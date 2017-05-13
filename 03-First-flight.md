@@ -87,16 +87,16 @@ propellers.
       2. To disarm the motors, press the left gimbal stick toward the bottom left. Hold for about 2 seconds. (Figure 7) The motors will stop spinning.
 
    5. Choose the appropriate Flight Mode. Mode numbers below correspond to the default mode assignment. Always have a GCS connected and check modes are as expected before flight. QGroundControl is the recommended GCS.
-      1. INDOOR FLIGHTS: use __Stabilized__ (mode 0) or __Altitude Hold__ (mode 1).
+      1. INDOOR FLIGHTS: use __Manual__ (mode 0) or __Altitude Hold__ (mode 1).
        _Manual flight mode requires reasonable piloting skills. Until you are experienced, use caution while operating in this mode._
-      2. OUTDOOR FLIGHTS: use any of the 3 modes: __Stabilized__ (mode 0), __Altitude Hold__ (mode 1) or __Position Hold (GPS)__ (mode 2). 
+      2. OUTDOOR FLIGHTS: use any of the 3 modes: __Manual__ (mode 0), __Altitude Hold__ (mode 1) or __Position Hold (GPS)__ (mode 2). 
        _It is recommended to use __Position Hold (GPS)__ (mode 2) when flying outdoors for greater flight stability. Note that this mode relies upon the drone locking onto a GPS signal. For best performance, place the drone in an area that has clear line of sight to the sky and wait for 3D lock and low HDOP before attempting to fly in __Position Hold (GPS)__ mode. Connect a GCS to the drone to check everything is ok (see instructions on page 7 “For Developers and Advanced Users” to install and use the QGroundControl application)._
 
-4. Takeoff: Slowly increase throttle by pushing the left gimbal stick upward. When flying in Stabilized flight mode, be especially prepared to compensate for any drift by controlling pitch and roll stick. On __Altitude Hold__ or __Position Hold (GPS)__ the drone will only takeoff after the throttle stick (left one) is more or less above the middle level.
+4. Takeoff: Slowly increase throttle by pushing the left gimbal stick upward. When flying in Manual flight mode, be especially prepared to compensate for any drift by controlling pitch and roll stick. On __Altitude Hold__ or __Position Hold (GPS)__ the drone will only takeoff after the throttle stick (left one) is more or less above the middle level.
 
 5. Land the Drone
    1. It is easier to land the drone using __Position Hold (GPS)__ flight mode, which allows for a more controlled rate of decent and stability.
-   2. Landing safely in __Stabilized__ flight mode requires reasonable piloting skills. Be prepared to control the rate of decent to minimize hard impact with the landing surface.
+   2. Landing safely in __Manual__ flight mode requires reasonable piloting skills. Be prepared to control the rate of decent to minimize hard impact with the landing surface.
 
 6. Automated Landing (Optional)
    1. The drone is pre-programmed at the factory to RETURN TO LAUNCH if communication between the remote control transmitter and the drone is lost. RETURN TO LAUNCH is an automated landing procedure that will fly the drone from wherever it is when the transmitter’s signal was lost back to the location from where it first took off, subject to remaining battery power.
@@ -167,7 +167,7 @@ in Figure 8.
 5. Modifying Flight Modes
    The Flight Mode toggle switch (Figure 4) is pre-programmed to
 
-   __0: Stabilized 1: Altitude Hold 2: Position Hold (GPS)__
+   __0: Manual 1: Altitude Hold 2: Position Hold (GPS)__
 
    These modes are recognized by the PX4 flight control software. It is recommended to use __Position Hold (GPS)__ flight mode (outdoors only) until you become familiar with the flight characteristics of the Intel Aero Ready to Fly Drone. For indoor flights where GPS is not available, the Flight Mode switch must be set to Manual flight mode. Other PX4 flight modes can be programmed using the QGroundControl application (qgroundcontrol.com).
 PLEASE NOTE: Once you have made any modifications to the Flight Mode settings, the default features and factory settings which are assumed in this guide will no longer apply.
