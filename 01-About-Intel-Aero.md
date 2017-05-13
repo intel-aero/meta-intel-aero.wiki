@@ -11,7 +11,7 @@ As a professional, you'll have to follow the laws and regulations of your countr
 # [Intel Aero: resources, support, links](#intel-aero-ressources-support-links)
 
 Intel Aero Ready to Fly Drone:
-* [Intel Aero Ready to Fly Drone: Product page](https://software.intel.com/en-us/aero/drone-dev-kit)
+* [Intel Aero Ready to Fly Drone: Product page and specifications](https://software.intel.com/en-us/aero/drone-dev-kit)
 * [Intel Aero Ready to Fly Drone: Overview](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023271.html)
 * [Intel Aero Ready to Fly Drone: Specifications](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023271.html)
 * [Intel Aero Ready to Fly Drone: Package contents](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023269.html)
