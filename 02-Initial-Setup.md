@@ -118,7 +118,7 @@ Connect the USB drive to Intel Aero using the OTG cable.
 
 If you already have a system with firmware v1.2 or more recent, type the command:
 ```bash
-aero-update-reboot.py
+aero-reboot-update.py
 ```
 If this command does not work, it means you have an older version. Type:
 ```bash
