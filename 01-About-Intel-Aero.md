@@ -137,13 +137,14 @@ Note: LiPo batteries are very dense in energy and can be dangerous is not handle
 In case you plan to fly with your drone: airlines have strict rules regarding the transportation of LiPo batteries.
 
 ## Wall socket power adapter
-The Intel Aero Compute Board does not have a wall socket power adapter and cabling. A barrel cable adapter is provided. Recommended power adapter specs:
+The Intel Aero Compute Board does not have a wall socket power adapter. A barrel cable adapter is provided. Recommended power adapter specs:
   * 5V DC
-  * 3A-15W minimum
+  * 3A,15W minimum
   * cable: 5.5mm x 2.1mm barrel connector (OD / ID), center-pin positive
 
 There is no power adapter provided for the Ready to Fly kit, but you may want to add one if you plan to code for long periods of time and don't want to handle LiPo batteries on your desk. Recommended power adapter specs:
-  * 5V - 16V (12+ V recommended if using for bench testing the motors)
+  * 9V - 16.8V DC at 4A minimum
+  * 12+ V recommended if using for bench testing the motors, power draw at more than idle may exceed the power adapter specifications
   * 4A
   * cable: The Ready to Fly kit already has a XT60 male connector intended for the LiPo battery, but the power supply you'll find will mostly have a 5.5mm male barrel jack plug. That's why you'll need to buy or build a XT60 female to jack 5.5 female cable.
 
