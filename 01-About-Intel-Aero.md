@@ -129,7 +129,7 @@ As LiPo batteries are difficult to ship and most drone developers already have t
 LiPo battery specifications:
 * capacity (4S or 3S), 4000+ mAh
 * connector XT60
-* size: most 4S/3S batteries will fit (for your information the battery we have in our lab is 136mm x 44mm x 28.5mm)
+* size: most 4S/3S batteries will fit (the maximum battery size is 150mm x 50mm x 32mm)
 
 Most LiPo batteries require a LiPo charger-balancer. Some "smart batteries" have a cell balancer included and only require a power adapter.
 
