@@ -144,8 +144,7 @@ The Intel Aero Compute Board does not have a wall socket power adapter. A barrel
 
 There is no power adapter provided for the Ready to Fly kit, but you may want to add one if you plan to code for long periods of time and don't want to handle LiPo batteries on your desk. Recommended power adapter specs:
   * 9V - 16.8V DC at 4A minimum
-  * 12+ V recommended if using for bench testing the motors, power draw at more than idle may exceed the power adapter specifications
-  * 4A
+  * 12+ V at 4A is recommended if using for bench testing the motors. Power draw at more than idle may exceed the power adapter specifications
   * cable: The Ready to Fly kit already has a XT60 male connector intended for the LiPo battery, but the power supply you'll find will mostly have a 5.5mm male barrel jack plug. That's why you'll need to buy or build a XT60 female to jack 5.5 female cable.
 
 Important: DO NOT PLUG IN wall adapter & battery at the same time.
