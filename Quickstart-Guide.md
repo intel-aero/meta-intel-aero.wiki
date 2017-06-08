@@ -30,7 +30,7 @@ Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.o
 ### Get sources
 
     mkdir intel_aero; cd intel_aero;
-    repo init -u https://github.com/intel-aero/intel-aero-manifest.git
+    repo init -u https://github.com/intel-aero/intel-aero-manifest.git -m v1.3.xml -b refs/tags/v1.3.1
     repo sync -j4
 
 ***
