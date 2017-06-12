@@ -51,6 +51,13 @@ Assembling:
 * [Assembling Intel Aero Compute Board, Vision Kit and Enclosure](http://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/aero-platform-uavs-mechanical-assembly-guide.pdf)
 * [Connecting a Pixhawk Flight Controller to the Intel Aero Compute Board](http://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/apu-161110-pixhawk-flight-guide.pdf)
 
+External references:
+* [What is the Intel Aero Platform for UAVs](https://software.intel.com/en-us/articles/what-is-the-intel-aero-platform-for-uavs)
+* [Intel Aero Compute Board Developer Guide for setting up a simulation environment](https://software.intel.com/en-us/articles/intel-aero-compute-board-developer-guide-for-setting-up-a-simulation-environment)
+* [Takeoff and Landing in a Simulator SITL](https://software.intel.com/en-us/articles/takeoff-and-landing-in-a-simulator-sitl)
+* [Intel Aero Compute Board and Intel RealSense Technology for Wi-Fi Streaming of RGB Data](https://software.intel.com/en-us/articles/intel-aero-compute-board-and-intel-realsense-technology-for-wi-fi-streaming-of-rgb-data)
+* [Intel Aero Compute Board and Intel RealSense Technology for Wi-Fi Streaming of RGB and Depth Data](https://software.intel.com/en-us/articles/intel-aero-realsense-streaming-rgb-depth-data)
+* [Using LibRealSense and PCL to Create Point Cloud Data](https://software.intel.com/en-us/articles/using-librealsense-and-pcl-to-create-point-cloud-data)
 
 # [OSes and SW development methods](#oses-and-sw-development-methods)
 
