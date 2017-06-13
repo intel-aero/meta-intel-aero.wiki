@@ -126,35 +126,36 @@ In terms of development environment, you can:
 Intel Aero has two ports of interest for software developers: one micro USB 3.0 OTG and one micro HDMI.
 Cable adapters are NOT included but you'll need them as soon as you want to update the system or plug a screen on Intel Aero.
 You'll need:
-* Mini HDMI cable (or use a mini HDMI adapter)
+* Micro HDMI cable (or use a micro HDMI adapter)
 * USB OTG adapter: you can reuse an old USB 2.0 OTG adapter or buy a new USB 3.0 OTG adapter.
 * If you plan to plug a mouse, keyboard, plus the USB thumb key used to flash the system, you'll need a USB hub. If you plan to plug on top of that some big USB devices like cameras, pick a powered USB 3.0 hub.
 
-## Powering the Intel Aero Ready to Fly kit
+## Powering the Intel Aero Ready to Fly Drone for developers
 If you plan to fly, you'll need a LiPo battery.
 As LiPo batteries are difficult to ship and most drone developers already have their batteries and chargers, a battery is not included in the Ready to Fly kit.
 LiPo battery specifications:
-* capacity (4S or 3S), 4000+ mAh
+* capacity (4S or 3S)
 * connector XT60
 * size: most 4S/3S batteries will fit (the maximum battery size is 150mm x 50mm x 32mm)
+* Note that a 4000 mAh battery will last about 24 minutes while hovering
 
 Most LiPo batteries require a LiPo charger-balancer. Some "smart batteries" have a cell balancer included and only require a power adapter.
 
-Note: LiPo batteries are very dense in energy and can be dangerous is not handled properly. If you are not already a RC Hobbyist, working with a professional or joining a RC club may be a good idea.
-In case you plan to fly with your drone: airlines have strict rules regarding the transportation of LiPo batteries.
+Note: LiPo batteries are very dense in energy and can be dangerous is not handled properly. If you are not already a RC Hobbyist, then working with a professional or joining a RC club may be a good idea.
+In case you plan to fly with your drone, be aware that airlines have strict rules regarding the transportation of LiPo batteries.
 
 ## Wall socket power adapter
 The Intel Aero Compute Board does not have a wall socket power adapter. A barrel cable adapter is provided. Recommended power adapter specs:
   * 5V DC
-  * 3A,15W minimum
+  * 3A (15 watts) minimum
   * cable: 5.5mm x 2.1mm barrel connector (OD / ID), center-pin positive
 
-There is no power adapter provided for the Ready to Fly kit, but you may want to add one if you plan to code for long periods of time and don't want to handle LiPo batteries on your desk. Recommended power adapter specs:
-  * 9V - 16.8V DC at 4A minimum
-  * 12+ V at 4A is recommended if using for bench testing the motors. Power draw at more than idle may exceed the power adapter specifications
-  * cable: The Ready to Fly kit already has a XT60 male connector intended for the LiPo battery, but the power supply you'll find will mostly have a 5.5mm male barrel jack plug. That's why you'll need to buy or build a XT60 female to jack 5.5 female cable.
+There is no power adapter provided for the Ready to Fly Drone, but you may want to add one if you plan to code for long periods of time and don't want to handle LiPo batteries on your desk. Recommended power adapter specs:
+  * 9V - 16.8V DC at 4A minimum   (this covers the voltage ranges for 3S and 4S batteries)
+  * 12V DC at 4A is recommended if using for bench testing the motors. Power draw at more than idle may exceed the power adapter specifications
+  * cable: The Ready to Fly Drone already has a XT60 male connector intended for the LiPo battery, but the power supply you'll find will mostly have a 5.5mm male barrel jack plug. That's why you'll need to buy or build a XT60 female to jack 5.5 female cable.
 
-Important: DO NOT PLUG IN wall adapter & battery at the same time.
+Important: DO NOT CONNECT both a wall adapter & battery at the same time.
 
 [Intel Aero Ready to Fly XT60 connector](/intel-aero/Documents/raw/master/doc_photos/cables_XT60_small.jpg)
 
