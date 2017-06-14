@@ -6,6 +6,7 @@ Intel Aero Ready to Fly Drone:
 * [Intel Aero Ready to Fly Drone: Specifications](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023271.html)
 * [Intel Aero Ready to Fly Drone: Package contents](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023269.html)
 * [Intel Aero Ready to Fly Drone: Getting started PDF](http://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-rtf-drone-getting-started.pdf)
+* [Intel Aero Ready to Fly Drone: Getting started](https://www.intel.com/content/www/us/en/support/drones/development-drones/000023270.html)
 * [Intel Aero Ready to Fly Drone: Presentation Video](https://www.youtube.com/watch?v=22tXN2RRK7M)
 * [STP file](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/rtf-frame)
 * [Spare parts](http://us.yuneec.com/intelaerodroneparts)
@@ -14,20 +15,25 @@ Intel Aero Compute Board:
 * [Intel Aero Compute Board: Hardware Features and Usage](https://communities.intel.com/servlet/JiveServlet/download/453901-164636/Intel_Aero_Compute_Board_Hardware_Feature_Usage_v1.pdf)
 * [Intel Aero Compute Board: Product page](https://software.intel.com/en-us/aero/dev-kit)
 * [STL/STP files](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/compute-board)
+* [Hardware Features and Usage for the Intel Aero Compute Board](https://www.intel.com/content/www/us/en/support/drones/development-drones/000023602.html)
 
 Intel Aero Vision Kit:
 * [Intel Aero Vision Kit: Product page](https://software.intel.com/en-us/aero/vision-kit)
 * [Intel Aero Vision Kit: Presentation Video](https://www.youtube.com/watch?v=B_ahdR4od2Q)
+* [Connecting the Intel RealSense Camera R200 to the Intel Aero Compute Board](https://www.intel.com/content/www/us/en/support/boards-and-kits/000023235.html)
 
 Intel Aero Enclosure kit:
 * [Intel Aero Enclosure kit](https://software.intel.com/en-us/aero/enclosure)
 * [STL/STP files](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/enclosure-kit)
+* [Mechanical Assembly Guide for Intel Aero Platform for UAVs ](https://www.intel.com/content/www/us/en/support/boards-and-kits/000023057.html)
 
 Support:
 * [This documentation wiki on github](https://github.com/intel-aero/meta-intel-aero/wiki)
 * [Intel Aero official support forum](https://communities.intel.com/community/tech/intel-aero)
 * [Intel RealSense official support forum](https://communities.intel.com/community/tech/realsense)
 * [Return Requests for Intel Aero Products](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023364.html)
+* [Frequently Asked Questions for the Intel Aero Ready to Fly Drone](https://www.intel.com/content/www/us/en/support/drones/development-drones/000023469.html)
+* [Drivers and Downloads](https://www.intel.com/content/www/us/en/support/drones/development-drones/intel-aero-products/intel-aero-compute-board.html)
 
 Software:
 * [Intel Aero Sources: github.com/intel-aero](https://github.com/intel-aero/meta-intel-aero)
