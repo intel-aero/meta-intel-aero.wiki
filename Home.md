@@ -20,6 +20,10 @@
 # [Intel Aero Ecosystem](09-Intel-Aero-Ecosystem)
 * Airmap
 
+# [External documentations](99-External-Links)
+* Specifications
+* Assembly Guide
+* Support links
 
 # [Temporary documentation, for reference](#temporary-documentation-for-reference)
 **Welcome to the meta-intel-aero wiki!**
