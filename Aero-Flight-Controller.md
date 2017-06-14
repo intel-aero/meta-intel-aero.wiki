@@ -9,7 +9,7 @@
 
 * The pin functions from the Aero Flight Controller may vary according to the STM32's pinmux configuration. This diagram reflects the original assignment when the Aero Ready to Fly Drone first shipped and may change in the future.
 
-* The CAN bus transceiver is currently not enabled in software and cannot be used at the same time as USART1 (Motors)
+* The Flight Controller hardware contains a CAN bus transceiver that is not shown in the block diagram because it cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.
 
 ## Aero Flight Controller Components Usage
      < details >
