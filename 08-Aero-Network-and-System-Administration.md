@@ -1,11 +1,3 @@
-# [SysAdmin: Ubuntu Installation](#sysadmin-ubuntu-installation)
-Ubuntu is not supported by Intel on Aero. We are providing a Yocto based image.
-
-But you can install it yourself. You can expect an easy installation (boot, wifi, video, storage, USB OTG work).
-
-Some features, like the USB3 or RealSense connector, are not currently working with the default Ubuntu installation.
-
-
 # [Networking: Access Point Wifi](#networking-access-point-wifi)
 By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
 
