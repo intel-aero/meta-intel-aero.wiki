@@ -171,6 +171,68 @@ Note: In parallel of the Intel provided PX4 version, [ArduPilot.org](http://ardu
 
 After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](http://qgroundcontrol.org/setup_view)
 
+# [Calibration](#calibration)
+## Calibration?
+The Inertial Motion Unit (IMU) and compass used by the Intel Aero Flight Controller to stabilize the drone need to be calibrated. When you receive the RTF Drone from the factory, it is already calibrated.
+But after you flash the flight controller, the calibration settings are not valid anymore. You need to recalibrate.
+
+You'll need a computer or tablet running [QGroundControl (QGC)](http://qgroundcontrol.com/downloads/) and connected to the Intel Aero access point (called "Aero-*", password "1234567890").
+
+Open up QGroundControl and ensure the GPS and Battery are active “colored black” and have basic functionality in the top panel:
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_01.png)
+
+Navigate to the Airframe menu and select “Reset” to reset the drone’s airframe configuration. Select “Apply and Restart” and restart the drone
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_02.png)
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_03.png)
+
+Wait 1 minute after the drone powers on, and reconnect to its AP.
+
+QGroundControl may need to be restarted to reconnect to the drone.
+
+Press the Bind button on the Spektrum Transmitter while turning it on and ensure a series of 3 fast continuous fast beeps are heard.
+
+On QGroundControl, navigate to the Radio menu and select “Calibrate”.
+
+Follow the instructions to calibrate the transmitter, selecting “Next” after each change
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_04.png)
+
+Navigate to the Sensors menu. Select “Ok” to start the sensor calibration process
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_05.png)
+
+Select Compass menu and press “Ok” to start the calibration process
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_06.png)
+
+Position then rotate the drone as indicated in each of the 6 figures
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_07.png)
+
+Select Gyroscope menu and it will start automatically. Wait until it completes
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_08.png)
+
+Select Accelerometer menu. Position the drone in each of the positions until each of the 6 are marked as green and “Completed"
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_09.png)
+
+Select the Level Horizon menu and select “Ok”. The calibration will start and stop automatically
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_10.png)
+
+Navigate to Flight Modes and set the following 3 modes:
+* Flight Mode 1 – Position
+* Flight Mode 4 – Altitude
+* Flight Mode 5 – Unassigned
+
+![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_11.png)
+
+When this procedure is finished, you should be able to get data in QGC from the drone (ex: GPS coordinates) but also act on the drone (ex: ARM motors, without propellers first).
+
 # [Next steps](#next-steps)
 After flashing, you have a updated working RTF Drone or Compute Board.
 
