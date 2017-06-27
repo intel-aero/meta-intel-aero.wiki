@@ -54,3 +54,8 @@ External references:
 * [Intel Aero Compute Board and Intel RealSense Technology for Wi-Fi Streaming of RGB Data](https://software.intel.com/en-us/articles/intel-aero-compute-board-and-intel-realsense-technology-for-wi-fi-streaming-of-rgb-data)
 * [Intel Aero Compute Board and Intel RealSense Technology for Wi-Fi Streaming of RGB and Depth Data](https://software.intel.com/en-us/articles/intel-aero-realsense-streaming-rgb-depth-data)
 * [Using LibRealSense and PCL to Create Point Cloud Data](https://software.intel.com/en-us/articles/using-librealsense-and-pcl-to-create-point-cloud-data)
+
+Instructables:
+* [Propeller Guards] (https://www.instructables.com/id/Intel-Aero-Drone-Adding-Propeller-Guards/)
+* [Leg extensions] (https://www.instructables.com/id/Intel-Aero-Drone-Adding-Leg-Extensions/)
+* [More...] (https://www.instructables.com/member/intel-aero/)
