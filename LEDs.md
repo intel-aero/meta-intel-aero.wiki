@@ -69,3 +69,6 @@ To turn it off:
       sleep 1
       echo $i > /sys/class/gpio/unexport
     done
+
+# ESC LED
+There are two LEDs located under each ESC, however, these cannot be controlled. When they are blinking, this means the flight controller is operational. During update to either the flight controller or FPGA these LEDs will stop blinking.
