@@ -24,6 +24,7 @@
 * Specifications
 * Assembly Guide
 * Support links
+* Instructables 
 
 # [Temporary documentation, for reference](#temporary-documentation-for-reference)
 **Welcome to the meta-intel-aero wiki!**
