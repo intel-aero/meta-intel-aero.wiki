@@ -56,6 +56,6 @@ External references:
 * [Using LibRealSense and PCL to Create Point Cloud Data](https://software.intel.com/en-us/articles/using-librealsense-and-pcl-to-create-point-cloud-data)
 
 Instructables:
-* [Propeller Guards] (https://www.instructables.com/id/Intel-Aero-Drone-Adding-Propeller-Guards/)
-* [Leg extensions] (https://www.instructables.com/id/Intel-Aero-Drone-Adding-Leg-Extensions/)
-* [More...] (https://www.instructables.com/member/intel-aero/)
+* [Propeller Guards](https://www.instructables.com/id/Intel-Aero-Drone-Adding-Propeller-Guards/)
+* [Leg extensions](https://www.instructables.com/id/Intel-Aero-Drone-Adding-Leg-Extensions/)
+* [More...](https://www.instructables.com/member/intel-aero/)
