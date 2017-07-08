@@ -5,7 +5,7 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 * what's the general software architecture
 * how to use yocto or ubuntu or the linux OS of choice in a container
 
-# [PyMAVLINK hello world](#pymavlink-hello-world)
+# [Hello world in PyMAVLINK](#hello-world-pymavlink)
 Here's a simple python script using the basic pymavlink wrapper to arm the motors for 3 seconds.
 Arming the motors is the simplest action we can test to show everything is connected.
 Note: we're using `tcp:127.0.0.1:5760` to connect to the flight controller, as we'll do for all the following examples.
@@ -30,7 +30,7 @@ mav.mav.command_long_send(mav.target_system, mav.target_component,
                           0, 0, 0, 0, 0, 0)
 ```
 
-# [DroneKit hello world](#dronekit-hello-world)
+# [Hello world in DroneKit](#hello-world-dronekit)
 It’s important to know the basics of MAVLINK, as it the base of all communications with the Flight Controllers.
 But coding frames with python-mavlink is not developer friendly.
 DroneKit, developed by [3D Robotics](http://3drobotics.com), is one of the friendly python abstractions available under Apache v2 Licence : [python.dronekit.io](http://python.dronekit.io) 
@@ -59,6 +59,30 @@ print "Disarming"
 vehicle.armed   = False
 
 ```
+
+# [Hello world in PyMAVProxy](#hello-world-PyMAVProxy)
+
+On top of being a developer friendly layer on top of MAVLINK, MAVProxy was designed to bridge the gap between programming-only libraries like DroneKit and graphical-only tools like QGroundControl.
+Check: [ardupilot.github.io/MAVProxy](http://ardupilot.github.io/MAVProxy)
+Some people use it on a remote computer to control the drone and have optional user interfaces to complex functions, but you an use on the drone itself for autonomous drone development.
+To install on Intel Aero:
+```shell
+pip install MAVProxy
+```
+
+__UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
+
+Launch the shell
+```shell
+mavproxy.py --master=tcp:127.0.0.1:5760 --quadcopter
+```
+And type a few commands to arm/disarm the motors:
+```shell
+arm throttle
+disarm
+bat
+```
+
 
 # [Peripherals](#peripherals)
 
