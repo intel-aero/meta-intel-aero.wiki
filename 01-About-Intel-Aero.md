@@ -161,8 +161,5 @@ Important: DO NOT CONNECT both a wall adapter & battery at the same time.
 
 [link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_XT60.jpg)
 
-![Power supply jack connector](/intel-aero/Documents/raw/master/doc_photos/cables_jack_small.jpg)
-
-![link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_jack.jpg)
 
 
