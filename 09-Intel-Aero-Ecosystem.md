@@ -1,5 +1,17 @@
+# [Drotek](#drotek)
+Drotek is building a professional autonomous drones and 4x4 rovers based on Intel Aero to support their professional drone services strategy.
+
+Drotek CEO Jerome Perin: *“With Intel Aero compute board and sensors, we’ve been able to move from idea to production quickly and spend more time focusing on our clients.”*
+
+Website: [drotek.com](http://drotek.com)
+
 # [ArduPilot](#ardupilot)
-By default Intel is proposing and supporting PX4 on the Aero Flight Controller, but [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot.
+
+For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you have the choice of flashing Ardupilot. It's documented [on this page.](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html).
+
+# [PX4](#ardupilot)
+
+For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you have the choice of flashing PX4. It's documented [on this page.](https://dev.px4.io/en/flight_controller/intel_aero.html).
 
 # [Airmap](#airmap)
 ## Why Airmap ?
