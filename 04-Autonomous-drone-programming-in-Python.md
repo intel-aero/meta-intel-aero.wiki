@@ -87,8 +87,13 @@ bat
 # [Peripherals](#peripherals)
 
 ## Intel Aero board LEDs
-There's a multicolor LED on top of the board (if the board is in the enclosure, you can see the light from  the white cable hole), and an orange LED under the board.
-And here is a sample code to test all the colors:
+There's a multicolor LED on top of the board (if the board is in the enclosure, you can see the light from  the white cable hole), and an orange LED under the board. As the LEDs are enclosed in the Ready-To-Fly design, it is not very useful. But if you build your own drone design or enclosing you may want to let the LEDs visible and use them.
+To install the IO module:
+```shell
+pip install python-periphery
+```
+
+And here is a sample code to test all the LED colors:
 
 ```python
 import time
