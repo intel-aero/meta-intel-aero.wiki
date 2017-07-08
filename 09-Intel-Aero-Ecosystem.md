@@ -33,7 +33,7 @@ Follow documentation at [https://www.airmap.com/intel-docs/](https://www.airmap.
 
 Integrate with the AirMap Platform by signing up as a developer at [https://developers.airmap.com/](https://developers.airmap.com/) to create new applications and manage your AirMap credentials required to authenticate your requests
 
-#[Dronesmith](#dronesmith)
+# [Dronesmith](#dronesmith)
 From [Dronesmith.io](http://dronesmith.io/):
 
 ## For Enterprises
