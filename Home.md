@@ -23,6 +23,8 @@
 * Ardupilot
 * PX4
 * Airmap
+* Dronesmith
+* FlytBase
 
 # [External documentations](99-External-Links)
 * Specifications
