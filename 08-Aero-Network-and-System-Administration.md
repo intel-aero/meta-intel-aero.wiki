@@ -142,5 +142,43 @@ docker rm aero-demo
 docker rmi guermonprez/aero-demo
 ```
 
+# [SysAdmin: Docker ROS](#sysadmin-docker-ros)
+As seen in the module `B4 - Architecture - Software Architecture` of the course, ROS is important and a popular choice in education.
+We'll run ROS from a reference docker image called `ros`. It is based on Ubuntu.
+```
+docker run -it --name aero-ros -h aero-ros --privileged ros
+```
+Then install the necessary packages:
+```
+apt-get update
+apt-get install ros-kinetic-mavros iproute2 ros-kinetic-image-view openssh-client
+apt-get install ros-kinetic-librealsense ros-kinetic-realsense-camera
+# it may take a while ...
+```
+Open a second terminal on Intel Aero Yocto layer. When the previous `apt-get install` command is finished, commit the changes to create a new personalized local image:
+```
+docker commit aero-ros guermonprez/aero-ros
+docker images
+```
+
+When this image is saved, we can launch ROS.
+In the first terminal (running ubuntu-ros), launch:
+```
+roscore
+```
+
+In the second terminal (running yocto), launch a shell to the `ubuntu-ros` layer:
+```
+docker exec -i -t aero-ros /ros_entrypoint.sh bash
+```
+And launch the `mavros` ROS module. The only specific argument is the URL to access the flight controller:
+```
+rosrun mavros mavros_node _fcu_url:=tcp://172.17.0.1:5760 _system_id:=2
+```
+You now have a working ROS installation, with modules:
+* MAVROS for the flight controller access
+* Intel RealSense for the 3D sensor access
+* ROS modules like `image-view` to get images from cameras
+
 
 
