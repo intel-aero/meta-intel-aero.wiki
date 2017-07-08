@@ -10,7 +10,61 @@ That's why we think it is a good solution to prototype quickly and efficiently.
 
 But the choice is yours. You have access to the board as root and can code in the language of your choice. We also document C/C++ programming following the Yocto Project methods, as it may be interesting for production embedded engineers.
 
+# [PyMAVLINK hello world](#pymavlink-hello-world)
+Here's a simple python script using the basic pymavlink wrapper to arm the motors for 3 seconds.
+Arming the motors is the simplest action we can test to show everything is connected.
+Note: we're using tcp:127.0.0.1:5760 to connect to the flight controller, as we'll do for all the following examples.
+
+__UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
+
+```python
+#!/usr/bin/python
+from __future__ import print_function
+
+import pymavlink.mavutil as mavutil
+import sys
+
+mav = mavutil.mavlink_connection('tcp:127.0.0.1:5760')
+mav.wait_heartbeat()
+mav.mav.command_long_send(mav.target_system, mav.target_component,
+                          mavutil.mavlink.MAV_CMD_COMPONENT_ARM_DISARM, 0, 1,
+                          0, 0, 0, 0, 0, 0)
+sleep(3)
+mav.mav.command_long_send(mav.target_system, mav.target_component,
+                          mavutil.mavlink.MAV_CMD_COMPONENT_ARM_DISARM, 0, 0,
+                          0, 0, 0, 0, 0, 0)
+```
+
 # [DroneKit hello world](#dronekit-hello-world)
+It’s important to know the basics of MAVLINK, as it the base of all communications with the Flight Controllers.
+But coding frames with python-mavlink is not developer friendly.
+DroneKit, developed by (3D Robotics)[http://3drobotics.com], is one of the friendly python abstractions available under Apache v2 Licence : (python.dronekit.io)[http://python.dronekit.io] 
+To install on Intel Aero:
+```shell
+pip install dronekit
+```
+__UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
+
+Here's the code, still arming the motors for 5 seconds:
+```python
+#!/usr/bin/python
+from dronekit import connect, VehicleMode, LocationGlobalRelative
+import time
+
+vehicle = connect('tcp:127.0.0.1:5760', wait_ready=True)
+print "Arming motors:"
+vehicle.mode    = VehicleMode("GUIDED")
+vehicle.armed   = True
+while not vehicle.armed:
+        print "  Waiting for arming to be finished"
+        time.sleep(1)
+print "Keeping motors armed for 5s"
+time.sleep(5)
+print "Disarming"
+vehicle.armed   = False
+
+```
+
 We'll present samples for two setups:
 * Intel Aero Ready To Fly Drone, running _Yocto as provided and supported by Intel_. The RTF kit includes the Intel Aero Flight controller and the R200 Intel Real Sense 3D Camera.
 * Intel Aero Compute board, where you could install Ubuntu/Debian/... (but it comes with Yocto, like the RTF kit). _Ubuntu is not currently supported by Intel on Aero_ and is only partially working on this platform. The Compute Board does not include a flight controller, but you can use a simulated software "SITL" flight controller, and plug the FC of your choice. We'll add various USB devices using the USB OTG port, like RealSense cameras and USB modem.
