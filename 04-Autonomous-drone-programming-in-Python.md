@@ -83,8 +83,10 @@ disarm
 bat
 ```
 
-# [Hello world in PyMAVProxy](#hello-world-PyMAVProxy)
+# [Networked drone in WebSockets](#network-ws)
 Please refer to the module `D2 - Software - Networked Drone` of the course for more information about the following codes.
+
+__UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
 
 The Python websocket API on Intel Aero:
 ```
@@ -135,8 +137,45 @@ result = ws.recv()
 print("Received '%s'" % result)
 ws.close()
 ```
+# [Networked drone in MQTT](#network-mqtt)
+Please refer to the module `D2 - Software - Networked Drone` of the course for more information about the following codes.
 
+To install the Python MQTT API on Intel Aero (should be there already):
+```
+pip install paho-mqtt 
+```
+A [MQTT client in your browser](https://chrome.google.com/webstore/detail/mqttlens/hemojaaeigabkbcookmlgmdigohjobjm?hl=en), to generate a message posting.
 
+__UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
+
+Here's the client code, running on Intel Aero:
+
+```python
+import paho.mqtt.client as mqtt
+from dronekit import connect, VehicleMode, LocationGlobalRelative
+import time
+vehicle = connect('tcp:127.0.0.1:5760', wait_ready=True)
+vehicle.mode    = VehicleMode("GUIDED")
+print("Flight Controller Connected")
+
+def on_connect(client, userdata, rc):
+	print("Client connected ")
+	client.subscribe("aero-paul")
+def on_message(client, userdata, msg):
+	print("Arming motors ("+msg.topic+"/"+str(msg.payload)+")")
+	vehicle.armed   = True                                   
+	while not vehicle.armed:                                 
+		time.sleep(1)                           
+	time.sleep(5)                                   
+	print("Disarming")                            
+	vehicle.armed   = False                       
+
+client = mqtt.Client()
+client.on_connect = on_connect
+client.on_message = on_message
+client.connect("test.mosquitto.org", 1883, 60)
+client.loop_forever()
+```
 
 # [Peripherals](#peripherals)
 
