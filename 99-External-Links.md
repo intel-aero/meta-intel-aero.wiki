@@ -1,5 +1,11 @@
 # [Intel Aero: resources, support, links](#intel-aero-ressources-support-links)
 
+Open Source Course:
+* [Main page](https://github.com/intel-aero/Documents/tree/master/course)
+* [Youtube playlist](https://www.youtube.com/playlist?list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o)
+* [Slides, in PPTX](https://github.com/intel-aero/Documents/blob/master/course/pptx)
+* [Slides, in PDF](https://github.com/intel-aero/Documents/blob/master/course/pdf)
+
 Intel Aero Ready to Fly Drone:
 * [Intel Aero Ready to Fly Drone: Product page and specifications](https://software.intel.com/en-us/aero/drone-dev-kit)
 * [Intel Aero Ready to Fly Drone: Overview](http://www.intel.com/content/www/us/en/support/boards-and-kits/intel-aero-kits/000023271.html)
