@@ -33,6 +33,22 @@ Follow documentation at [https://www.airmap.com/intel-docs/](https://www.airmap.
 
 Integrate with the AirMap Platform by signing up as a developer at [https://developers.airmap.com/](https://developers.airmap.com/) to create new applications and manage your AirMap credentials required to authenticate your requests
 
+#[Dronesmith](#dronesmith)
+From [Dronesmith.io](http://dronesmith.io/):
+
+## For Enterprises
+We provide fully architected custom solutions. With enhanced security and dedicated support, we offer the scalability and reliability that an enterprise demands.
+Whether you are looking for an on-premise or in-cloud solution, our microservice based applications removes inconsistencies among platforms and languages.
+
+## For Developers
+Dronesmith Suite consists of a variety of drone app building tools, including flight control RESTful APIs, virtual simulator, analytics tools, and sensor APIs.
+We streamline the complexity of hardware, so that you can focus on building great apps. Develop once and have it run on any MavLink-based drone.
+
+## For Drone Makers
+Connect your drone to the internet with Luci and get access to an ecosystem of drone apps built on Dronesmith tools.
+Does your drone have Luci-like hardware architecture? Consult with our solutions engineer to evaluate your project’s compatibility with the rest of our Dronesmith tools.
+
+
 # [FlytBase](#flytbase)
 From [FlytBase](https://flytbase.com/): *FlytBase is the next generation platform for commercial drone applications. It is by design open for developers to build advanced drone applications using its open APIs. FlytBase offers FlytOS which is a software framework for drones along with FlytSIM, the simulation environment and FlytSDKs, the web and mobile app development kits.*
 
