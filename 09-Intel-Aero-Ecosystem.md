@@ -3,7 +3,7 @@ Drotek is building a professional autonomous drones and 4x4 rovers based on Inte
 
 Drotek CEO Jerome Perin: *“With Intel Aero compute board and sensors, we’ve been able to move from idea to production quickly and spend more time focusing on our clients.”*
 
-Website: [drotek.com](http://drotek.com)
+Website: [drotek.com](http://drotek.com/en)
 
 # [ArduPilot](#ardupilot)
 
