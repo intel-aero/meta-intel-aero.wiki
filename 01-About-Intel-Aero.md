@@ -2,7 +2,8 @@
 
 Intel Aero is a set of components to help drone developers design and build their own drones:
 * __Drone hardware integrators__ can use the individual components : Intel Aero Compute Board, Intel Aero Vision Accessory Kit, Intel Aero Enclosure Kit
-* __Software developers__ can use the Intel Aero Ready To Fly ("RTF") kit to start coding and run flight tests without assembling a drone themselves. Important: this kit is not a consumer product but a software development kit for professionals. If you are looking for a consumer product, we highly recommend Yuneec's [Typhoon H](https://www.yuneec.com/en_US/products/typhoon/h/overview.html).
+* __Software developers__ can use the Intel Aero Ready To Fly ("RTF") drone to start coding and run flight tests without assembling a drone themselves. Important: this kit is not a consumer product but a software development kit for professionals. If you are looking for a consumer product, we highly recommend Yuneec's [Typhoon H](https://www.yuneec.com/en_US/products/typhoon/h/overview.html).
+* __Professors__ can directly use the Intel Aero Ready To Fly ("RTF") drone to build their autonomous drone course. We provide an [open source reference course](Intel Aero Ready To Fly ("RTF") drone) for you to help build your own. We can also help with pedagogical consulting (paul.guermonprez@intel.com) to find the best way to introduce the topic in your existing course.
 
 Typically, a professional drone project targeting production and certification would require a collaboration between hardware and software specialists. Both could start working in parallel and end up with a product using Intel Aero Compute Board, probably Intel RealSense 3D sensors, your choice of motors, propellers frame and a software you would develop for your specific needs.
 
@@ -64,14 +65,16 @@ External references:
 ## OSes
 By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with a Yocto Project build already flashed. [Yocto project](https://www.yoctoproject.org/) is an open source set of tools for embedded professionals. The UEFI BIOS is maintained by [InsydeH20](https://www.insyde.com/insydeh2o-intel-aero).
 
-Many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). Intel is not supporting nor shipping Ubuntu on Intel Aero, but the community may publish recipes on how to install Ubuntu manually. Ubuntu and other Linux distros may be installed on Intel Aero, but some functionality may or may not work, notably the
-the cameras from the Computer Vision kit.
+Many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). That's why Intel Aero is supporting linux containers, or docker. In some ways, dockers are like virtual machines. With docker, you can run an Ubuntu container on Intel Aero.
+
+To learn more about docker, check our [course modules](https://github.com/guermonprez/autonomous-drone-engineer-course) `B4 - Architecture - Software Architecture` and `D3 - Software - Docker Containers`.
 
 ## Development languages
 You are then free to code in the language of your choice. Typical choices by drone software developers include:
 * C/C++ programming
 * Python high level programming and prototyping, with a proposed selection of libraries for flight control and computer vision
 * ROS, the [Robotic Operating System](http://www.ros.org/). A basic installation is provided by Intel on our Yocto binary build.
+We will focus on documentation on Python and ROS.
 
 ## Development environments
 In terms of development environment, you can:
