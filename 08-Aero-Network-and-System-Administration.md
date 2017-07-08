@@ -110,25 +110,37 @@ CMD ["/usr/sbin/sshd", "-D"]
 ```
 
 Then launch the creation process:
-`docker build -t "guermonprez/aero-demo" .`
+```
+docker build -t "guermonprez/aero-demo" .
+```
 It will download the Ubuntu docker, if needed. Then run `apt-get install` and all the commands.
 Instantiate the container, listening on port 2222:
-`docker run -d --name aero-demo -h aero-demo -p 2222:22 guermonprez/aero-demo`
+```
+docker run -d --name aero-demo -h aero-demo -p 2222:22 guermonprez/aero-demo
+```
 Open a direct shell on the image:
-`docker exec -i -t aero-demo bash`
+```
+docker exec -i -t aero-demo bash
+```
 Or a ssh connection from your station, first to the Yocto layer:
 (change the IP to reflect the drone's IP on YOUR NETWORK)
 `ssh root@192.168.0.13`
 Then to the docker instance (here ubuntu):
-`ssh root@192.168.0.13 -p 2222
+```
+ssh root@192.168.0.13 -p 2222
+```
 
 To list container instances, and stop ours:
-`docker ps`
-`docker stop aero-demo`
+```
+docker ps
+docker stop aero-demo
+```
 List images, and delete our instance and image created:
-`docker images`
-`docker rm aero-demo`
-`docker rmi guermonprez/aero-demo`
+```
+docker images
+docker rm aero-demo
+docker rmi guermonprez/aero-demo
+```
 
 
 
