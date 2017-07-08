@@ -157,7 +157,7 @@ There is no power adapter provided for the Ready to Fly Drone, but you may want 
 
 Important: DO NOT CONNECT both a wall adapter & battery at the same time.
 
-[Intel Aero Ready to Fly XT60 connector](/intel-aero/Documents/raw/master/doc_photos/cables_XT60_small.jpg)
+![Intel Aero Ready to Fly XT60 connector](/intel-aero/Documents/raw/master/doc_photos/cables_XT60_small.jpg)
 
 [link to the hi-resolution photo](/intel-aero/Documents/raw/master/doc_photos/cables_XT60.jpg)
 
