@@ -33,3 +33,9 @@ From [Airmap website](https://www.airmap.com/): AirMap is the leading global pro
 Follow documentation at [https://www.airmap.com/intel-docs/](https://www.airmap.com/intel-docs/) to know how to use above services
 
 Integrate with the AirMap Platform by signing up as a developer at [https://developers.airmap.com/](https://developers.airmap.com/) to create new applications and manage your AirMap credentials required to authenticate your requests
+
+* [FlytBase](#flytbase)
+From [FlytBase](https://flytbase.com/): *FlytBase is the next generation platform for commercial drone applications. It is by design open for developers to build advanced drone applications using its open APIs. FlytBase offers FlytOS which is a software framework for drones along with FlytSIM, the simulation environment and FlytSDKs, the web and mobile app development kits.*
+
+Instructions on how to install FlytBase are available [on this page](http://docs.flytbase.com/docs/FlytOS/GettingStarted/AeroGuide.html) but a new, simpler, docker based installation procedure is being validated.
+
