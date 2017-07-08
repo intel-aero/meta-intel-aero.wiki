@@ -67,7 +67,7 @@ By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with 
 
 Many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). That's why Intel Aero is supporting linux containers, or docker. In some ways, dockers are like virtual machines. With docker, you can run an Ubuntu container on Intel Aero.
 
-To learn more about docker, check our [course modules](https://github.com/guermonprez/autonomous-drone-engineer-course) `B4 - Architecture - Software Architecture` and `D3 - Software - Docker Containers`.
+To learn more about docker, check our [course modules](https://github.com/intel-aero/Documents/tree/master/course) `B4 - Architecture - Software Architecture` and `D3 - Software - Docker Containers`.
 
 ## Development languages
 You are then free to code in the language of your choice. Typical choices by drone software developers include:
