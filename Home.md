@@ -13,8 +13,9 @@
 * First flight with the remote
 
 # [Autonomous drone programming in Python](04-Autonomous-drone-programming-in-Python)
-* Why Python
-* DroneKit hello world
+* Why Python?
+* DroneKit hello world with PyMAVLINK, PyDroneKit, PyMAVProxy
+* Networked Drone with WebSockets, MQTT
 * IO access
 
 # [Intel Aero Ecosystem](09-Intel-Aero-Ecosystem)
