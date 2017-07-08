@@ -9,7 +9,7 @@
 * Connection
 * Flashing
 
-# [First flight and simulation](03-First-flight)
+# [First flight](03-First-flight)
 * First flight with the remote
 
 # [Autonomous drone programming in Python](04-Autonomous-drone-programming-in-Python)
