@@ -15,7 +15,7 @@ For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you ha
 
 # [Airmap](#airmap)
 
-From [Airmap.com](https://www.airmap.com/): AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.
+From [Airmap.com](https://www.airmap.com/): *AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.*
 
 [AirMap SDK](https://www.airmap.com/intel/) is available on Intel Aero Compute Board Yocto build. AirMap Services supported:
 * Connect to extensive database of flight advisories
