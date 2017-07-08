@@ -19,7 +19,7 @@ Tethering (AP mode) as True;
 connection id, you will use it on the next command (and remember you can use tab
 completion so you don't have to type everything, or better just to copy and paste the
 connection id on the command below);
-9) Run the command: **connect wifi < connection id >​**, in which < connection id > should be
+9) Run the command: **connect wifi_< connection id >​**, in which < connection id > should be
 replaced by the id of the network you found above.
 10) If everything went ok, you should be connected now and can exit connmanctl (**ctrl-d**​, or
 **quit​**). Test your connection by pinging a known web page: **ping www.google.com**
