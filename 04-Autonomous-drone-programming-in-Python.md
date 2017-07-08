@@ -102,6 +102,7 @@ pip install websocket-client
 
 And here's the server code running on Intel Aero:
 ```python
+#!/usr/bin/python
 from websocket_server import WebsocketServer
 import re
 from dronekit import connect, VehicleMode, LocationGlobalRelative
@@ -130,6 +131,7 @@ server.run_forever()
 
 And the optional client code, running on a remote computer (change the IP 192.168.0.100 with Aero's IP on YOUR NETWORK):
 ```python
+#!/usr/bin/python
 from websocket import create_connection
 ws = create_connection("ws://192.168.0.100:8080")
 ws.send("Alert, send drone")
@@ -151,6 +153,7 @@ __UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
 Here's the client code, running on Intel Aero:
 
 ```python
+#!/usr/bin/python
 import paho.mqtt.client as mqtt
 from dronekit import connect, VehicleMode, LocationGlobalRelative
 import time
@@ -189,6 +192,7 @@ pip install python-periphery
 And here is a sample code to test all the LED colors:
 
 ```python
+#!/usr/bin/python
 import time
 from periphery import GPIO
 
