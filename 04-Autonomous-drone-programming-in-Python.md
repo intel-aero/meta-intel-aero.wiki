@@ -83,6 +83,60 @@ disarm
 bat
 ```
 
+# [Hello world in PyMAVProxy](#hello-world-PyMAVProxy)
+Please refer to the module `D2 - Software - Networked Drone` of the course for more information about the following codes.
+
+The Python websocket API on Intel Aero:
+```
+pip install websocket-server
+```
+
+A [WebSocket client in your browser](https://chrome.google.com/webstore/detail/smart-websocket-client/omalebghpgejjiaoknljcfmglgbpocdp), to simulate a web call:
+ 
+Optionally, a Library on your development station to send the request from a script instead of your browser:
+```
+pip install websocket-client
+```
+
+And here's the server code running on Intel Aero:
+```python
+from websocket_server import WebsocketServer
+import re
+from dronekit import connect, VehicleMode, LocationGlobalRelative
+import time
+vehicle = connect('tcp:127.0.0.1:5760', wait_ready=True)
+vehicle.mode    = VehicleMode("GUIDED")
+print("Flight Controller Connected")
+def new_client(client, server):
+        print("Client connected")
+        server.send_message_to_all("Client connected")
+def message_received(client, server, message):
+	if len(message) > 200:
+		message = message[:200]+'..'
+	print("Arming motors")
+	vehicle.armed   = True
+	while not vehicle.armed:
+		time.sleep(1)
+	time.sleep(5)
+	print("Disarming")
+	vehicle.armed   = False
+server = WebsocketServer(8080, '0.0.0.0')
+server.set_fn_new_client(new_client)
+server.set_fn_message_received(message_received)
+server.run_forever()
+```
+
+And the optional client code, running on a remote computer (change the IP 192.168.0.100 with Aero's IP on YOUR NETWORK):
+```python
+from websocket import create_connection
+ws = create_connection("ws://192.168.0.100:8080")
+ws.send("Alert, send drone")
+result = ws.recv()
+print("Received '%s'" % result)
+ws.close()
+```
+
+
 
 # [Peripherals](#peripherals)
 
