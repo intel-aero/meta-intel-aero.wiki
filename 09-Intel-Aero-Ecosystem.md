@@ -14,9 +14,8 @@ For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you ha
 For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you have the choice of flashing PX4. It's documented [on this page.](https://dev.px4.io/en/flight_controller/intel_aero.html).
 
 # [Airmap](#airmap)
-## Why Airmap ?
 
-From [Airmap website](https://www.airmap.com/): AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.
+From [Airmap.com](https://www.airmap.com/): AirMap is the leading global provider of UTM technology for the drone ecosystem. Millions of drones and hundreds of partners rely on AirMap’s data and services for safe and efficient drone flight.
 
 [AirMap SDK](https://www.airmap.com/intel/) is available on Intel Aero Compute Board Yocto build. AirMap Services supported:
 * Connect to extensive database of flight advisories
@@ -34,7 +33,7 @@ Follow documentation at [https://www.airmap.com/intel-docs/](https://www.airmap.
 
 Integrate with the AirMap Platform by signing up as a developer at [https://developers.airmap.com/](https://developers.airmap.com/) to create new applications and manage your AirMap credentials required to authenticate your requests
 
-* [FlytBase](#flytbase)
+# [FlytBase](#flytbase)
 From [FlytBase](https://flytbase.com/): *FlytBase is the next generation platform for commercial drone applications. It is by design open for developers to build advanced drone applications using its open APIs. FlytBase offers FlytOS which is a software framework for drones along with FlytSIM, the simulation environment and FlytSDKs, the web and mobile app development kits.*
 
 Instructions on how to install FlytBase are available [on this page](http://docs.flytbase.com/docs/FlytOS/GettingStarted/AeroGuide.html) but a new, simpler, docker based installation procedure is being validated.
