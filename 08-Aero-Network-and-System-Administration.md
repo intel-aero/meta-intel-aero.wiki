@@ -180,5 +180,32 @@ You now have a working ROS installation, with modules:
 * Intel RealSense for the 3D sensor access
 * ROS modules like `image-view` to get images from cameras
 
+To test it, let's look at the topics available.
+Let's launch a third terminal on yocto, and a connection to the ubuntu-ros layer:
+```
+docker exec -i -t aero-ros /ros_entrypoint.sh bash
+```
+
+Then list the topics, and get the battery level:
+```
+rostopic list
+rostopic echo /mavros/battery
+```
+
+Now let's get a RGB image from the Intel RealSense sensor:
+```
+rosrun image_view image_saver image:=/camera/color/image_raw
+# close with ctrl-c after a second, as it's running for ever
+```
+
+Then copy the files to your computer for display:
+(change the IP with your development station's IP on YOUR NETWORK)
+```
+scp left00* paulguermonprez@192.168.0.12:~/
+```
+And display the image in your home folder.
+
+We now have a working ROS container, with Intel RealSense working.
+
 
 
