@@ -27,7 +27,12 @@ replaced by the id of the network you found above.
 
 ## Docker
 
-Starting a docker container: The docker command line tool allow the management of containers.
+Intel Aero OS Image 1.4 features Docker, which allows the user to spawn containers based on official docker images provide by upstream projects and companies. This guide contains a list of commands considered useful for developers to explore the feature on Intel Aero. For a more comprehensive guide for docker, please check [the official get started guide](https://docs.docker.com/get-started/)
+ 
+
+### Starting a docker container
+
+The docker command line tool allow the management of containers.
 The run command with parameters --interactive (-i) and --tty (-t) opens a console session within
 the container environment. The run command requires a docker image name in order to create
 a new container. The following example shows the execution of a container based on Ubuntu
@@ -45,15 +50,19 @@ all of the modifications you have done inside *will be lost* unless you explicit
 (more info below).
 To find a list of docker images available, check https://hub.docker.com/search/.
 Useful commands:
+
 * `docker images` will list existing docker images;
+
 * `docker ps` will list the containers currently in execution. The values in column
 “CONTAINER ID” can be used to execute other docker commands
+
 * `docker commit <CONTAINER ID>` will save the existing state of a running container
 into a new image, this needs to be run outside of a docker instance, so if you are already
 inside of one you can ssh back into the drone by running: ssh 172.17.0.1. You can also
 have multiple ssh connections to aero, leaving one inside the docker container and
 another on the host. The screen command on the host also works, so you can multiplex
 a single connection
+
 * `docker exec -it <CONTAINER ID> bash` can be used to have multiple terminals inside
 the container - or you can install screen inside the container and multiplex a single
 terminal. Note the screen shortcuts for screen will conflict if you use both on host and
@@ -81,7 +90,6 @@ it all again later:
 
 `$ docker commit <container id> mycontainers/ros`
 
-
 You can also cleanup “temporary” states you may have created by entering and exiting the
 container multiple times. The second command should be only executed if there are images to
 remove:
@@ -101,13 +109,14 @@ need more 2:
 check the section above to see options on how to multiplex several terminals inside the
 container. In order to
 
-#### Terminal 1
+##### Terminal 1
 `$ roscore`
 
-#### Terminal 2
+##### Terminal 2
 `$ rosrun mavros mavros_node _fcu_url:=tcp://172.17.0.1:5760 _system_id:=2`
 
-#### Terminal 3
+##### Terminal 3
 `$ rostopic list`
+
 `$ rostopic echo <topic>`
 
