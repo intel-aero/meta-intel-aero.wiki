@@ -268,3 +268,191 @@ Some images contain tools so that developers can develop "on target". Make sure 
 When building an eSDK, you have two main options **full** and **minimal**. Minimal installers are about 35MB and require network connectivity to download components on demand. Full installers are much larger (usually over 1GB and even larger, depending on complexity of the image) but fully self contained. Typically you go for a minimal installer if you are in a position to deliver web based updates. Full details on configuration can be found in this [Yocto Project wiki article](https://wiki.yoctoproject.org/wiki/Developer_Workflow_Improvements#Build_and_Publish_eSDK).
 
 
+_Prior to developing on Intel-Aero, familarize yourself with yocto [project quick start](http://www.yoctoproject.org/docs/2.1/yocto-project-qs/yocto-project-qs.html)_
+
+***
+
+## Develop on Intel Aero
+### Getting the BSP source code
+
+Repo is a tool that makes it easier to work with several Git repositories, originally created by and for Android development. It has since been used for other projects. For more information about Repo, see the [Android documentation](https://source.android.com/source/downloading).
+
+To install Repo:
+
+1. Make sure you have a bin/ directory in your home directory and that it is included in your path:
+    ```bash
+    $ mkdir ~/bin
+    $ PATH=~/bin:$PATH
+    ```
+1. Download the Repo tool and ensure that it is executable:
+    ```bash
+    $ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+    $ chmod a+x ~/bin/repo
+    ```
+Initialize repo and all repositories:
+
+1. Configure git with your real name and email address:
+    ```bash
+    $ git config --global user.name "Your Name"
+    $ git config --global user.email "you@example.com"
+    ```
+
+1. Initialize repository with our manifest
+    ```bash
+    repo init -u https://github.com/intel-aero/intel-aero-manifest.git
+    ```
+
+    This will initialize the repositories to the development master branch. You may want to get a previous version instead. For example, to get version v1.3:
+
+    ```bash
+    repo init -u https://github.com/intel-aero/intel-aero-manifest.git -m v1.3.xml -b refs/tags/v1.3
+    ```
+
+1. Download all repositories
+    ```bash
+    repo sync
+    ```
+
+### Build
+
+In order to build the BSP you will need to initialize your environment:
+
+```bash
+cd poky
+TEMPLATECONF=meta-intel-aero/conf . oe-init-build-env
+```
+
+You will be changed to the build directory. Now type the following command to build the final image:
+
+```bash
+bitbake intel-aero-image
+```
+
+### Flashing
+
+With the image built, it's time to [flash it.](https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup#flashing)
+
+_Guideline to contribute to Intel-Aero development_
+
+***
+
+### In order to contribute to Intel-Aero development project:
+1. Submit an issue in GitHub for tracking purposes. Ensure to follow the [issue template](https://github.com/intel-aero/meta-intel-aero/issues/1) and submit to correct repository
+2. If you have source code changes related to a reported issue, raise a pull request (PR). Please note that review time for a PR is at least a week
+3. If the PR looks good, it will be accepted, rebased and merged on top of master branch
+4. If the PR does not meet the requirements, the reviewer may ask to address the issues based on the discussion and potentially create a new pull request
+5. Once a PR is accepted, a complete validation cycle will be triggered internally
+6. Based on the validation report, a PR will be merged. In case of failures, issue will be updated - resetting the process to step 4
+
+***
+
+### Things to remember when submitting a PR:
+_Note: All info needed to generate a pull request can be found [Github's Guide](https://guides.github.com/activities/hello-world/#pr)._
+* Follow the [Linux Kernel Coding Style](https://www.kernel.org/doc/Documentation/CodingStyle) and [patches guide](https://www.kernel.org/doc/Documentation/SubmittingPatches) when submitting a change. If you are modifying project specific code, please adhere to the project coding style/standard
+* The owner of the change needs to have a signed-off-by line at the end of the commit message. This can be done by adding --signoff while committing your changes using git commit command. If more than one developer owns the changes, do indicate so
+ * Example: Signed-off-by: Developer Full Name first.last@example.org
+ * When creating a commit message, follow below template
+
+    ``````component: short description ``````
+
+    ``````more details paragraph 1  ``````
+
+    ``````more details paragraph 2 ``````
+
+    ``````Signed-off-by: Full Name <first.lastname@example.com> ``````
+
+* Submit test cases and validation reports and logs to the issue reported
+
+***
+
+### LICENSE:
+All changes related to kernel must be covered under GPLv2. User mode applications, middle layer or any such changes, should have its own licensing which adheres to open source copyrights. Without proper licensing, a change request cannot be accepted.  Please do not submit any proprietary change request without [proper communication channel](mailto:sys_intel_aero@intel.com) and NDA
+
+If you are adding a new file, it’s imperative that file contains license header and specifies who owns the copyright. Also provide Source code, if you are required by the licensing agreement to provide the original source
+
+
+
+_This page contains information debugging and recovery of Intel Aero Compute Board_
+
+***
+
+## Debug
+
+Yocto Kernel can be debugged just like a regular Linux kernel. Some of the tools available are dmesg, devmem2 and ftrace. 
+
+* dmesg - Displays message or driver message. For instance searching for a particular string in the kernel debug output, in this case, the Designware controller driver, can be done as:
+
+    `dmesg | grep dw_dmac`
+
+    Output:
+
+    `dw_dmac INTL9C60:00: Designware DMA Controller, 8 channels`
+
+* devmem2 is a tool to read/write from/to any location in memory, which can be invoked as,
+    * devmem2 0x0f140004 h - to read
+    * devmem2 0x0f140008 w 0xFFFFFFFF - to write
+
+* Debugging the kernel using Ftrace
+    * Follow the link for enabling ftrace ( Referred from [Debugging the kernel using Ftrace](https://lwn.net/Articles/365835/))
+
+* Active debuggers, such as GDB can be used to debug a program on Intel Aero. In order to enable gdb debug, the application has to be compiled with the debug symbols, i.e. to be run on the client (Host machine). “gdb” communication happens over TCP, so an [ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#via-ssh) console over usb0 first needs to be opened. There are 2 parts to enabling gdb debug:
+
+    * gdb server:
+
+    In order to get gdb server running on the Intel-Aero platform, the following change is done in the conf/local.conf     file,
+
+    ```
+EXTRA_IMAGE_FEATURES += “tools_debug”
+    ```
+    With this build, “gdbserver” becomes available on the platform and is started as
+    ```
+$ gdbserver localhost:2345 /usr/bin/hello
+    ```
+
+    * gdb client: 
+
+    Install toolchain for x64 platform, to run the gdb client on the host system. Download the [installer script](http://downloads.yoctoproject.org/releases/yocto/yocto-2.1/toolchain/) and follow the directions to install it. 
+
+    Run the below script to setup the environment:
+    ```
+$ source /opt/poky/2.1/environment-setup-core2-64-poky-linux
+    ```
+
+    Start the client with application binary:
+    ```
+$ x86_64-poky-linux-gdb <binary>
+    ```
+
+    Connect to platform:
+    ```
+$ target remote 192.168.7.2:2345
+    ````
+
+    This will establish gdb debugger connection and commands can be run on the gdb prompt to debug the application. Such as
+    ```
+(gdb) break main
+(gdb) continue
+    ```
+
+***
+
+## Recovery
+
+**Below symptoms indicate that the platform is bricked (in other words ‘does not boot’)**:
+* If no console logs are observed **and**
+* If splash screen for 'Intel Aero Platform for UAVs' is not observed **and**
+* If no LEDs are ON **or** the board is stuck with blue LED always ON
+
+***
+
+**How to proceed under above conditions**:
+* Reboot several times to confirm above symptoms persists
+* Confirm the Power good LED (D48) does not turn ON at all
+* [Get help](https://communities.intel.com/community/tech/intel-aero )
+
+***
+
+**How to proceed if OS is corrupted (in other words 'kernel does not fully boot')**:
+If the platform displays splash screen, however stuck or hung during the OS boot; sync to stable source code via [git tag](https://github.com/intel-aero/meta-intel-aero/tags) and [build a image](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#build-intel-aero-image). Follow  [prepare a USB installer](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart#prepare-usb-installer) instructions to [flash the OS again](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#flash-intel-aero-image).
+
+***
