@@ -6,7 +6,7 @@ _References used in this page are from [Altera.com](https://www.altera.com/)_
 Intel Aero Dev Kit has integrated a MAX10 FPGA [10M08SAM153](https://www.altera.com/content/dam/altera-www/global/en_US/pdfs/literature/packaging/04r00471-00.pdf) and to use it, following are required:
 
 * JAM STAPL player, which is provided as part of the OS Image
-   ```
+```
 root@intel-aero:/# jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -20,7 +20,7 @@ Available options:
     -d<proc=0>  : disable recommended procedure (Jam STAPL)
     -s<port>    : serial port name (for BitBlaster)
     -r          : don't reset JTAG TAP after use
-    ```
+```
 
 * Firmware converted to the JAM file format, a sample firmware is located in /etc folder.
 
