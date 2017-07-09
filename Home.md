@@ -18,6 +18,18 @@
 * Networked Drone with WebSockets, MQTT
 * IO access
 
+# [Computer Vision, 3D, Artificial Intelligence](06-Computer-Vision-3D-AI)
+* Intel RealSense
+* Streaming
+
+# [Embedded development with Yocto](07-Embedded-development-with-Yocto)
+* Building your own image, for advanced embedded users
+
+# [Network and System Administration](08-Aero-Network-and-System-Administration)
+* Wifi modes: access point, client mode for internet access
+* Docker: why Docker, how to host services, ROS in docker
+
+
 # [Intel Aero Ecosystem](09-Intel-Aero-Ecosystem)
 * Drotek
 * Ardupilot
