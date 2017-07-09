@@ -1,4 +1,4 @@
-# Intel Aero OS Image 1.4
+# Intel Aero OS Image [1.4](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.4)
 
 ## Connecting as client mode to WiFi
 
