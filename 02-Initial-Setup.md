@@ -237,7 +237,7 @@ When this procedure is finished, you should be able to get data in QGC from the 
 
 
 
-# (Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
+# [Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
 ## Pre-requisites:
 * A Host PC with WiFi
 * Install QGroundControl by following [this link](http://qgroundcontrol.com/downloads/)
