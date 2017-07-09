@@ -1,5 +1,6 @@
+# Quickstart
 
-# Note: this information is outdated and here for reference only.
+Note: this information is outdated and here for reference only.
 
 _Quick start to setup development machine, get source code, build, flash and setup hardware etc._
 
