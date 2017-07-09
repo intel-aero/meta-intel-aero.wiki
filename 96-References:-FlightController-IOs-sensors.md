@@ -128,3 +128,32 @@ To turn it off:
 ## ESC LED
 There are two LEDs located under each ESC, however, these cannot be controlled. When they are blinking, this means the flight controller is operational. During update to either the flight controller or FPGA these LEDs will stop blinking.
 
+# Processor GPIOs
+The following Aero Compute Board Processor GPIOs are available:
+
+| Processor GPIO Name | Kernel GPIO # |
+|:-------------:|:-------------:|
+| CPU_GPIO_01   | GPIO-486      |
+| CPU_GPIO_02   | GPIO-350      |
+| CPU_GPIO_03   | GPIO-481      |
+| CPU_GPIO_04   | GPIO-487      |
+| CPU_GPIO_05   | GPIO-348      |
+| CPU_GPIO_06   | GPIO-319      |
+
+# CAN Controller
+
+The Intel Aero Compute Board includes a [MCP2515 CAN controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801e.pdf) and [MCP2562 CAN transceiver](http://ww1.microchip.com/downloads/en/DeviceDoc/20005167C.pdf).  The controller is connected to the Atom processor via the _SPI interface_ on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev1.0`
+
+### Sample command to access MCP2515 controller:
+
+* An example to communicate with MCP2515 is shown below:
+```
+        root@intel-aero~# spi_xfer -b 1 -c 0 -d 0x8E -w 2
+```
+where,
+```
+    * -b is for spi bus
+    * -c is for chip select
+    * -d is the data value
+    * -w is for number of words
+```
