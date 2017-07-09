@@ -18,6 +18,10 @@
 * Networked Drone with WebSockets, MQTT
 * IO access
 
+# [Advanced autonomous drone programming with ROS](05-Advanced-autonomous-drone-programming-with-ROS)
+* Why ROS?
+* ROS as a Docker container
+
 # [Computer Vision, 3D, Artificial Intelligence](06-Computer-Vision-3D-AI)
 * Intel RealSense
 * Streaming
