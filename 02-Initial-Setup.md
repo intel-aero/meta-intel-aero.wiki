@@ -237,7 +237,7 @@ When this procedure is finished, you should be able to get data in QGC from the 
 
 
 
-# WiFi streaming using QGroundControl:
+# (Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
 ## Pre-requisites:
 * A Host PC with WiFi
 * Install QGroundControl by following [this link](http://qgroundcontrol.com/downloads/)
@@ -277,7 +277,9 @@ can be configured as required. WiFi streaming has been tested upto HD (1280x720)
 
    ![](https://github.com/intel-aero/images/blob/master/5.JPG)
 
-# [WiFi streaming using Gstreamer](#Gstreamer)
+
+
+# [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
 ## Pre-requisites:
 * A Windows Host PC with WiFi
 * Install gstreamer on your windows machine by following [this link](https://gstreamer.freedesktop.org/data/pkg/windows/1.10.0/). If your Windows machine is 32 bit, use "gstreamer-1.0-x86-1.10.0.msi" and if your Windows machine is 64-bit, use "gstreamer-1.0-x86_64-1.10.0.1.msi".
