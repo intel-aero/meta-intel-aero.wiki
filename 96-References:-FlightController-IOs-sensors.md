@@ -53,12 +53,13 @@ Intel Aero compute board includes [MS5611 pressure sensor](http://www.te.com/usa
 ```
 
 
+# LEDS
 Intel Aero compute board has LEDs that can be controlled via GPIO Sysfs interface.
 
-# Tricolor LED:
+## Tricolor LED
 This LED is located on the top view of [Aero compute board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). It can be configured as:
 
-## Red
+### Red
 The GPIO number for red LED is **437**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
 ```
     echo 437 > /sys/class/gpio/export
@@ -70,7 +71,7 @@ To turn it off:
     echo 0 > /sys/class/gpio/gpio437/value
     echo 437 > /sys/class/gpio/unexport
 ```
-## Green
+### Green
 The GPIO number for green LED is **397**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
 ```
     echo 341 > /sys/class/gpio/export
@@ -82,7 +83,7 @@ To turn it off:
     echo 0 > /sys/class/gpio/gpio397/value
     echo 341 > /sys/class/gpio/unexport
 ```
-## Blue
+### Blue
 The GPIO number for blue LED is **403**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
 ```
     echo 347 > /sys/class/gpio/export
@@ -94,7 +95,7 @@ To turn it off:
     echo 0 > /sys/class/gpio/gpio403/value
     echo 347 > /sys/class/gpio/unexport
 ```
-## Orange LED:
+## Orange LED
 This LED is located on the bottom view of [Aero compute board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). 
 
 The GPIO number for orange LED is **507**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
@@ -108,7 +109,7 @@ To turn it off:
     echo 0 > /sys/class/gpio/gpio507/value
     echo 507 > /sys/class/gpio/unexport
 ```
-## Sample script to toggle the LEDs:
+## Sample script to toggle the LEDs
 ```
     #!/bin/sh
 
