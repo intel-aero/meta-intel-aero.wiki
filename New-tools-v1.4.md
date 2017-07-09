@@ -91,6 +91,7 @@ need more 2:
 `$ docker exec -it <CONTAINER ID> /ros_entrypoint.sh bash`
 
 … create another window on screen
+
 `$ docker exec -it <CONTAINER ID> /ros_entrypoint.sh bash`
 
 check the section above to see options on how to multiplex several terminals inside the
@@ -105,3 +106,4 @@ container. In order to
 #### Terminal 3
 `$ rostopic list`
 `$ rostopic echo <topic>`
+
