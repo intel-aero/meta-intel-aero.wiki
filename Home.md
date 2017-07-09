@@ -35,11 +35,11 @@
 * Dronesmith
 * FlytBase
 
-# [References: FlightController, IOs, sensors](96-References:-FlightController-IOs-sensors)
+# [References: FlightController, IOs, sensors](90-(References)-FlightController-IOs-sensors)
 
-# [References: FPGA](97-References:-FPGA)
+# [References: FPGA](91-(References)-FPGA)
 
-# [References: Embedded development with Yocto](98-References:-Embedded-development-with-Yocto)
+# [References: Embedded development with Yocto](92-(References)-Embedded-development-with-Yocto)
 * Building your own image, for advanced embedded users
 
 # [Software Release Notes](98-Software-Release-Notes)
