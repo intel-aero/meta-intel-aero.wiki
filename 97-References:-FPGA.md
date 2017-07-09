@@ -2,7 +2,6 @@
 ## Introduction
 _References used in this page are from [Altera.com](https://www.altera.com/)_
 
-
 Intel Aero Dev Kit has integrated a MAX10 FPGA [10M08SAM153](https://www.altera.com/content/dam/altera-www/global/en_US/pdfs/literature/packaging/04r00471-00.pdf) and to use it, following are required:
 
 * JAM STAPL player, which is provided as part of the OS Image
@@ -23,15 +22,12 @@ Available options:
 ```
 
 * Firmware converted to the JAM file format, a sample firmware is located in /etc folder.
-
-    ```
+```
 root@intel-aero:/# ls /etc/*.jam
 /etc/aerofc_compute_board_only_fpga.jam
-    ```
+```
 For FPGA Fundamentals you can refer to Altera's [online training](https://www.altera.com/support/training/curricula.html) or check out the Documentation section at the end.
 
-##FPGA Signal mapping:
-_Coming soon..._
 
 ## Generating a JAM file:
 A [JAM file](http://quartushelp.altera.com/16.0/#reference/glossary/def_jam.htm) is a STAPL file in ASCII format, it is interpreted by the jam player to program an FPGA device.
@@ -46,7 +42,6 @@ In this example the process to copy the jam file from a Host PC to the Aero boar
 It is assumed that the flash drive has a known partition file system (i.e. vfat) and that the JAM file has been copied into the root folder of the flash drive.
 
 On Aero Board:
-
 ```
 Poky (Yocto Project Reference Distro) 2.1.1 intel-aero /dev/ttyS1
 intel-aero login: root
@@ -59,7 +54,6 @@ root@intel-aero:~# cp ~/temp/my_fpga_firmware.jam /home/root/
 A sample JAM file is provided in /etc/aerofc_compute_board_only_fpga.jam. The preferred flashing method for the MAX10 device on Intel Aero Board is through the OS command line using a port of the [JAM Standard Test and Programming Language (STAPL) player](http://www.altera.com/support/support-resources/download/legacy/jam/dnl-player.html) (jam).
 
 JAM firmware file will provide the supported actions that can be specified by '-a'. A quick command to check available actions is:
-
 ```
 root@intel-aero:~# grep ACTION /etc/aerofc_compute_board_only_fpga.jam
 ACTION __PROGRAM__ = L0, DO_BLANK_CHECK OPTIONAL, DO_VERIFY RECOMMENDED,
@@ -74,7 +68,7 @@ The expected output from the actions specified through '-a' is as follows (the i
 
 * **PROGRAM**: This will program and verify for correctness the JAM file specified.
 
-    ```
+```
 root@intel-aero:/etc# jam -aprogram aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -94,13 +88,13 @@ verifying Max 10 FPGA UFM block at sector 3 ...
 programming Max 10 FPGA DSM block ...
 DONE
 Exit code = 0... Success
-    ```
+```
 
 * **BLANKCHECK**: Once successfully programmed or erased, this action will return whether the device is blank or not.
 
     Programmed Device:
 
-    ```
+```
 root@intel-aero:/etc# jam -ablankcheck aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -109,11 +103,11 @@ Device #1 IDCODE is 031820DD
 blank checking Max 10 FPGA CFM0 block at sector 4 ...
 Device is not blank
 Exit code = 9... Device is not blank
-    ```
+```
 
     Blank Device:
 
-    ```
+```
 root@intel-aero:/etc# jam -ablankcheck aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -126,11 +120,11 @@ blank checking Max 10 FPGA UFM block at sector 2 ...
 blank checking Max 10 FPGA UFM block at sector 3 ...
 DONE
 Exit code = 0... Success
-    ```
+```
 
 * **VERIFY**: This will ensure that the contents as interpreted by the JAM player where successfully flashed into the FPGA.
 
-    ```
+```
 root@intel-aero:/etc# jam -averify aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -143,11 +137,11 @@ verifying Max 10 FPGA UFM block at sector 2 ...
 verifying Max 10 FPGA UFM block at sector 3 ...
 DONE
 Exit code = 0... Success
-    ```
+```
 
 * **ERASE**:
 
-    ```
+```
 root@intel-aero:/etc# jam -aerase aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -156,11 +150,11 @@ Device #1 IDCODE is 031820DD
 full-chip erasing Max 10 FPGA device(s) ...
 DONE
 Exit code = 0... Success
-    ```
+```
 
 * **READ_USERCODE**: When enabled in the jam file , it programs a user defined code that can be used for tracking purposes or version control, if not used the application will return 'FFFFFFFF'.
 
-    ```
+```
 root@intel-aero:/etc# jam -aread_usercode aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -168,11 +162,11 @@ Copyright (C) 1997-2004 Altera Corporation
 Device #1 USERCODE code is FFFFFFFF
 DONE
 Exit code = 0... Success
-    ```
+```
 
 * **CHECK_IDCODE**: returns the 32-bit ID code register from the FPGA.
 
-    ```
+```
 root@intel-aero:/etc# jam -acheck_idcode aerofc_compute_board_only_fpga.jam
 Jam STAPL Player Version 2.5 (20040526)
 Copyright (C) 1997-2004 Altera Corporation
@@ -181,7 +175,7 @@ Device #1 IDCODE is 031820DD
 Device #1 IDCODE is 031820DD
 DONE
 Exit code = 0... Success
-    ```
+```
 
 ## FPGA JTAG Interface:
 
@@ -246,57 +240,57 @@ There are 2-byte frequency registers to configure each PWM output. Register valu
 To set PWM0, for instance, to a frequency of 500Hz (2 ms) and 50% Duty Cycle (1 ms), the frequency register should be set to a value of, 25,000,000/500 = 50,000 which is 0xC350.
 
 The sample application can be used to configure this.
-
+```
     spi_xfer -b 1 -c 1 -d 5097 -w 2 
     spi_xfer -b 1 -c 1 -d C398 -w 2
-
+```
 
 ## UART
 
 The Baud rate for the UART transmission is calculated in a similar way. For a baud rate of 115200 (default), Baud Rate Value = 25,000,000/115200 = 217 which is 0x00D9. Below is the sequence to Write and Read from UART.
 
 Set baud rate
-
+```
     spi_xfer -b 1 -c 1 -d D98D -w 2 
     spi_xfer -b 1 -c 1 -d 008E -w 2
-
+```
 Write the value to transmit (0x55)
-
+```
     spi_xfer -b 1 -c 1 -d 558F -w 2
-
+```
 Wait for operation to complete by reading the status register to make sure BUSY is low before moving on
-
+```
     spi_xfer -b 1 -c 1 -d 0C -w 2 (bit 1 is BUSY bit)
-
+```
 Read the value that is received. Before reading, make sure RX_DAT_RDY is high.
-
+```
     spi_xfer -b 1 -c 1 -d 0C -w 2 (bit 0 is RX_DAT_RDY bit) 
     spi_xfer -b 1 -c 1 -d 10 -w 2
-
+```
 
 ## I2C
 
 I2C operations involve more steps. To set I2C clock frequency to 400kHz, the same formula is used. 2,500,000/400,000 = 62 which is 0x3E.
-
+```
     spi_xfer -b 1 -c 1 -d 3E91 -w 2
     spi_xfer -b 1 -c 1 -d 0092 -w 2 
-
+```
 Trigger an I2C START operation
-
+```
     spi_xfer -b 1 -c 1 -d 408C -w 2
-
+```
 Check if start operation is complete
-
+```
     spi_xfer -b 1 -c 1 -d 0C -w 2
-
+```
 Once the I2C busy bit is cleared, send the Write operation (e.g. value of 0x55)
-
+```
     spi_xfer -b 1 -c 1 -d 5593 -w 2
-
+```
 Once the busy bit is cleared, send the I2C STOP
-
+```
     spi_xfer -b 1 -c 1 -d 208C -w 2
-
+```
 
 
 ## Register Map
