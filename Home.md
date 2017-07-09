@@ -30,7 +30,7 @@
 * Docker: why Docker, how to host services, ROS in docker
 
 
-# [Intel Aero Ecosystem](09-Intel-Aero-Ecosystem)
+# [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 * Drotek
 * Ardupilot
 * PX4
@@ -38,11 +38,17 @@
 * Dronesmith
 * FlytBase
 
+# [References: FlightController, IOs, sensors](96-References:-FlightController-IOs-sensors)
+
+# [References: FPGA](97-References:-FPGA)
+
+# [Software Release Notes](98-Software-Release-Notes)
+
 # [External documentations](99-External-Links)
 * Specifications
 * Assembly Guide
 * Support links
-* Instructables 
+* Recipes on Instructables 
 
 # [Temporary documentation, for reference](#temporary-documentation-for-reference)
 **Welcome to the meta-intel-aero wiki!**
