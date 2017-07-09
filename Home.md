@@ -22,9 +22,6 @@
 * Intel RealSense
 * Streaming
 
-# [Embedded development with Yocto](07-Embedded-development-with-Yocto)
-* Building your own image, for advanced embedded users
-
 # [Network and System Administration](08-Aero-Network-and-System-Administration)
 * Wifi modes: access point, client mode for internet access
 * Docker: why Docker, how to host services, ROS in docker
@@ -41,6 +38,9 @@
 # [References: FlightController, IOs, sensors](96-References:-FlightController-IOs-sensors)
 
 # [References: FPGA](97-References:-FPGA)
+
+# [References: Embedded development with Yocto](98-References:-Embedded-development-with-Yocto)
+* Building your own image, for advanced embedded users
 
 # [Software Release Notes](98-Software-Release-Notes)
 
