@@ -18,7 +18,7 @@
 * Networked Drone with WebSockets, MQTT
 * IO access
 
-# [Advanced autonomous drone programming with ROS](05-Advanced-autonomous-drone-programming-with-ROS)
+# [Autonomous drone programming with ROS](05-Autonomous-drone-programming-with-ROS)
 * Why ROS?
 * ROS as a Docker container
 
