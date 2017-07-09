@@ -7,22 +7,22 @@ connman. To switch WiFi to client mode and connect to internet you can connect a
 keyboard to setup this. Connecting via usb also works and is tested on Linux and Mac OS X.
 After connecting to the board, follow these steps:
 1) Log in as the default root user on the drone;
-2) Run the application ``connmanctl``, you will enter the connmanctl CLI which will be
-presented with the ``connmanctl>`` prompt;
+2) Run the application `connmanctl`, you will enter the connmanctl CLI which will be
+presented with the `connmanctl>` prompt;
 3) If you run the command ``technologies``, it should display WiFi as being Powered and
 Tethering (AP mode) as True;
-4) Disable AP mode by running: ``tether wifi off``
-5) Enable the agent to allow typing a password: ``agent on``
-6) Scan for existing WiFi connections by running: ``scan wifi``
-7) After it shows scan as completed, list the connections found by running: ``services``
+4) Disable AP mode by running: `tether wifi off`
+5) Enable the agent to allow typing a password: `agent on`
+6) Scan for existing WiFi connections by running: `scan wifi`
+7) After it shows scan as completed, list the connections found by running: `services`
 8) Choose which connection you want to use and take a look at the second field there, the
 connection id, you will use it on the next command (and remember you can use tab
 completion so you don't have to type everything, or better just to copy and paste the
 connection id on the command below);
-9) Run the command: ``connect wifi_< connection id >​``, in which < connection id > should be
+9) Run the command: `connect wifi_<connection id>​`, in which <connection id> should be
 replaced by the id of the network you found above.
-10) If everything went ok, you should be connected now and can exit connmanctl (``ctrl-d``​, or
-``quit``). Test your connection by pinging a known web page: ``ping www.google.com``
+10) If everything went ok, you should be connected now and can exit connmanctl (`ctrl-d`​, or
+`quit`). Test your connection by pinging a known web page: `ping www.intel.com`
 
 
 ## Docker
@@ -58,6 +58,10 @@ a single connection
 the container - or you can install screen inside the container and multiplex a single
 terminal. Note the screen shortcuts for screen will conflict if you use both on host and
 container
+
+* `docker commit <CONTAINER ID> <CUSTOM_IMG_NAME>` allows you to store the current state of a container. It generates a docker image that can be used for next executions with all customization you did.
+
+* `docker save CUSTOM_IMG_NAME > customimgname.tar` This command exports the docker image named CUSTOM_IMG_NAME to a tar file, allowing that docker image to be transferred to another system, where it can be loaded using `docker load customimgname.tar`. 
 
 ### Using ROS:
 
