@@ -1,4 +1,4 @@
-# Intel Aero 1.4-rc2
+# Intel Aero OS Image 1.4
 
 ## Connecting as client mode to WiFi
 
