@@ -28,7 +28,15 @@ replaced by the id of the network you found above.
 ## Docker
 
 Intel Aero OS Image 1.4 features Docker, which allows the user to spawn containers based on official docker images provide by upstream projects and companies. This guide contains a list of commands considered useful for developers to explore the feature on Intel Aero. For a more comprehensive guide for docker, please check [the official get started guide](https://docs.docker.com/get-started/)
- 
+
+### Allow a container to access the network 
+
+To allow docker to forward IPv4 and thus allow a container to communicate with the network, you can choose between:
+
+1. **enable ip_forward by default** so all containers will have access to the network: `sysctl -w net.ipv4.ip_forward=1` on the root console
+
+2. **Keep ip_forward disabled by default** and use the parameter `--net=host` in your docker run calls for containers that should have access to the network.
+
 
 ### Starting a docker container
 
@@ -40,7 +48,7 @@ a new container. The following example shows the execution of a container based 
 
 `$ docker run --privileged -it ubuntu:16.04`
 
-The parameter --privileged grants full access to host devices.
+The parameter --privileged grants full access to host devices mapped by the host Linux Kernel (i.e. hardware connected to the board). 
 Notice the first execution of run will download a docker image to satisfy the request for a new
 container.
 After that, an Ubuntu 16.04 environment will be available, providing commands such as apt for
