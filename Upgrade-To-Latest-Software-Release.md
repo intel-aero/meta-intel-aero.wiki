@@ -1,0 +1,1 @@
+Please check: https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-setup#flashing
