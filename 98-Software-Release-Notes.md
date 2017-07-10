@@ -5,6 +5,7 @@ _This page contains software release notes for Intel Aero Compute Board BSP_
 ## BSP Build Componentes 
 Release Date| BSP Release Version | BIOS Version | OS Version (Git Tag) | Release Notes
 ---|---|---|---|---|
+July-07, 2017 | v1.4 | 01.00.12 | v1.4 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.4)
 Apr-21, 2017 | v1.3.1 | 01.00.12 | v1.3.1 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.3.1)
 Apr-18, 2017 | v1.3 | 01.00.12 | v1.3 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.3)
 Apr-13, 2017 | v1.2 | 01.00.12 | v1.2 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v1.2)
