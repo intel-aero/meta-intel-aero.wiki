@@ -5,7 +5,7 @@ Drotek CEO Jerome Perin: *“With Intel Aero compute board and sensors, we’ve 
 
 Website: [drotek.com](http://drotek.com/en)
 
-# [PX4](#px4)
+# [Dronecode PX4](#px4)
 
 The Intel Aero Ready to Fly Drone is shipped with Dronecode PX4 autopilot firmware.  Instructions for updating the firmware are documented [on this page.](https://dev.px4.io/en/flight_controller/intel_aero.html).
 
