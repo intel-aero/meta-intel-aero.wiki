@@ -4,7 +4,7 @@ If you use the wall socket power adapter, connect the cable as described in [the
 If you use a LiPo battery, refer to the manual of your charger and battery to safely charge your LiPo battery. Then connect the battery to Intel Aero XT60 connector.
 
 A short press of the power button should switch on Intel aero. You'll hear a bip and see light coming from the arm LEDs.
-
+Fla
 ## Connecting cables
 You have the choice between 2 options:
 * connect a USB key only and flash the system
@@ -32,21 +32,21 @@ Choice 2: Connect all devices
 # [Flashing](#flashing)
 ## Different parts of the drone to flash
 Intel Aero Compute Board is like your laptop or server: it has an UEFI BIOS and an operating system.
-Both will need to be flashed.
+You will flash the OS, and the UEFI BIOS will be flashed automatically.
 
 But the Compute Board also has a FPGA, in charge of routing the IOs between the processor (SoC, System-on-Chip to be precise) and the motors plus flight controller. In certain cases, the FPGA will need to be flashed too.
 
 If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. (By default Intel is proposing and supporting px4 on Aero Flight Controller, but [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot).
 
 To summarize:
-1. .rpm for the BIOS (the rpm is in fact just unpacking the UEFI-BIOS file to the /boot partition, it will upgrade itself from there).
-2. .iso files for the Linux operating system
+1. .iso files for the Linux operating system
+2. .rpm for the BIOS, part of the iso file. (the rpm is in fact just unpacking the UEFI-BIOS file to the /boot partition, it will upgrade itself from there).
 3. .jam for the FPGA, in certain cases
 4. .px4 for the Flight Controller, in certain cases
 
 Where to get the files:
-* [downloadcenter.intel.com page to download the .rpm UEFI-BIOS file and .iso linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t).
-* .jam and .px4 are part of the .iso
+* [downloadcenter.intel.com page to download the .iso linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t).
+* .rpm .jam and .px4 are part of the .iso
 
 Checking the .iso file:
 * After downloading files, always check the md5 hash of the file matches the md5 published on Intel's download website. Do not flash if the hashes do not match.
@@ -59,41 +59,6 @@ md5sum intel-aero-image-intel-aero.iso
 
 ![md5sum on windows](/intel-aero/Documents/raw/master/doc_photos/install_01_md5_windows.png)
 
-
-## Flashing the BIOS
-* Get an empty USB thumb drive, format it as FAT32 from your workstation and copy the rpm file you got from the [download center](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t) on it.
-* Plug it on aero and type the following commands for the installation:
-  ```shell
-  sh-4.3# mount /dev/sda1 /mnt # we mount the drive
-  sh-4.3# rpm -ivh /mnt/capsule*.rpm # install rpm
-  sh-4.3# reboot
-  ```
-  It will copy some files to the /boot directory.
-* Reboot, the UEFI BIOS will detect the files and update. You should see:
-  ```
-  GoTo FOTA Process Begin.
-  Back up BIOS for seamless recovery. File size is: 0x3C9000
-  CHTT_X64_RELEASE_RECOVERY.ROM written onto eMMC. Continue to update Firmware.
-  Set FOTA Process Step:  21
-  Start to update firmware 
-  Updating firmware… <n%> Completed.
-  Flash Update Complete Status Success. Ready to reset…
-  Set FOTA Process Step:  FF
-  AFU: Delete File CHTT_X64_RELEASE_RECOVERY.ROM on eMMC.
-  AFU: Delete File BIOSUpdate.FV on eMMC.
-  Finish FOTA Capsule Update Process.
-  ```
-* Check the BIOS version:
-  ```shell
-  aero-get-version.py
-  ```
-  You should see a message like:
-  ```shell
-  BIOS_VERSION = Aero-01.00.12_Prod
-  OS_VERSION = v1.3
-  AIRMAP_VERSION = 1.8
-  FPGA_VERSION = 0xc0
-  ```
 
 ## Flashing Intel Aero Linux Distribution
 
@@ -141,6 +106,44 @@ LED colors and frequencies:
 1. When board is rebooted the RGB LED becomes green again.
 1. During the update process the RGB LED and the LEDs next to the power button (on RTF) will blink slowly at 1Hz. The time taken by the update process may vary, but should take around 3 minutes.
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
+
+## Flashing the BIOS
+* When you flash the OS with v1.4 or newer, the BIOS files will be placed on aero's disk and get flashed automatically.
+<!-- Get an empty USB thumb drive, format it as FAT32 from your workstation and copy the rpm file you got from the [download center](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t) on it.
+* Plug it on aero and type the following commands for the installation:
+  ```shell
+  sh-4.3# mount /dev/sda1 /mnt # we mount the drive
+  sh-4.3# rpm -ivh /mnt/capsule*.rpm # install rpm
+  sh-4.3# reboot
+  ```
+  It will copy some files to the /boot directory.
+-->
+* During reboot, the UEFI BIOS will detect the files and update. You should see:
+  ```
+  GoTo FOTA Process Begin.
+  Back up BIOS for seamless recovery. File size is: 0x3C9000
+  CHTT_X64_RELEASE_RECOVERY.ROM written onto eMMC. Continue to update Firmware.
+  Set FOTA Process Step:  21
+  Start to update firmware 
+  Updating firmware… <n%> Completed.
+  Flash Update Complete Status Success. Ready to reset…
+  Set FOTA Process Step:  FF
+  AFU: Delete File CHTT_X64_RELEASE_RECOVERY.ROM on eMMC.
+  AFU: Delete File BIOSUpdate.FV on eMMC.
+  Finish FOTA Capsule Update Process.
+  ```
+* Check the BIOS version:
+  ```shell
+  aero-get-version.py
+  ```
+  You should see a message like:
+  ```shell
+  BIOS_VERSION = Aero-01.00.12_Prod
+  OS_VERSION = v1.4
+  AIRMAP_VERSION = 1.8
+  FPGA_VERSION = 0xc0
+  ```
+
 
 ## Flashing the FPGA
 
