@@ -5,13 +5,14 @@ Drotek CEO Jerome Perin: *“With Intel Aero compute board and sensors, we’ve 
 
 Website: [drotek.com](http://drotek.com/en)
 
-# [ArduPilot](#ardupilot)
-
-For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you have the choice of flashing Ardupilot. It's documented [on this page.](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html).
-
 # [PX4](#px4)
 
-For the Flight Controller shipped with the Intel Aero Ready-To-Fly drone, you have the choice of flashing PX4. It's documented [on this page.](https://dev.px4.io/en/flight_controller/intel_aero.html).
+The Intel Aero Ready to Fly Drone is shipped with Dronecode PX4 autopilot firmware.  Instructions for updating the firmware are documented [on this page.](https://dev.px4.io/en/flight_controller/intel_aero.html).
+
+# [ArduPilot](#ardupilot)
+
+The Intel Aero Ready to Fly Drone is officially supported by Ardupilot. Instructions for loading Arducopter firmware are documented [on this page.](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html).
+
 
 # [Airmap](#airmap)
 
