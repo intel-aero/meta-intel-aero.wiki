@@ -23,6 +23,7 @@ The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http:/
 * An example to communicate with  is shown below:
 ```
         <code sample here>
+```
 
 
 _Above contains information about the Intel Aero Flight Controller._
