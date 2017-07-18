@@ -11,15 +11,16 @@
 
 * The pin functions from the Aero Flight Controller may vary according to the STM32's pinmux configuration. This diagram reflects the original assignment when the Aero Ready to Fly Drone first shipped and may change in the future.
 
-* The Flight Controller hardware contains a CAN bus transceiver. It cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.
+* The Flight Controller hardware contains a CAN bus transceiver. It cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.  Note that the Compute Board contains a separate CAN bus described below.
 
-_This page contains information about the Intel Aero Flight Controller and the sensors and LEDs available on Intel Aero Compute Board._
 
+_Above contains information about the Intel Aero Flight Controller._
+_Below contains information about the sensors, LEDs and GPIOs available on Intel Aero Compute Board._
 
 
 # Inertial Measurement Unit (IMU), Pressure and Magnetometer Sensors
 ## Architecture
-On top of the IMU you will have in the flight controller (Intel Aero FC or a third party FC), Intel Aero compute board includes [BMI 160 sensor](http://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 3 (SPI3) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev3.0`.  There is also a magnetometer and a pressure sensor over i2c.
+On top of the IMU you will have in the flight controller (Intel Aero FC or a third party FC), Intel Aero Compute Board includes [BMI 160 sensor](http://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 3 (SPI3) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev3.0`.  There is also a magnetometer and a pressure sensor over i2c.
 
 ## Command to access the IMU Sensor
 
@@ -39,14 +40,14 @@ _Note_:
 Users can also follow [linux sample program](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/Documentation/spi/spidev_fdx.c?id=refs/tags/v4.4.32) showing an example on how to use spidev interface.
 
 ## Command to access the Magnetometer Sensor
-Intel Aero compute board includes [BMM 150 sensor](http://www.mouser.com/ds/2/783/BST-BMM150-DS001-01-786480.pdf). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x12_. In order to communicate with this sensor, please use below linux i2c commands:
+Intel Aero Compute Board includes [BMM 150 sensor](http://www.mouser.com/ds/2/783/BST-BMM150-DS001-01-786480.pdf). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x12_. In order to communicate with this sensor, please use below linux i2c commands:
 ```
     root@intel-aero~# i2cdetect -y -r 2
     root@intel-aero~# i2cset -y 2 0x12 DATA-ADDRESS [VALUE] ... [MODE]
     root@intel-aero~# i2cget -y 2 0x12 [DATA-ADDRESS [MODE]]
 ```
 ## Command to access the Pressure Sensor
-Intel Aero compute board includes [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x76_. In order to communicate with this sensor, please use below linux i2c commands:
+Intel Aero Compute Board includes [MS5611 pressure sensor](http://www.te.com/usa-en/product-CAT-BLPS0036.html). This sensor is connected to Atom SoC via _I2C interface_ on bus 2 at slave address _0x76_. In order to communicate with this sensor, please use below linux i2c commands:
 ```
     root@intel-aero~# i2cset -y 2 0x76 DATA-ADDRESS [VALUE] ... [MODE]
     root@intel-aero~# i2cget -y 2 0x76 [DATA-ADDRESS [MODE]]
@@ -54,10 +55,10 @@ Intel Aero compute board includes [MS5611 pressure sensor](http://www.te.com/usa
 
 
 # LEDS
-Intel Aero compute board has LEDs that can be controlled via GPIO Sysfs interface.
+Intel Aero Compute Board has LEDs that can be controlled via GPIO Sysfs interface.
 
 ## Tricolor LED
-This LED is located on the top view of [Aero compute board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). It can be configured as:
+This LED is located on the top view of [Aero Compute Board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). It can be configured as:
 
 ### Red
 The GPIO number for red LED is **437**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
@@ -96,7 +97,7 @@ To turn it off:
     echo 347 > /sys/class/gpio/unexport
 ```
 ## Orange LED
-This LED is located on the bottom view of [Aero compute board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). 
+This LED is located on the bottom view of [Aero Compute Board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). 
 
 The GPIO number for orange LED is **507**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
 ```
