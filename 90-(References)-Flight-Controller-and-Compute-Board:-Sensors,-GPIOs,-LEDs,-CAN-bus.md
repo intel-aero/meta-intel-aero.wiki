@@ -14,7 +14,19 @@
 * The Flight Controller hardware contains a CAN bus transceiver. It cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.  Note that the Compute Board contains a separate CAN bus described below.
 
 
+# CAN Controller (Flight Controller)
+
+The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http://www.nxp.com/products/automotive-products/energy-power-management/can-transceivers/high-speed-can-transceiver:TJA1051?lang_cd=en).  This CAN bus is multiplexed with the USART1 interface.
+
+### Sample command to access the CAN bus:
+
+* An example to communicate with  is shown below:
+```
+        <code sample here>
+
+
 _Above contains information about the Intel Aero Flight Controller._
+
 _Below contains information about the sensors, LEDs and GPIOs available on Intel Aero Compute Board._
 
 
@@ -141,7 +153,7 @@ The following Aero Compute Board Processor GPIOs are available:
 | CPU_GPIO_05   | GPIO-348      |
 | CPU_GPIO_06   | GPIO-319      |
 
-# CAN Controller
+# CAN Controller (Compute Board)
 
 The Intel Aero Compute Board includes a [MCP2515 CAN controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801e.pdf) and [MCP2562 CAN transceiver](http://ww1.microchip.com/downloads/en/DeviceDoc/20005167C.pdf).  The controller is connected to the Atom processor via the _SPI interface_ on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev1.0`
 
