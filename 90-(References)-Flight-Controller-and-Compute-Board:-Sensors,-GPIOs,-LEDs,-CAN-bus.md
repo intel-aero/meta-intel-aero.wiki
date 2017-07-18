@@ -14,7 +14,7 @@
 * The Flight Controller hardware contains a CAN bus transceiver. It cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.  Note that the Compute Board contains a separate CAN bus described below.
 
 
-# CAN Controller (Flight Controller)
+# CAN Bus (Flight Controller)
 
 The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http://www.nxp.com/products/automotive-products/energy-power-management/can-transceivers/high-speed-can-transceiver:TJA1051?lang_cd=en).  This CAN bus is multiplexed with the USART1 interface.
 
