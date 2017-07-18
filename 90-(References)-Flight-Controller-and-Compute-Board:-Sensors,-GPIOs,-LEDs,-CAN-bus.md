@@ -7,13 +7,13 @@
 
 * Sizes are not to scale. The Aero Compute Board is larger than the Aero Flight Controller module. 
 
-* All signals from the Aero Flight Controller (except the SDIO interface) are routed through the MAX10 FPGA to the IO Expansion connector.  The pin assignments can be found in the [Hardware Features and Usage](https://communities.intel.com/servlet/JiveServlet/download/453901-164636/Intel_Aero_Compute_Board_Hardware_Feature_Usage_v1.pdf) document.
+* All signals from the Aero Flight Controller (except the SDIO interface and CAN bus) are routed through the MAX10 FPGA to the IO Expansion connector.  The pin assignments can be found in the [Hardware Features and Usage](https://communities.intel.com/servlet/JiveServlet/download/453901-164636/Intel_Aero_Compute_Board_Hardware_Feature_Usage_v1.pdf) document.
 
 * The pin functions from the Aero Flight Controller may vary according to the STM32's pinmux configuration. This diagram reflects the original assignment when the Aero Ready to Fly Drone first shipped and may change in the future.
 
-* The Flight Controller hardware contains a CAN bus transceiver that is not shown in the block diagram because it cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.
+* The Flight Controller hardware contains a CAN bus transceiver. It cannot be used at the same time as USART1 (Motors) which is required by the Intel Aero Ready to Fly Drone.
 
-_This page contains information about sensors available on Intel Aero._
+_This page contains information about the Intel Aero Flight Controller and the sensors and LEDs available on Intel Aero Compute Board._
 
 
 
