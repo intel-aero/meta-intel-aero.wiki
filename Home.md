@@ -41,7 +41,7 @@ _**Important: Upgrade to BSP Image v1.4, Released on 2017-07-11**_
 * Dronesmith
 * FlytBase
 
-# [References: FlightController, IOs, sensors](90-(References)-Flight-Controller-and-Compute-Board:-Sensors-GPIOs-LEDs-CAN-bus)
+# [References: FlightController, IOs, sensors](90-%28References%29-Flight-Controller-and-Compute-Board%3A-Sensors-GPIOs-LEDs-CAN-bus)
 
 # [References: FPGA](91-(References)-FPGA)
 
