@@ -55,15 +55,17 @@ To summarize, containers behave like a virtual machine but also like a way to pa
 
 Here's how to get started:
 
-The docker command line tool allow the management of containers.
-The run command with parameters --interactive (-i) and --tty (-t) opens a console session within
+The `docker` command line tool allow the management of containers.
+The `run` command with parameters `--interactive (-i)` and `--tty (-t)` opens a console session within
 the container environment. The run command requires a docker image name in order to create
 a new container. The following example shows the execution of a container based on Ubuntu
 16.04:
 
-`$ docker run --privileged -it ubuntu:16.04`
+```
+$ docker run --privileged -it ubuntu:16.04
+```
 
-The parameter --privileged grants full access to host devices.
+The parameter `--privileged` grants full access to host devices.
 Notice the first execution of run will download a docker image to satisfy the request for a new
 container.
 After that, an Ubuntu 16.04 environment will be available, providing commands such as apt for
@@ -86,6 +88,17 @@ a single connection
 the container - or you can install screen inside the container and multiplex a single
 terminal. Note the screen shortcuts for screen will conflict if you use both on host and
 container
+
+### Container network connectivity
+
+To allow docker to forward IPv4 and thus allow a container to communicate with the network, you can choose between:
+
+1. **enable ip_forward by default** so all containers will have access to the network: `sysctl -w net.ipv4.ip_forward=1` in the root console
+
+2. **Keep ip_forward disabled by default** and use the parameter `--net=host` in your `docker run` calls for containers that should have access to the network.
+
+Also, you might want to allow other machines in the **local network to have access to a container**. With `docker run`, you can use either the `-p PORT` parameter, which allows you to specify a port/list of ports to be exposed, or `-P`  which exposes all ports. For more details about these parameters, check [Bind container ports to the host](https://docs.docker.com/engine/userguide/networking/default_network/binding/)
+
 
 # [SysAdmin: Docker Network Server](#sysadmin-docker-network-server)
 Please refer to the module `D3 - Software - Docker containers` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
