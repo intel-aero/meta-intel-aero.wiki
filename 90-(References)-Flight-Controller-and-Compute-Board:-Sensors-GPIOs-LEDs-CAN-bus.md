@@ -100,7 +100,7 @@ To turn it off:
 ### Blue
 The GPIO number for blue LED is **403**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
 ```
-    echo 347 > /sys/class/gpio/export
+    echo 403 > /sys/class/gpio/export
     echo out > /sys/class/gpio/gpio403/direction
     echo 1 > /sys/class/gpio/gpio403/value
 ```
