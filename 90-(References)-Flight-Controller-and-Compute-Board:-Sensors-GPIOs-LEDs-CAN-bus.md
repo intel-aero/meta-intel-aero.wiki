@@ -1,3 +1,6 @@
+# Intel Aero Compute Board Hardware Features
+The content found in this section augments much of the details found in the [Hardware Features and Usage] (https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-compute-board-guide.pdf) document.
+
 # Flight Controller Block Diagram
 ![Aero Flight Controller](https://github.com/intel-aero/Documents/blob/master/doc_photos/fcm.png)
 
@@ -16,7 +19,7 @@
 
 # CAN Bus (Flight Controller)
 
-The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http://www.nxp.com/products/automotive-products/energy-power-management/can-transceivers/high-speed-can-transceiver:TJA1051?lang_cd=en).  This CAN bus is multiplexed with the USART1 interface.
+The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http://www.nxp.com/products/automotive-products/energy-power-management/can-transceivers/high-speed-can-transceiver:TJA1051?lang_cd=en).  This CAN bus is multiplexed with the flight controller's embedded micro-controller USART1 interface.
 
 ### Sample command to access the CAN bus:
 
@@ -28,7 +31,7 @@ The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http:/
 
 _Above contains information about the Intel Aero Flight Controller._
 
-_Below contains information about the sensors, LEDs and GPIOs available on Intel Aero Compute Board._
+_Below contains information about the sensors, LEDs and GPIOs available on Intel Aero Compute Board._   It is useful to refer to the[Hardware Features and Usage] (https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-compute-board-guide.pdf) document.
 
 
 # Inertial Measurement Unit (IMU), Pressure and Magnetometer Sensors
@@ -68,10 +71,10 @@ Intel Aero Compute Board includes [MS5611 pressure sensor](http://www.te.com/usa
 
 
 # LEDS
-Intel Aero Compute Board has 2 LEDs that can be controlled via the Intel Atom processor GPIO Sysfs interface.
+Intel Aero Compute Board has 2 LEDs that can be controlled via the Intel Atom processor GPIO Sysfs interface, one Tri-color LED and one Orange LED.
 
 ## Tricolor LED
-This LED is located on the top view of [Aero Compute Board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). It can be configured as:
+This LED is located on the top view of Aero Compute BoarD (refer to the [Hardware Features and Usage] (https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-compute-board-guide.pdf) document. It can be configured as:
 
 ### Red
 The GPIO number for red LED is **437**. Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to turn this LED on:
@@ -156,16 +159,13 @@ The following Aero Compute Board Processor GPIOs are available:
 
 Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to toggle these processor GPIOs:
 
-Drive the pin high
+Configure CPU_GPIO_01 as an output and drive it High / Low
 ```
-    echo 486 > /sys/class/gpio/export
-    echo out > /sys/class/gpio/gpio486/direction
-    echo 1 > /sys/class/gpio/gpio486/value
+    blah blah blach 
 ```
-Drive the pin low:
+Configure CPU_GPIO_01 as an input and read the value
 ```
-    echo 0 > /sys/class/gpio/gpio486/value
-    echo 486> /sys/class/gpio/unexport
+    Blah Blah Blah
 ```
 # CAN Controller (Compute Board)
 
