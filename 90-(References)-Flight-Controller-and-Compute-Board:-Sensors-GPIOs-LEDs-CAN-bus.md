@@ -31,7 +31,7 @@ The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http:/
 
 _Above contains information about the Intel Aero Flight Controller._
 
-_Below contains information about the sensors, LEDs and GPIOs available on Intel Aero Compute Board._   It is useful to refer to the[Hardware Features and Usage] (https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-compute-board-guide.pdf) document.
+_Below contains information about the sensors, LEDs and GPIOs available on Intel Aero Compute Board._   It is useful to refer to the [Hardware Features and Usage](https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-compute-board-guide.pdf) document.
 
 
 # Inertial Measurement Unit (IMU), Pressure and Magnetometer Sensors
@@ -71,7 +71,7 @@ Intel Aero Compute Board includes [MS5611 pressure sensor](http://www.te.com/usa
 
 
 # LEDS
-Intel Aero Compute Board has 2 LEDs that can be controlled via the Intel Atom processor GPIO Sysfs interface, one Tri-color LED and one Orange LED.
+Intel Aero Compute Board has 2 LEDs that can be controlled via the Intel Atom processor GPIO Sysfs interface: one Tri-color LED and one Orange LED.
 
 ## Tricolor LED
 This LED is located on the top view of Aero Compute BoarD (refer to the [Hardware Features and Usage] (https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/intel-aero-compute-board-guide.pdf) document. It can be configured as:
