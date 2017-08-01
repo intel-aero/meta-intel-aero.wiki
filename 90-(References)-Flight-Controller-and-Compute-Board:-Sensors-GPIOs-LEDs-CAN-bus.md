@@ -68,7 +68,7 @@ Intel Aero Compute Board includes [MS5611 pressure sensor](http://www.te.com/usa
 
 
 # LEDS
-Intel Aero Compute Board has LEDs that can be controlled via GPIO Sysfs interface.
+Intel Aero Compute Board has 2 LEDs that can be controlled via the Intel Atom processor GPIO Sysfs interface.
 
 ## Tricolor LED
 This LED is located on the top view of [Aero Compute Board](https://software.intel.com/sites/default/files/managed/25/d5/Intel-Aero-Compute-Board-Getting-Started.pdf). It can be configured as:
@@ -154,6 +154,19 @@ The following Aero Compute Board Processor GPIOs are available:
 | CPU_GPIO_05   | GPIO-348      |
 | CPU_GPIO_06   | GPIO-319      |
 
+Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to toggle these processor GPIOs:
+
+Drive the pin high
+```
+    echo 486 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio486/direction
+    echo 1 > /sys/class/gpio/gpio486/value
+```
+Drive the pin low:
+```
+    echo 0 > /sys/class/gpio/gpio486/value
+    echo 486> /sys/class/gpio/unexport
+```
 # CAN Controller (Compute Board)
 
 The Intel Aero Compute Board includes a [MCP2515 CAN controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801e.pdf) and [MCP2562 CAN transceiver](http://ww1.microchip.com/downloads/en/DeviceDoc/20005167C.pdf).  The controller is connected to the Atom processor via the _SPI interface_ on bus 1 (SPI1) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev1.0`
