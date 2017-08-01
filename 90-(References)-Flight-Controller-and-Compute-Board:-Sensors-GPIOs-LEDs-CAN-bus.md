@@ -33,9 +33,9 @@ _Below contains information about the sensors, LEDs and GPIOs available on Intel
 
 # Inertial Measurement Unit (IMU), Pressure and Magnetometer Sensors
 ## Architecture
-On top of the IMU you will have in the flight controller (Intel Aero FC or a third party FC), Intel Aero Compute Board includes [BMI 160 sensor](http://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf). This sensor is connected to Atom SoC via _SPI interface_ on bus 3 (SPI3) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev3.0`.  There is also a magnetometer and a pressure sensor over i2c.
+In addition to the IMU built into the flight controller (Intel Aero FC or a third party FC), the Intel Aero Compute Board includes a 6-DOF IMU: [BMI 160 sensor](http://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf). This sensor is connected to the Intel Atom processor via its _SPI interface_ on bus 3 (SPI3) chip select 0 (CS0). It can be accessed via spidev as `/dev/spidev3.0`.  The Aero Compute Board also integrates a magnetometer and a pressure sensor on its I2C.
 
-## Command to access the IMU Sensor
+## Command to access the IMU Sensor on the Aero Compute Board
 
 * An example to communicate with BMI 160 is shown below:
 ```
