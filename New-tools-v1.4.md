@@ -27,7 +27,8 @@ replaced by the id of the network you found above.
 
 ## Docker
 
-[Content moved to this section](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-docker-introduction)
+### Intro
+[Content moved](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-docker-introduction)
 
 ### Using ROS:
 
