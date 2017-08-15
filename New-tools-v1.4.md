@@ -27,58 +27,7 @@ replaced by the id of the network you found above.
 
 ## Docker
 
-Intel Aero OS Image 1.4 features Docker, which allows the user to spawn containers based on official docker images provide by upstream projects and companies. This guide contains a list of commands considered useful for developers to explore the feature on Intel Aero. For a more comprehensive guide for docker, please check [the official get started guide](https://docs.docker.com/get-started/)
-
-### Allow a container to access the network 
-
-To allow docker to forward IPv4 and thus allow a container to communicate with the network, you can choose between:
-
-1. **enable ip_forward by default** so all containers will have access to the network: `sysctl -w net.ipv4.ip_forward=1` on the root console
-
-2. **Keep ip_forward disabled by default** and use the parameter `--net=host` in your docker run calls for containers that should have access to the network.
-
-
-### Starting a docker container
-
-The docker command line tool allow the management of containers.
-The run command with parameters --interactive (-i) and --tty (-t) opens a console session within
-the container environment. The run command requires a docker image name in order to create
-a new container. The following example shows the execution of a container based on Ubuntu
-16.04:
-
-`$ docker run --privileged -it ubuntu:16.04`
-
-The parameter --privileged grants full access to host devices mapped by the host Linux Kernel (i.e. hardware connected to the board). 
-Notice the first execution of run will download a docker image to satisfy the request for a new
-container.
-After that, an Ubuntu 16.04 environment will be available, providing commands such as apt for
-package management, etc.
-To exit a container, simply use Ctrl+d or execute the exit ​command. When you exit a container,
-all of the modifications you have done inside *will be lost* unless you explicitly save the state
-(more info below).
-To find a list of docker images available, check https://hub.docker.com/search/.
-Useful commands:
-
-* `docker images` will list existing docker images;
-
-* `docker ps` will list the containers currently in execution. The values in column
-“CONTAINER ID” can be used to execute other docker commands
-
-* `docker commit <CONTAINER ID>` will save the existing state of a running container
-into a new image, this needs to be run outside of a docker instance, so if you are already
-inside of one you can ssh back into the drone by running: ssh 172.17.0.1. You can also
-have multiple ssh connections to aero, leaving one inside the docker container and
-another on the host. The screen command on the host also works, so you can multiplex
-a single connection
-
-* `docker exec -it <CONTAINER ID> bash` can be used to have multiple terminals inside
-the container - or you can install screen inside the container and multiplex a single
-terminal. Note the screen shortcuts for screen will conflict if you use both on host and
-container
-
-* `docker commit <CONTAINER ID> <CUSTOM_IMG_NAME>` allows you to store the current state of a container. It generates a docker image that can be used for next executions with all customization you did.
-
-* `docker save CUSTOM_IMG_NAME > customimgname.tar` This command exports the docker image named CUSTOM_IMG_NAME to a tar file, allowing that docker image to be transferred to another system, where it can be loaded using `docker load customimgname.tar`. 
+[Content moved to this section](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-docker-introduction)
 
 ### Using ROS:
 
