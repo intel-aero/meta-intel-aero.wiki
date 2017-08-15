@@ -1,1 +1,0 @@
-Content moved to [New tools v1.4](https://github.com/intel-aero/meta-intel-aero/wiki/New-tools-v1.4)
