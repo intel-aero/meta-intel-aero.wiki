@@ -89,6 +89,10 @@ the container - or you can install screen inside the container and multiplex a s
 terminal. Note the screen shortcuts for screen will conflict if you use both on host and
 container
 
+* `docker commit <CONTAINER ID> <CUSTOM_IMG_NAME>` allows you to store the current state of a container. It generates a docker image that can be used for next executions with all customization you did.
+
+* `docker save CUSTOM_IMG_NAME > customimgname.tar` This command exports the docker image named CUSTOM_IMG_NAME to a tar file, allowing that docker image to be transferred to another system, where it can be loaded using `docker load customimgname.tar`. 
+
 ### Container network connectivity
 
 To allow docker to forward IPv4 and thus allow a container to communicate with the network, you can choose between:
