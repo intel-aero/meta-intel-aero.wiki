@@ -5,7 +5,8 @@ By default, Intel's Yocto for Aero is broadcasting a WiFi access point called `A
 
 The IP of Aero is 192.168.8.1. Login is root, no password.
 
-Launch a terminal and connect to aero via ssh.
+Launch a terminal and connect to aero via SSH as follows:
+
 ```bash
 ssh root@192.168.8.1
 ```
@@ -98,6 +99,16 @@ Connection successfully activated (D-Bus active path: ...
 # nmcli c modify hotspot connection.autoconnect yes
 ```
 
+## WiFi factory reset
+
+If you changed the WiFi configuration and don't remember the passkey, or would just like to reset to the initial configuration given by the OS, you can use the following commands:
+
+```bash
+# rm /etc/sysconfig/networkmanager
+# reboot
+```
+
+The board will reboot and re-configure itself with default configuration.
 
 # [SysAdmin: Docker Introduction](#sysadmin-docker-intro)
 Please refer to the module `D3 - Software - Docker containers` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
