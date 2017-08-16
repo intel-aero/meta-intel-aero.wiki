@@ -1,7 +1,7 @@
 # [Networking: Access Point Wifi](#networking-access-point-wifi)
 Please refer to the module `C2 - Lab Setup - Network and ssh` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
 
-By default, Intel's Yocto for Aero is broadcasting a WiFi access point called 'Aero-<MAC>' and **Wi-Fi password is 1234567890**.
+By default, Intel's Yocto for Aero is broadcasting a WiFi access point called `Aero-<MAC>` and **Wi-Fi password is 1234567890**.
 
 The IP of Aero is 192.168.8.1. Login is root, no password.
 
@@ -9,6 +9,21 @@ Launch a terminal and connect to aero via ssh.
 ```bash
 ssh root@192.168.8.1
 ```
+
+After connecting to Aero it's advised to change the passkey and ssid by using the following commands:
+
+```bash
+# nmcli c modify hotspot 802-11-wireless-security.psk <new passkey>
+# nmcli c modify hotspot 802-11-wireless.ssid <new ssid>
+```
+
+Need to restart NetworkManager with below command to take effect of new SSID
+
+```
+# systemctl restart NetworkManager
+```
+
+You can also edit the configuration file in /etc/NetworkManager/system-connections/hotspot.
 
 On macOS and Linux it's possible to use the link-local name rather than fixed IP. Refer to the documentation of your distro on how to enable it; it's enabled by default on Fedora and [Archlinux's documentation](https://wiki.archlinux.org/index.php/avahi#Hostname_resolution)
 works on several Linux distributions and macOS:
@@ -53,8 +68,6 @@ nmcli dev wifi connect ABCD-C072-5 password 12mysecretpassword34
 
 With this configuration it will try to autoconnect to this network every time you boot Intel Aero board.
 
-
-
 ## For 1.4 release:
 * Log in as the default root user on the drone;
 * Run the application ``connmanctl``, you will enter the connmanctl CLI which will be
@@ -74,6 +87,16 @@ replaced by the id of the network you found above.
 * If everything went ok, you should be connected now and can exit connmanctl (``ctrl-d``​, or
 ``quit``). Test your connection by pinging a known web page: ``ping www.google.com``
 
+
+## Switch WiFi back to Access Point mode
+
+In case you switched the interface to work in client (e.g. to connect to the Internet) mode you may get it back in AP mode with the following commands:
+
+```
+# nmcli c up hotspot
+Connection successfully activated (D-Bus active path: ... 
+# nmcli c modify hotspot connection.autoconnect yes
+```
 
 
 # [SysAdmin: Docker Introduction](#sysadmin-docker-intro)
