@@ -22,7 +22,40 @@ Please refer to the module `C2 - Lab Setup - Network and ssh` [of the course](ht
 
 In order to have internet access on Aero board it's possible to switch it to client mode so it connects to your Access Point instead of being an Access Point itself. We'll use the standard connman.
 
-Here's the procedure (make sure you flashed your drone with the 1.4 release or newer):
+Here's the procedure:
+
+## For 1.5 or newer release:
+
+First you need to disable AP mode which is the default one:
+
+```bash
+# nmcli c down hotspot
+Connection 'hotspot' successfully deactivated (D-Bus active path: ...
+# nmcli c modify hotspot connection.autoconnect no
+```
+
+Scan WiFi networks with nmcli dev wifi command. Example:
+
+```
+# nmcli dev wifi
+   ABCD-C072-5         Infra  157   54 Mbit/s  79      ***   WPA1 WPA2
+   MYOFFICEWLAN        Infra  44    54 Mbit/s  75      ***   WPA1 WPA2 802.1X 
+   LabWLAN             Infra  44    54 Mbit/s  75      ***   WPA2 802.1X
+   AndroidHotspot      Infra  44    54 Mbit/s  74      ***   WPA2 802.1X
+   OfficeWLAN2         Infra  1     54 Mbit/s  74      ***   WPA2 802.1X
+```
+
+Connect to one network by giving the desired ssid and passkey. From the example above we can connect to ABCD-C072-5 with:
+
+```bash
+nmcli dev wifi connect ABCD-C072-5 password 12mysecretpassword34
+```
+
+With this configuration it will try to autoconnect to this network every time you boot Intel Aero board.
+
+
+
+## For 1.4 release:
 * Log in as the default root user on the drone;
 * Run the application ``connmanctl``, you will enter the connmanctl CLI which will be
 presented with the ``connmanctl>`` prompt;
