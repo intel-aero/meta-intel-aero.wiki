@@ -30,9 +30,26 @@ Follow Introduction to Yocto Development [Environment](http://www.yoctoproject.o
 
 ### Get sources
 
-    mkdir intel_aero; cd intel_aero;
-    repo init -u https://github.com/intel-aero/intel-aero-manifest.git -m v1.4.xml -b master
-    repo sync -j4
+```bash
+mkdir intel_aero; cd intel_aero;
+```
+
+To fetch the source code matching a specific release, run:
+```
+repo init -u https://github.com/intel-aero/intel-aero-manifest.git -m v1.5.1.xml -b master
+```
+
+To fetch a the version currently under development, run:
+
+```bash
+repo init -u https://github.com/intel-aero/intel-aero-manifest.git -m default.xml -b master
+```
+
+With the repository initialized, run the command that actually fetches the code:
+
+```
+repo sync -j4
+```
 
 ***
 ### Set environment
@@ -45,6 +62,8 @@ Initialize build environment variables
 
 ***
 ### Build Intel Aero Image
+
+With the [environment properly initialized](#set-environment), run:
 
     bitbake intel-aero-image
 
