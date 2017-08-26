@@ -32,7 +32,6 @@ Choice 2: Connect all devices
 # [Flashing](#flashing)
 ## Different parts of the drone to flash
 Intel Aero Compute Board is like your laptop or server: it has an UEFI BIOS and an operating system.
-You will flash the OS, and the UEFI BIOS will be flashed automatically.
 
 But the Compute Board also has a FPGA, in charge of routing the IOs between the processor (SoC, System-on-Chip to be precise) and the motors plus flight controller. In certain cases, the FPGA will need to be flashed too.
 
@@ -40,7 +39,7 @@ If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight
 
 To summarize:
 1. .iso files for the Linux operating system
-2. .rpm for the BIOS, part of the iso file. (the rpm is in fact just unpacking the UEFI-BIOS file to the /boot partition, it will upgrade itself from there).
+2. .rpm for the BIOS, part of the iso file.
 3. .jam for the FPGA, in certain cases
 4. .px4 for the Flight Controller, in certain cases
 
@@ -108,7 +107,7 @@ LED colors and frequencies:
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
 
 ## Flashing the BIOS
-* When you flash the OS with v1.4 or newer, the BIOS files will be placed on aero's disk and get flashed automatically.
+* When you flash the OS with v1.5 or newer, the BIOS files will be placed on aero's disk and will be ready for you to flash.
 <!-- Get an empty USB thumb drive, format it as FAT32 from your workstation and copy the rpm file you got from the [download center](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t) on it.
 * Plug it on aero and type the following commands for the installation:
   ```shell
@@ -118,7 +117,11 @@ LED colors and frequencies:
   ```
   It will copy some files to the /boot directory.
 -->
-* During reboot, the UEFI BIOS will detect the files and update. You should see:
+* Type
+```
+  aero-bios-update
+```
+* Then reboot, the UEFI BIOS will detect the files and update. You should see:
   ```
   GoTo FOTA Process Begin.
   Back up BIOS for seamless recovery. File size is: 0x3C9000
@@ -136,10 +139,10 @@ LED colors and frequencies:
   ```shell
   aero-get-version.py
   ```
-  You should see a message like:
+  You should see a message like this (or newer):
   ```shell
-  BIOS_VERSION = Aero-01.00.12_Prod
-  OS_VERSION = v1.4
+  BIOS_VERSION = Aero-01.00.13_Prod
+  OS_VERSION = v1.5.1
   AIRMAP_VERSION = 1.8
   FPGA_VERSION = 0xc0
   ```
