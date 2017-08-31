@@ -2,12 +2,24 @@ _This page has work around/tips/known issues_
 
 ***
 
+* [UART](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#uart)
 * [Wi-Fi SSID](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wi-fi)
 * [Wi-Fi Cold Boot](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#wi-fi-cold-boot-issue)
 * [USB ssh](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#usb-ssh)
 * [Cold Reboot after BIOS Update](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#cold-reboot-after-bioscapsule-update)
 * [No HDMI display](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#no-hdmi-display-during-os-installation)
 * [Disbale MavLink](https://github.com/intel-aero/meta-intel-aero/wiki/Known-Limitations-&-Work-Arounds#disable-mavlink-bridge)
+
+***
+
+### UART
+
+This changes the baudrate that communicates between the Flight Controller and the Computer Board to 921600. In order to get a reliable communication there are some changes on the Linux side that's done here and will be part of a new version in future. Without upgrading the distro/packages these are the equivalent instructions:
+
+* Add this line to the `/lib/systemd/system/mavlink-router.service` under `[Service]` section:
+`ExecStartPre=/bin/bash -c 'echo 4 > /sys/class/tty/ttyS1/rx_trig_bytes'`
+* Change baudrate of the uart port for mavlink-router in `/etc/mavlink-router/main.conf`
+* Change baudrate of the update script in `/usr/sbin/aerofc-update.sh`
 
 ***
 
