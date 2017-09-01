@@ -184,3 +184,51 @@ where,
     * -d is the data value
     * -w is for number of words
 ```
+
+### 8Mpx Camera kernel support
+
+These are the instructions to change kernel configuration options on [www.yoctoproject.org](http://www.yoctoproject.org/docs/2.3/dev-manual/dev-manual.html#configuring-the-kernel)
+ 
+For changing the kernel without having to replace the current one what I do is to have an
+hybrid approach. First part is to get the source and configuration, second part is to deploy
+on the board (that I use for any distro, not only yocto).
+ 
+* Get the source (same as in https://github.com/intel-aero/intel-aero-manifest/blob/master/default.xml#L22-L30)
+```
+repo init -u https://github.com/intel-aero/intel-aero-manifest.git
+repo sync
+TEMPLATECONF=../meta-intel-aero/conf/ . poky/oe-init-build-env
+```
+
+* Download and configure the kernel
+```
+bitbake linux-yocto -c kernel_configme -f
+cd tmp/work/corei7-64-intel-common-poky-linux/linux-yocto/4.4.*/linux-*
+``` 
+Here you have a normal kernel tree you can make changes, change configuration, etc.
+If you want to have the equivalent git tree with history and all commits we added,
+just go to the "source" directory there.
+ 
+* Deploy
+ 
+These instructions are the same for any board and is not special to Aero. It assumes you are
+building the kernel on your machine, not on Aero. After building the kernel as per (1), just
+copy vmlinuz and kernel modules over to where you want to test them (in our case, aero board).
+ 
+Over time this becomes tedious so I have some scripts to automate this:
+https://github.com/lucasdemarchi/toolbox/blob/master/custom-kernel-gen
+ 
+To use it, clone the directory above and add to your PATH. Then, after building the kernel you do:
+```
+$ custom-kernel-gen -x && scp linux-*.sh intel-aero.local:
+$ ssh intel-aero.local
+(aero) $ ./linux-.sh
+```
+ 
+The first time you do this you will need to configure grub. Just open
+/boot/EFI/BOOT/grub.cfg and copy the 3 lines fom the boot menuentry, give it another name like 'test'
+and change from /vmlinuz to /vmlinuz-test. You may want to change the default configuration there, but
+I prefer leaving it as is and selecting the entry I want to test during boot.
+ 
+After doing this once, if you are changing just a kernel module you can just copy the relevant .ko file to have
+and even faster workflow.
