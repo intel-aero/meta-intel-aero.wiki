@@ -185,7 +185,7 @@ where,
     * -w is for number of words
 ```
 
-### 8Mpx Camera kernel support
+# 8Mpx Camera kernel support
 
 These are the instructions to change kernel configuration options on [www.yoctoproject.org](http://www.yoctoproject.org/docs/2.3/dev-manual/dev-manual.html#configuring-the-kernel)
  
@@ -204,7 +204,8 @@ TEMPLATECONF=../meta-intel-aero/conf/ . poky/oe-init-build-env
 ```
 bitbake linux-yocto -c kernel_configme -f
 cd tmp/work/corei7-64-intel-common-poky-linux/linux-yocto/4.4.*/linux-*
-``` 
+```
+
 Here you have a normal kernel tree you can make changes, change configuration, etc.
 If you want to have the equivalent git tree with history and all commits we added,
 just go to the "source" directory there.
