@@ -57,6 +57,8 @@ Instructions on how to install FlytBase are available [on this page](http://docs
 
 # [OttoFly](#ottofly)
 
+OttoFly CEO Hakki Refai: *“We partner our SDK/API package with the Intel Aero Compute board to accelerate drone innovation, integrate Intel RealSense and other sensors, and leverage the board’s highly adaptive features to inspire and drive next generation automated and autonomous drone applications in an intuitive, concept-to-product development environment.”*
+
 OttoFly’s SDK/API incorporates a suite of features that allow anyone, from experienced drone application developers to students, startups, and other first-time developers, to build new drone applications quickly, effectively, and safely.  Our SDK/API natively supports C++ and encapsulates MavLink protocol communication with the drone within the SDK/API command functions. As a result, any developer familiar with C++ can intuitively work with OttoFly’s SDK/API, without the need to learn MavLink protocol or worry about common drone communication issues.  The easy-to-use command functions allow the developer to control common drone movements and actions with a minimal number of high level code lines instead of many low level lines of code and the SDK/API takes care of synchronization and timing issues as part of the command execution. Configuration modifications require only editing of a json-based configuration file. Check [OttoFly.com](http://ottofly.com/)
 
 OttoFly’s SDK/API provides several other attractive features that differentiate it from many other options for developing drone applications. 
