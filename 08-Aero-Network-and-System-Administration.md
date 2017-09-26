@@ -111,7 +111,7 @@ If you changed the WiFi configuration and don't remember the passkey, or would j
 The board will reboot and re-configure itself with default configuration.
 
 # [Networking: LTE](#networking-lte)
-Below is a quick guide on getting modem enabled. For more detailed steps, refer to this [document](https://github.com/intel-aero/Documents/raw/master/technical_docs/lte_on_aero.pdf).
+Below are some quick steps on enabling modem. For a more detailed guide, please refer to this [document](https://github.com/intel-aero/Documents/raw/master/technical_docs/lte_on_aero.pdf).
 
 If Modem and SIM card are inserted into respective slots, device will automatically connect to LTE on reboot. Modem which is M.2 standard from PCI-SIG® is been tested on Intel-Aero and is recommended to use.
 Default APN name is set to “phone” which is the APN for AT&T HSPA+, APN name can be updated based on the service using below command,
