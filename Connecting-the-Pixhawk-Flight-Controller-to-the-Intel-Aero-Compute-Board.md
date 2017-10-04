@@ -51,8 +51,8 @@ When creating this cable please be mindful of the TX/RX connections. They need t
 **Figure 3.** Pin Assignment for the Power + UART connector
 > The UART interface is not 5V tolerant. Do not exceed 3.6V
 
-<img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_ports.png?raw=true" width=50% />
-<img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_pinout.png?raw=true" width=50% /><br>
+<img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_ports.png?raw=true" width=60% />
+<img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_pinout.png?raw=true"/><br>
 <strong>Figure 4.</strong> Pixhawk ports and TELEM pinout<br><br>
 
 The Aero Compute Board can be powered directly from the drone’s power distribution board. It requires an input voltage of 5V and be able to supply up to 15W. Feed power through the power + UART connector in Figure 1.
