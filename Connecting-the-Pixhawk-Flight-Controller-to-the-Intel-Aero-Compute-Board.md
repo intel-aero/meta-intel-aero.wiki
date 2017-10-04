@@ -60,4 +60,4 @@ The Aero Compute Board can be powered directly from the drone’s power distribu
 In the Figure 5, we used one XT60 power module (outputs 5.3V 3A max) to supply power to the Aero Compute Board. The power module might not be able to power both the compute board and Pixhawk, however, you can daisy chain two together and provide power separately. 
 
 <img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_setup.jpg?raw=true"/><br>
-**Figure 5.** Aero Compute being power by a XT60 power module.
+**Figure 5.** Aero Compute Board being power by a XT60 power module and connected to Pixhawk's telemetry port.
