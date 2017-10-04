@@ -10,7 +10,7 @@ Though these instructions are specifically for the Pixhawk flight controller, an
 1. Run the latest Aero Software
 
    Ensure the Aero Compute Board software is up to date by following these instructions:
-   https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release
+   https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup#flashing
 
 2. Configure the onboard Altera Max 10 FPGA
 
