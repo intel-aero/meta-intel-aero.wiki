@@ -16,7 +16,7 @@ Though these instructions are specifically for the Pixhawk flight controller, an
 
    The onboard Altera Max 10 FPGA must be configured to disconnect from the HSUART. Specifically, pins B11 and B12 must be tri-stated.
 
-   A FPGA configuration file (JAM) with the necessary changes is distributed as part of the software release and be program via command: <br> `jam -aprogram /etc/fpga/aero_compute_board.jam`
+   A FPGA configuration file (JAM) with the necessary changes is distributed as part of the software release and be program via command: <br> `jam -aprogram /etc/fpga/aero-compute-board.jam`
 
 3. Depending on your use case, you can either **disable the mavlink-router** daemon and consume HSUART (/dev/ttyS1) locally on the compute board OR **configure mavlink-router** to route incoming messages from the flight controller to Aero’s access point, allowing you to communicate to the flight controller over Wifi. 
 
