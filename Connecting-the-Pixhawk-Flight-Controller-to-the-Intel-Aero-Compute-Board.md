@@ -42,7 +42,7 @@ The Intel Aero Compute Board is shipped with a power cable that includes a separ
 
 The Pixhawk will be connected to this 3-pin connector via its TELEM2 port. This port has a DF13 mating connector, the user is recommended to fashion a cable similar to the one shown below.
 
-<img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_uart_cable.jpg?raw=true" width=40%/><br>
+<img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_uart_cable.png?raw=true" width=50%/><br>
 **Figure 2.** 6-pin DF13 connector to 3-pin female header
 
 When creating this cable please be mindful of the TX/RX connections. They need to be made so that the TX of the compute board is connected to the RX of Pixhawk and RX of the compute board is connected to the TX of the Pixhawk. As reference, Figure 4 and 5 shows the ports and pinout of the Pixhawk. 
@@ -57,7 +57,7 @@ When creating this cable please be mindful of the TX/RX connections. They need t
 
 The Aero Compute Board can be powered directly from the drone’s power distribution board. It requires an input voltage of 5V and be able to supply up to 15W. Feed power through the power + UART connector in Figure 1.
 
-In the Figure 5, we used one XT60 power module (outputs 5.3V 3A max) to supply power to the Aero Compute Board. The power module might not be able to power both the compute board and Pixhawk, however, you can daisy chain two together and provide power separately. 
+In the Figure 5, we used a XT60 power module (outputs 5.3V 3A max) to supply power to the Aero Compute Board. The power module might not be able to power both the compute board and Pixhawk, however, you can daisy chain two together and provide power separately. 
 
 <img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_setup.jpg?raw=true"/><br>
 **Figure 5.** Aero Compute Board being power by a XT60 power module and connected to Pixhawk's telemetry port.
