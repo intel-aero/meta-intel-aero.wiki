@@ -53,19 +53,6 @@ _This page provides more information on how to enable more functionality on Inte
 
 ***
 ###
-
-1. [Update](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#connect-compute-board-to-external-flight-controller) FPGA firmware to enable communication between HSUART and FC
-
-2. Disable MAVLINK Router:
-
-* Run below command (at every reboot) to disable MAVLINK Router to free up HSUART
-
-    ``root@intel-aero:~# /etc/init.d/mavlink_routerd.sh stop``
-
-* OR permanently disable MAVLINK Router by deleting following files:
-
-    `/etc/rc[1-5].d/S71mavlink_routerd`
-
-`Note: HSUART can be accessed at node /dev/ttyS1`
+Please refer to this [document](https://github.com/intel-aero/meta-intel-aero/wiki/Connecting-the-Pixhawk-Flight-Controller-to-the-Intel-Aero-Compute-Board ) for further instructions.
 
 ***
