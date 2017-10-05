@@ -55,7 +55,7 @@ When creating this cable please be mindful of the TX/RX connections. They need t
 
 ### Powering the Aero Compute Board and Pixhawk
 
-The Aero Compute Board can be powered directly from the drone’s power distribution board. It requires an input voltage of 5V and be able to supply up to 15W. Feed power through the power + UART connector in Figure 1.
+The Aero Compute Board can be powered directly from the drone’s power distribution board. It requires an **input voltage of 5V** and be able to supply up to **15W**. Feed power through the power + UART connector in Figure 1.
 
 In the Figure 5, we used a XT60 power module (outputs 5.3V 3A max) to supply power to the Aero Compute Board. The power module might not be able to power both the compute board and Pixhawk, however, you can daisy chain two together and provide power separately. 
 
