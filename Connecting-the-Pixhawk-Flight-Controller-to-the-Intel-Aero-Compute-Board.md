@@ -34,8 +34,13 @@ Though these instructions are specifically for the Pixhawk flight controller, an
    _Device = /dev/ttyS1_<br>
    _Baud = 57600_
 
+   Restart mavlink router
+
+   `/etc/init.d/mavlink-routerd.sh stop`<br>
+   `/etc/init.d/mavlink-routerd.sh start`
+
 ### Hardware Configuration
-The Intel Aero Compute Board is shipped with a power cable that includes a separate connector pin as shown in Figure 1. This standard 0.1” 3-pin connector exposes the HSUART pins from the Aero Compute Board. 
+The Intel Aero Compute Board is shipped with a power cable that includes a separate pin connector as shown in Figure 1. This standard 0.1” 3-pin connector exposes the HSUART pins from the Aero Compute Board. 
 
 <img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_power_cable.jpg?raw=true" width=70%/><br>
 **Figure 1.** Power + HSUART pins
@@ -57,7 +62,7 @@ When creating this cable, be mindful of the TX/RX connections. The TX of the Aer
 
 The Aero Compute Board can be powered directly from the drone’s power distribution board. It requires an **input voltage of 5V** and be able to supply up to **15W**. Feed power through the power + UART connector in Figure 1.
 
-In the Figure 5, we used a XT60 power module (outputs 5.3V 3A max) to supply power to the Aero Compute Board. The power module might not be able to power both the compute board and Pixhawk, however, you can daisy chain two together and provide power separately. 
+In Figure 5, we used a XT60 power module (outputs 5.3V 3A max) to supply power to the Aero Compute Board. The power module might not be able to power both the compute board and Pixhawk, however, you can daisy chain two together and provide power separately. 
 
 <img src="https://github.com/intel-aero/Documents/blob/master/doc_photos/pixhawk_aero_setup.jpg?raw=true"/><br>
 **Figure 5.** Aero Compute Board being power by a XT60 power module and connected to Pixhawk's telemetry port.
