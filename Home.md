@@ -1,4 +1,5 @@
 _**Important: Upgrade to BSP Image v1.5.1, Released on 2017-08-09**_
+_**Update: [90-(References)-Enabling-LTE-Modems](LTE Modem integration) documentation is improved. **_
 
 # [About Intel Aero](01-About-Intel-Aero)
 * Is Intel Aero right for me?
