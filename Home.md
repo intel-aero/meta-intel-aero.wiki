@@ -1,5 +1,6 @@
 _**Important: Upgrade to BSP Image v1.5.1, Released on 2017-08-09**_
-_**Update: [90-(References)-Enabling-LTE-Modems](LTE Modem integration) documentation is improved. **_
+
+Update: [LTE Modem integration](90-(References)-Enabling-LTE-Modems) documentation is improved.
 
 # [About Intel Aero](01-About-Intel-Aero)
 * Is Intel Aero right for me?
@@ -30,6 +31,7 @@ _**Update: [90-(References)-Enabling-LTE-Modems](LTE Modem integration) document
 * Streaming
 
 # [Network and System Administration](08-Aero-Network-and-System-Administration)
+* LTE Modem Integration
 * Wifi modes: access point, client mode for internet access
 * Docker: why Docker, how to host services, ROS in docker
 
@@ -41,6 +43,8 @@ _**Update: [90-(References)-Enabling-LTE-Modems](LTE Modem integration) document
 * Airmap
 * Dronesmith
 * FlytBase
+
+# [References: LTE Modem integration](90-(References)-Enabling-LTE-Modems)
 
 # [References: FlightController, IOs, sensors](90-%28References%29-Flight-Controller-and-Compute-Board%3A-Sensors-GPIOs-LEDs-CAN-bus)
 
