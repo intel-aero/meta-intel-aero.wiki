@@ -1,3 +1,7 @@
+# [Networking: LTE](#networking-lte)
+
+Please refer to the [Enabling LTE Modems page](90-(References)-Enabling-LTE-Modems). You will need firmware 1.5.1 or newer with all parts flashed (BIOS, ...).
+
 # [Networking: Access Point Wifi](#networking-access-point-wifi)
 Please refer to the module `C2 - Lab Setup - Network and ssh` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
 
@@ -109,15 +113,6 @@ If you changed the WiFi configuration and don't remember the passkey, or would j
 ```
 
 The board will reboot and re-configure itself with default configuration.
-
-# [Networking: LTE](#networking-lte)
-Below are some quick steps on enabling modem. For a more detailed guide, please refer to this [document](https://github.com/intel-aero/Documents/raw/master/technical_docs/lte_on_aero.pdf).
-
-If Modem and SIM card are inserted into respective slots, device will automatically connect to LTE on reboot. Modem which is M.2 standard from PCI-SIG® is been tested on Intel-Aero and is recommended to use.
-Default APN name is set to “phone” which is the APN for AT&T HSPA+, APN name can be updated based on the service using below command,
- ```
-# nmcli con modify modem gsm.apn <name>
-```
 
 # [SysAdmin: Docker Introduction](#sysadmin-docker-intro)
 Please refer to the module `D3 - Software - Docker containers` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
