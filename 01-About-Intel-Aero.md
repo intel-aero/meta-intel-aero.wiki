@@ -80,11 +80,26 @@ In terms of development environment, you can:
 ## Cables and USB hub
 
 Intel Aero has two ports of interest for software developers: one micro USB 3.0 OTG and one micro HDMI.
-Cable adapters are NOT included but you'll need them as soon as you want to update the system or plug a screen on Intel Aero.
-You'll need:
-* Micro HDMI cable (or use a micro HDMI adapter)
+You will need cables as soon as you receive the drone or compute baord, as it is required to update the system components. You'll need:
+
+
 * USB OTG adapter: you can reuse an old USB 2.0 OTG adapter or buy a new USB 3.0 OTG adapter.
 * If you plan to plug a mouse, keyboard, plus the USB thumb key used to flash the system, you'll need a USB hub. If you plan to plug on top of that some big USB devices like cameras, pick a powered USB 3.0 hub.
+
+ 
+Required accessories:
+* Micro HDMI to standard HDMI cable and HDMI monitor
+* Support for USB 2.0 peripherals:
+    * Self-powered USB 2.0 Hub
+    * OTG Cable1: USB 2.0 Micro-B to Type-A female (This is the same cable supplied with the Intel Aero Compute Board)
+* USB keyboard
+* USB flash drive 2GB or larger for firmware updates
+ 
+Optional accessories:
+* USB mouse
+* Support for USB 3.0 peripherals:
+    * Self-powered USB 3.0 Hub
+    * OTG cable2: (non-standard) USB3.0 Micro-B to Type-A female (Available as an accessory through Intel (coming in Q4 2017))
 
 ## Powering the Intel Aero Ready to Fly Drone for developers
 If you plan to fly, you'll need a LiPo battery.
@@ -94,6 +109,7 @@ LiPo battery specifications:
 * connector XT60
 * size: most 4S/3S batteries will fit (the maximum battery size is 150mm x 50mm x 32mm)
 * Note that a 4000 mAh battery will last about 24 minutes while hovering
+
 
 Most LiPo batteries require a LiPo charger-balancer. Some "smart batteries" have a cell balancer included and only require a power adapter.
 
