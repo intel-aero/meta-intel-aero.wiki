@@ -38,14 +38,19 @@ To use hardware acceleration, please follow [this link](https://github.com/intel
 
 # Third party USB cameras
 
+## Camera choice
 To plug another camera, you have to consider the type of IO and the drivers.
 * We have lots of possible ports, including. SPI, CAN, USB2 or USB3.
 * Intel Aero is linux based (yocto as factory install or Ubuntu 16.04.3 as manual installation), you should target cameras with drivers for this selection of linux distributions. Typically it means UVC, USB Video Class.
+Note: most action cameras do NOT have linux drivers publicly available.
 
+## Connecting and first camera shot
 Here's an example with e-con systems [See3Cam USB3 camera](https://www.e-consystems.com/UltraHD-USB-Camera.asp).
-It is not an Intel recommended/supported hardware. We just provide the documentation as a typical example.
-* plug the camera on the USB3 with the USB3-OTG cable (sold by Intel as an accessory).
-* run ``lsusb``:
+It is not an Intel recommended/supported hardware. We just provide the documentation as a typical example of linux camera integration.
+
+Plug the camera on the USB3 with the USB3-OTG cable (sold by Intel as an accessory).
+
+Run ``lsusb``:
 ```
 Bus 002 Device 002: ID 8086:0a80 Intel Corp. 
 Bus 002 Device 003: ID 2560:c1d0  
@@ -53,7 +58,8 @@ Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 ```
 There's a new line (2nd line) corresponding to the camera, showing it's correctly connected as a USB device.
-* run ``dmesg``:
+
+Run ``dmesg``:
 ```
 ...
 [ 2580.288919] usb 2-1: new SuperSpeed USB device number 3 using xhci_hcd
@@ -66,18 +72,60 @@ There's a new line (2nd line) corresponding to the camera, showing it's correctl
 [ 2580.310773] hid-generic 0003:2560:C1D0.0001: hiddev0: USB HID v1.11 Device [e-con systems See3CAM_CU130] on usb-0000:00:14.0-1/input2
 ```
 The camera is recognized as a UVC device, as expected (and as a HID device, too).
-* run ``ls /dev/video*`` to list the video devices:
+
+Run ``ls /dev/video*`` to list the video devices:
 ```
 /dev/video0  /dev/video1  /dev/video2  /dev/video3
 ```
 Before connecting the camera, we could see video0,1,2 corresponding to the Intel RealSense R200 camera (depth and RGB sensors). We now have a new video device video3.
 It means this camera can be used as a video device, should you want to.
-* to capture a frame from the /dev/video3 device:
+
+To capture a frame from the /dev/video3 device, you could use a variety of methods, but gstreamer is incredibly versatile:
 ```
 gst-launch-1.0 v4l2src device=/dev/video3 num-buffers=1 ! jpegenc ! filesink location="test.jpg"
 ```
-* a 13Mpixels, 2.4Mo jpg file is created, here are the ``identify test.jpg`` results:
+
+A 13Mpixels, 2.4Mo jpg file is created, here are the ``identify test.jpg`` results:
 ```
 test.jpg JPEG 4224x3156 4224x3156+0+0 8-bit sRGB 2.398MB 0.000u 0:00.000
 ```
+The quality of the photo may not be optimal, as we have not played with the camera settings yet.
+
+## Camera settings, graphical tool
+To launch a graphical tool, make sure you're connected to the graphical console (HDMI cable).
+A typical graphical tool to control the UVC setting is guvcview (install with ``apt install guvcview``).
+It's convenient to play around with your camera settings and find a good set of camera parameters.
+
+## Camera settings, command line
+To control the settings from command line, install V4L2 tools with ``apt install v4l-utils`` and list the devices with ``v4l2-ctl --list-devices``:
+```
+See3CAM_CU130 (usb-0000:00:14.0-1):
+	/dev/video3
+Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
+	/dev/video0
+	/dev/video1
+	/dev/video2
+```
+
+List possible controls with ``v4l2-ctl --list-ctrls -d /dev/video3``:
+```
+                     brightness (int)    : min=-15 max=15 step=1 default=0 value=0
+                       contrast (int)    : min=0 max=30 step=1 default=10 value=10
+                     saturation (int)    : min=0 max=60 step=1 default=16 value=16
+ white_balance_temperature_auto (bool)   : default=1 value=1
+                          gamma (int)    : min=40 max=500 step=1 default=220 value=220
+                           gain (int)    : min=0 max=100 step=1 default=0 value=0
+      white_balance_temperature (int)    : min=1000 max=10000 step=50 default=5000 value=5000 flags=inactive
+                      sharpness (int)    : min=0 max=127 step=1 default=16 value=16
+                  exposure_auto (menu)   : min=0 max=3 default=1 value=0
+              exposure_absolute (int)    : min=1 max=10000 step=1 default=156 value=312 flags=inactive
+                   pan_absolute (int)    : min=-648000 max=648000 step=3600 default=0 value=0
+                  tilt_absolute (int)    : min=-648000 max=648000 step=3600 default=0 value=0
+                  zoom_absolute (int)    : min=100 max=800 step=1 default=100 value=100
+```
+And change one, as a test:
+```
+v4l2-ctl -d /dev/video2 -c brightness=56
+```
+
 
