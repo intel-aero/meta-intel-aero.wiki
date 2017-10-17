@@ -21,7 +21,7 @@ gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=1 ! jpegenc ! filesink loc
 
 
 ## Control the camera settings
-We'll use V4L2 tools. Install with ``apt install v4l-utils`` and run ``v4l2-ctl --list-devices`` :
+We'll use the standard V4L2 tools. Install with ``apt install v4l-utils`` and run ``v4l2-ctl --list-devices`` :
 ```
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
 	/dev/video0
@@ -50,25 +50,21 @@ And change one, as a test:
 v4l2-ctl -d /dev/video2 -c brightness=56
 ```
 
-## Graphical tool
+## Graphical tools
+### gstreamer
+If you are connected to Intel Aero graphically, with a HDMI cable, you can run a graphical tool.
+The simplest tool is gstreamer:
+```
+gst-launch-1.0 v4l2src device=/dev/video2 ! xvimagesink
+```
+You can play around with the settings, like changing to VGA, 30fps:
+```
+gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
+```
 
+### guvcview
+For a more user friendly tool, install guvcview with ```apt install guvcview```.
 
-
-## Camera preview:
-* RealSense R200 RGB Camera:
-    * For Full-HD preview:
-
-            gst-launch-1.0 v4l2src device=/dev/video23 ! xvimagesink
-    * For VGA preview
-
-            gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
-
-* RealSense R200 Depth Camera:
-        gst-launch-1.0 v4l2src device=/dev/video11 ! xvimagesink
-
-
-## Hardware Acceleration with RealSense R200 Camera:
-To use hardware acceleration, please follow [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Hardware-Media-Acceleration).
 
 # Third party USB cameras
 
