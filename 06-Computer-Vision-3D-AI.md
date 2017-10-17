@@ -6,7 +6,7 @@ The Intel RealSense R200 camera is included in the Intel Aero Ready-To-Fly drone
 The R200 will give you both depth and RGB information. To summarize, you can use it as a regular webcam first to keep it simple and deal with depth data later.
 
 ## Linux setup
-In this documentation, we're working with Ubuntu 16.04.3, as [90-(Reference)-Ubuntu](installed on this page).
+In this documentation, we're working with Ubuntu 16.04.3, as [installed on this page](90-(Reference)-Ubuntu).
 You should see the camera as a video device when you run ``ls /dev/video*``:
 ```
 /dev/video0  /dev/video1  /dev/video2
