@@ -1,30 +1,64 @@
 # Intel RealSense R200
 
-## Hardware Pre-requisites:
-* [Intel® RealSense™ camera (R200)](http://click.intel.com/intel-realsense-developer-kit-r200.html)
-* HDMI Monitor
-* Micro HDMI to HDMI cable
+## Why RealSense?
+The Intel RealSense R200 camera is included in the Intel Aero Ready-To-Fly drone. If you're working with the Intel Aero Compute Board, it is part of the Intel Aero Vision Accessory Kit.
 
-## Setup Environment:
-* Connect the Intel® RealSense™ camera (R200) to the Intel Aero Compute board.
-* Connect Intel Aero Compute Board to HDMI monitor via Micro HDMI to HDMI cable and boot the board.
-* On the console prompt, export the Display environment variable:
+The R200 will give you both depth and RGB information. To summarize, you can use it as a regular webcam first to keep it simple and deal with depth data later.
 
-        export DISPLAY=:0
+## Linux setup
+In this documentation, we're working with Ubuntu 16.04.3, as [90-(Reference)-Ubuntu](installed on this page).
+You should see the camera as a video device when you run ``ls /dev/video*``:
+```
+/dev/video0  /dev/video1  /dev/video2
+```
+A single R200 camera has 3 feeds. The first two are for depth, the third for RGB.
 
-## RealSense Examples:
-* Intel Aero SW comes with librealsense sample examples located at `/usr/share/librealsense/examples/`.
-* These examples can be invoked as follows:
+## Take a RGB photo
+gstreamer is a great tool to work with video devices:
+```
+gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=1 ! jpegenc ! filesink location="rs.jpg"
+```
 
-        /usr/share/librealsense/examples/cpp-capture
 
-* Alternatively, you can use gst-launch-1.0 application for RealSense R200 camera preview as shown below. 
+## Control the camera settings
+We'll use V4L2 tools. Install with ``apt install v4l-utils`` and run ``v4l2-ctl --list-devices`` :
+```
+Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
+	/dev/video0
+	/dev/video1
+	/dev/video2
+```
+
+List possible controls with ``v4l2-ctl --list-ctrls -d /dev/video2``:
+```
+                     brightness (int)    : min=0 max=255 step=1 default=56 value=56
+                       contrast (int)    : min=16 max=64 step=1 default=32 value=32
+                     saturation (int)    : min=0 max=255 step=1 default=128 value=128
+                            hue (int)    : min=-2200 max=2200 step=1 default=0 value=0
+ white_balance_temperature_auto (bool)   : default=1 value=1
+                          gamma (int)    : min=100 max=280 step=1 default=220 value=220
+                           gain (int)    : min=0 max=256 step=1 default=32 value=32
+           power_line_frequency (menu)   : min=0 max=2 default=0 value=0
+      white_balance_temperature (int)    : min=2000 max=8000 step=1 default=6500 value=6500 flags=inactive
+                      sharpness (int)    : min=0 max=7 step=1 default=0 value=0
+         backlight_compensation (int)    : min=0 max=4 step=1 default=1 value=1
+                  exposure_auto (menu)   : min=0 max=3 default=3 value=3
+              exposure_absolute (int)    : min=1 max=666 step=1 default=1 value=1 flags=inactive
+```
+And change one, as a test:
+```
+v4l2-ctl -d /dev/video2 -c brightness=56
+```
+
+## Graphical tool
+
+
 
 ## Camera preview:
 * RealSense R200 RGB Camera:
     * For Full-HD preview:
 
-            gst-launch-1.0 v4l2src device=/dev/video13 ! xvimagesink
+            gst-launch-1.0 v4l2src device=/dev/video23 ! xvimagesink
     * For VGA preview
 
             gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
@@ -49,6 +83,8 @@ Here's an example with e-con systems [See3Cam USB3 camera](https://www.e-consyst
 It is not an Intel recommended/supported hardware. We just provide the documentation as a typical example of linux camera integration.
 
 Plug the camera on the USB3 with the USB3-OTG cable (sold by Intel as an accessory).
+
+Note: we're working with Ubuntu 16.04.3 in this example.
 
 Run ``lsusb``:
 ```
