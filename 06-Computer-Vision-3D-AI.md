@@ -45,9 +45,9 @@ To plug another camera, you have to consider the type of IO and the drivers.
 Here's an example with e-con systems See3Cam USB3 camera.
 * plug the camera on the USB3 with the USB3-OTG cable (sold by Intel as an accessory).
 * run ``lsusb``:
-``
+```
 Bus 002 Device 002: ID 8086:0a80 Intel Corp. 
 Bus 002 Device 003: ID 2560:c1d0  
 Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-``
+```
