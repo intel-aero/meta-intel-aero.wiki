@@ -65,6 +65,20 @@ gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,fr
 ### guvcview
 For a more user friendly tool, install guvcview with ```apt install guvcview```.
 
+# Network Video Streaming
+
+You have the video device available on linux, it's up to you to process and store or send the video over the network using the tool of your choice. A typical choice is to use gstreamer as it is very versatile and standard. A nicer tool is proposed by Intel's open source Camera Streaming Daemon. We'll cover both.
+
+In the following examples, my drone has the IP 192.168.1.4 and my laptop 192.168.1.147.
+
+## Network streaming with gstreamer
+First, install the required gstreamer encoder with ``apt install gstreamer1.0-vaapi``.
+
+Then, on Aero, launch a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video2), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP.
+```
+gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
+```
+On my laptop
 
 # Third party USB cameras
 
