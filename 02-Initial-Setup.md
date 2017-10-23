@@ -74,7 +74,7 @@ Alternate method: There are other tools available for specific operating systems
   sudo dd if=/path/to/your/image/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
   ```
 
-Where X is the letter of your USB key (be careful not to format the USB key and not your main disk !). It may take a few minutes.
+Where X is the letter of your USB key (be careful to format the USB key and not your main disk !). It may take a few minutes.
 
 ### Flash Intel Aero Linux distribution
 
