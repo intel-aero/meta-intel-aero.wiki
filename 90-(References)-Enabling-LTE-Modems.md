@@ -82,6 +82,7 @@ to​ ​ sit​ ​ comfortably​ ​ within​ ​ the​ ​ enclosure​ �
 Follow [these instructions](http://need_instructions_here/) for downloading and installing the software [update](https://downloadcenter.intel.com/download/27019/Intel-Aero-Platform-for-UAVs-Installation-Files?product=100011). Both the BSP and BIOS must be updated to at least the following versions
 * BSP v1.5.1
 * BIOS v01.00.13  
+
 Note that the Aero Ready to Fly Drone will also require the flight controller firmware to be updated as well.  Review the Aero [software release notes](https://github.com/intel-aero/meta-intel-aero/wiki/98-Software-Release-Notes) for details.
 
 ### Verify Hardware is Recognized
