@@ -26,15 +26,15 @@ regulatory​ ​ agencies​ ​ as​ ​ well​ ​ as​ ​ the​ ​ cel
 
 # Installation 
 ### Installation Overview
-1. Purchase all necessary items
-2. Repurpose the original WiFi antennas for use with the LTE modem
-  a. If Wifi is needed, follow Instructables for adding an extended-range WiFi solution
-3. Insert the LTE modem into the M.2 connector
-4. Secure the LTE modem using the 2mm hex nut
-5. Insert the SIM card into the SIM card tray and slide it into the SIM slow
-6. Downlaod and install v1.5.1 software update
-  a. Update the BIOS
-  b. Update the BSP
+1. Purchase all necessary items listed in the next section "Detailed Hardware Installation"  
+2. Repurpose the original WiFi antennas for use with the LTE modem  
+  a. If Wifi is needed, follow [Instructables](http://www.instructables.com/id/Intel-Aero-Drone-Extending-Wifi-Range/) for adding an extended-range WiFi solution   
+3. Insert the LTE modem into the M.2 connector  
+4. Secure the LTE modem using the 2mm hex nut  
+5. Insert the SIM card into the SIM card tray and slide it into the SIM slowly  
+6. Downlaod and install v1.5.1 software update  
+  a. Update the BIOS  
+  b. Update the BSP  
 7. Configure Modem Manager to establish connectivity
 
 ### Detailed Hardware Installation
