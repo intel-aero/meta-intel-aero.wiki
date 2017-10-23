@@ -17,10 +17,4 @@ Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02 | [Release Notes](https://github
 Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.01)
 
 
-Corresponding files from [Download Center](https://downloadcenter.intel.com/download/26932/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t):
-* BIOS Binary/Capsule: capsule-_\<BIOS Version>_\-r0.core2_64.rpm
-* OS Image : intel-aero-image-intel-aero-_\<OS Version>_\.iso
-
-_[Upgrade to Official Release](https://github.com/intel-aero/meta-intel-aero/wiki/Upgrade-To-Latest-Software-Release)_
-_Download binaries from [Intel Download Center](https://downloadcenter.intel.com/download/26335/Intel-Aero-Platform-for-UAV-installation-files)_
-
+Please read the entire [upgrade procedure](02-Initial-Setup) before you download the binaries and sources from [Download Center](https://downloadcenter.intel.com/download/26932/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t)
