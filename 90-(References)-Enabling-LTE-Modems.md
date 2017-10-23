@@ -44,7 +44,7 @@ To preform the LTE modem hardware installation, you will need to purchase the fo
 * Tray to hold the micro SIM card
 * 2mm hex nut
 
-Links to online retailers where these items can be purchased are at the end of these instructions [[here]].(https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-Enabling-LTE-Modems#resources).
+Links to online retailers where these items can be purchased are at the end of these [instructions](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-Enabling-LTE-Modems#resources).
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_required_hw.png?raw=true" width=50%/><br>
 **Figure 1.** Required Hardware
