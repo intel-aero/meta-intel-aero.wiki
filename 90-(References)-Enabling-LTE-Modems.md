@@ -31,7 +31,7 @@ regulatory​ ​ agencies​ ​ as​ ​ well​ ​ as​ ​ the​ ​ cel
   a. If Wifi is needed, follow [Instructables](http://www.instructables.com/id/Intel-Aero-Drone-Extending-Wifi-Range/) for adding an extended-range WiFi solution   
 3. Insert the LTE modem into the M.2 connector  
 4. Secure the LTE modem using the 2mm hex nut  
-5. Insert the SIM card into the SIM card tray and slide it into the SIM slowly  
+5. Insert the SIM card into the SIM card tray and slide it into the SIM slot slowly  
 6. Downlaod and install v1.5.1 software update  
   a. Update the BIOS  
   b. Update the BSP  
@@ -44,28 +44,28 @@ To preform the LTE modem hardware installation, you will need to purchase the fo
 * Tray to hold the micro SIM card
 * 2mm hex nut
 
-Links to online retailers where these items can be purchased are at the end of these instrucitons.
+Links to online retailers where these items can be purchased are at the end of these instructions [[here]].(https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-Enabling-LTE-Modems#resources).
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_required_hw.png?raw=true" width=50%/><br>
 **Figure 1.** Required Hardware
 
-LTE modem will be installed into the M.2 connector which is located on the top side of the Compute Board, adjacent to the 80 pin I/O Expansion Connector. Use the 2mm hex nut to secure the LTE modem module to the mounting post near the heatsink.
+The LTE modem will be installed into the M.2 connector which is located on the top side of the Aero Compute Board, adjacent to the 80 pin I/O Expansion Connector. Use the 2mm hex nut to secure the LTE modem module to the mounting post near the heat sink.
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_modem_tilt.png?raw=true" width= 40%/> <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_modem_fit.png?raw=true" width=40%/> <br>
-**Figure 2.** Insert modem into M.2 and secure it with the 2mm hex
+**Figure 2.** Insert modem into M.2 and secure it with the 2mm hex nut  
 
 ### Connecting the Antennas
-When installing the LTE modem, two antennas are required for proper operation. Both the Intel Aero Ready to Fly Drone and the Intel Compute BOard are shipped with two Wifi antenna. These two antennas appear as "wings" attached to the sides of the plastic enclosure. The WiFi antenna will be repurposed for use wit the LTE modem.
+When installing the LTE modem, two antennas are required for proper operation. Both the Intel Aero Ready to Fly Drone and the Intel Compute Board are shipped with two WiFi antenna. These two antennas appear as "wings" attached to the sides of the plastic enclosure. The WiFi antennas will be re-purposed for use with the LTE modem.
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_wifi_wings.png?raw=true" width=50%/><br>
 **Figure 4.** Image showing location of the wings
 
-if WiFi communication is not needed, the carefully disconnect the antennas micro SMA connectors from WiFi module on the bottom of th eCompute Board and connect them to the two SMA connectors on the LTE modem. These are very small connectors. They "pop" off. Be gentle and patient. After connecting them to the LTE modem. verify a good connection is made by rotating the antenna on the micro SMA connector. If the antenna does not rotate freely, then the antenna is not properly seated on the connector.
+if WiFi communication is not needed, then carefully disconnect the antennas micro SMA connectors from the WiFi module on the bottom of the Aero Compute Board and connect them to the two SMA connectors on the LTE modem. These are very small connectors. They "pop" off. Be gentle and careful when removing them. After connecting them to the LTE modem, verify a good connection is made by rotating the antenna on the micro SMA connector to verify that it can rotate freely. If the antenna does not rotate freely, then the antenna is not properly seated on the micro SMA connector.
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_wifi_antenna.png?raw=true" width= 40%/> <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_modem_antenna.png?raw=true" width=40%/> <br>
-**Figure 5.** Image on the left shows the removal of the antenna from the wifi module underneath the compute board. Then on the right they are attached to the modem. 
+**Figure 5.** Image on the left shows the removal of the antenna from the WiFi module underneath the Aero Compute Board. Then on the right they are attached to the modem. 
 
-If both Wifi and LTE modem functions are required, we recommend replacing the Intel Aero Ready to Fly Drone's WiFi antennas by following our "instructable" which will extend the range of the drone's WiFi radio. This will allow you to then use the original WiFi antennas for the LTE modem as described above. 
+If both WiFi and LTE modem functions are required, we recommend replacing the Intel Aero Ready to Fly Drone's WiFi antennas by following our "[Instructable](http://www.instructables.com/id/Intel-Aero-Drone-Extending-Wifi-Range/)" which will extend the range of the drone's WiFi radio. This will allow you to then use the original WiFi antennas for the LTE modem as described above. 
 
 ### Installing the micro SIM card
 The​ ​ SIM​ ​ card​ ​ slot​ ​ is​ ​ located​ ​ on​ ​ the​ ​ bottom​ ​ side​ ​ of​ ​ the​ ​ Compute​ ​ Board​ ​ underneath​ ​ the​ ​ 80​ ​ pin​ ​ I/O
@@ -75,11 +75,11 @@ To​ ​ accommodate​ ​ the​ ​ SIM​ ​ tray,​ ​ the​ ​ openi
 modification​ ​ to​ ​ the​ ​ bottom​ ​ half​ ​ of​ ​ the​ ​ plastic​ ​ enclosure.
 
 Using​ ​ a ​ ​ tool​ ​ of​ ​ your​ ​ choice​ ​ (X-Acto​ ​ knife​ ​ works​ ​ well),​ ​ make​ ​ an​ ​ opening​ ​ in​ ​ the​ ​ plastic​ ​ enclosure
-for​ ​ the​ ​ SIM​ ​ tray​ ​ that​ ​ is​ ​ approximately​ ​ 16mm​ ​ x ​ ​ 5mm.​ ​ This​ ​ will​ ​ allow​ ​ enough​ ​ room​ ​ for​ ​ the​ ​ SIM​ ​ tray
-to​ ​ sit​ ​ comfortably​ ​ within​ ​ the​ ​ enclosure​ ​ and​ ​ also​ ​ easy​ ​ access​ ​ to​ ​ SIM​ ​ card.
+for​ ​ the​ ​ SIM​ ​ tray​ ​ that​ ​ is​ ​ approximately​ ​ 16mm​ ​ x ​​ 5mm.​ ​ This​ ​ will​ ​ allow​ ​ enough​ ​ room​ ​ for​ ​ the​ ​ SIM​ ​ tray
+to​ ​ sit​ ​ comfortably​ ​ within​ ​ the​ ​ enclosure​ ​ and​ ​ also​ ​ allow easy​ ​ access​ ​ for extracting the SIM​ ​ card.
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_enclosure.png?raw=true" width= 40%/> <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_enclosure_modified.png?raw=true" width=40%/> <br>
-**Figure 6.** Image on the left shows how the SIM tray interferes with the plastic enclosure. Image on the right shows the SIM tray fits within the modified plastic enclosure after modifications.
+**Figure 6.** Image on the left shows how the SIM tray interferes with the plastic enclosure. Image on the right shows the SIM tray fits within the plastic enclosure after modifications.
 
 # Software Configuration
 
@@ -89,8 +89,8 @@ Follow [these instructions](http://need_instructions_here/) for downloading and 
 * BIOS v01.00.13
 
 ### Verify Hardware is Recognized
-After​ ​ updating,​ ​ open​ ​ up​ ​ a ​ ​ SSH​ ​ terminal​ ​ by​ ​ connecting​ ​ to​ ​ the​ ​ local​ ​ Access​ ​ Point​ ​ (refer​ ​ to​ ​ this
-[wiki](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#networking-access-point-wifi)​ ).​ ​ ​ Modem​ ​ Manager​ ​ (replaces​ ​ Connection​ ​ Manager​ ​ on​ ​ previous​ ​ BSP​ ​ releases)​ ​ should
+After​ ​ updating,​ ​ open​ ​ up​ ​ a ​ ​ SSH​ ​ terminal​ ​ by​ ​ connecting​ ​ to​ ​ Aero's WiFi​ ​ Access​ ​ Point​ ​ (refer​ ​ to​ ​ this
+[wiki](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#networking-access-point-wifi)​ ).​ ​ ​ Modem​ ​ Manager​ ​ (replaces​ ​ Connection​ ​ Manager​ ​ on​ ​ previous​ ​ Aero  BSP​ ​ releases)​ ​ should
 automatically​ ​ detect​ ​ the​ ​ installed​ ​ LTE​ ​ modem​ ​ and​ ​ enumerate​ ​ it​ ​ as​ ​ Modem​ ​ 0.​ ​ Query​ ​ the​ ​ modem
 info​ ​ below.
 
@@ -106,7 +106,7 @@ This is a good point to verify that the SIM card is properly recognized and is n
     lock: `none`
     state: `registered`
 
-An​ ​ APN​ ​ must​ ​ be​ ​ set​ ​ to​ ​ correctly​ ​ to​ ​ access​ ​ the​ ​ public​ ​ internet.​ ​ Below​ ​ are​ ​ a ​ ​ few​ ​ carriers​ ​ in​ ​ the​ ​ US
+An​ ​ APN​ ​ must​ ​ be​ ​ set​ ​ to​ ​ correctly​ ​ to​ ​ access​ ​ the​ ​ public​ ​ internet.​ ​ Below​ ​ are​ ​ a ​ ​ few​ ​ carriers​ ​ in​ ​ the​ ​ U.S.
 and​ ​ their​ ​ corresponding​ ​ APN.
 * AT&T - "phone"
 * Verizon - "vzwinternet"
@@ -118,7 +118,7 @@ APN name can be updated using the command below.
     # nmcli con modify modem gsm.apn <name> 
 
 ### Verify Connectivity
-Reboot the system so that the configuration will take effect. With the previous "mmcli -m 0" command, find the bearer number form the output. Execute the following to show the details of the IP addresses.
+Reboot the system so that the configuration will take effect. With the previous "mmcli -m 0" command, find the bearer number from the output. Execute the following to show the details of the IP addresses.
 
     # mmcli -b <bearer number>
 
@@ -136,7 +136,7 @@ Verify internet connectivity by pinging your favorite website.
 
 
 # QGroundControl over LTE
-By​ ​ default,​ ​ QGC​ ​ communicates​ ​ directly​ ​ with​ ​ Aero​ ​ when​ ​ connected​ ​ to​ ​ its​ ​ local​ ​ access​ ​ point.
+By​ ​ default,​ ​ QGC​ ​ communicates​ ​ directly​ ​ with​ ​ Aero​ ​ when​ ​ connected​ ​ to​ ​ Aero's  WiFi ​ Access​ ​ Point.
 However,​ ​ when​ ​ the​ ​ drone​ ​ is​ ​ on​ ​ LTE,​ ​ a ​ ​ direct​ ​ connection​ ​ is​ ​ non-trivial​ ​ as​ ​ both​ ​ the​ ​ drone​ ​ and​ ​ PC
 can​ ​ be​ ​ behind​ ​ multiple​ ​ layers​ ​ of​ ​ NATs/firewall.
 
@@ -145,8 +145,7 @@ used​ ​ to​ ​ help​ ​ route​ ​ packets​ ​ between​ ​ the
 to​ ​ set​ ​ up,​ ​ like​ ​ Amazon’s​ ​ [AWS](https://aws.amazon.com/)​​ ​ and​ ​ Google’s​ ​ [Compute​ ​ Engine](https://cloud.google.com/compute/)​.
 
 ### Option 1: Server running mavlink-router
-On​ ​ the​ ​ Aero​ ​ RTF,​ ​ mavlink-router​ ​ runs​ ​ locally​ ​ to​ ​ handle​ ​ routing​ ​ packets​ ​ between​ ​ the​ ​ flight
-controller​ ​ and​ ​ different​ ​ IP​ ​ endpoints.​ ​ But​ ​ we​ ​ can​ ​ also​ ​ deploy​ ​ another​ ​ instance​ ​ of​ ​ mavlink-router
+On​ ​ the​ ​ Intel Aero​ ​ Ready to Fly Drone (aka Aero RTF),​ ​ mavlink-router​ ​ runs​ ​ locally​ ​ to​ ​ handle​ ​ routing​ ​ packets​ ​ between​ ​ the​ ​ flight controller​ ​ and​ ​ different​ ​ IP​ ​ endpoints.​ ​ But​ ​ we​ ​ can​ ​ also​ ​ deploy​ ​ another​ ​ instance​ ​ of​ ​ mavlink-router
 in​ ​ the​ ​ cloud​ ​ to​ ​ handle​ ​ routing​ ​ just​ ​ IP​ ​ traffic.​ ​ Both​ ​ the​ ​ drone(s)​ ​ and​ ​ QGC​ ​ are​ ​ then​ ​ connected​ ​ to
 this​ ​ cloud​ ​ based​ ​ mavlink-router​ ​ and​ ​ communication​ ​ is​ ​ established.​ ​ One​ ​ benefit​ ​ of​ ​ using​ ​ this
 method​ ​ is​ ​ flight​ ​ logs​ ​ are​ ​ stored​ ​ automatically​ ​ in​ ​ the​ ​ cloud,​ ​ so​ ​ in​ ​ case​ ​ of​ ​ fly-aways​ ​ a ​ ​ copy​ ​ of​ ​ the
@@ -171,7 +170,7 @@ effectively​ ​ acts​ ​ as​ ​ a ​ ​ bridge​ ​ between​ ​ 
 service.
 
 1. Obtain access to a Linux based cloud server and note its external IP
-2. Configure the server's firewall to allow TCp traffic on port 5760
+2. Configure the server's firewall to allow TCP traffic on port 5760
 
 On PC execute:
 
@@ -191,4 +190,4 @@ Intel does not advocate any specific retailer. Use these links as general refere
 | Micro SIM card tray | [Link](http://www.ebay.com/itm/282086505614) |  
 | 2mm hex nut | [Link](https://www.amazon.com/FunnyToday365-50Pcs-Screw-Stainless-Steel/dp/B01GWZ7F90/ref=sr_1_1_sspa?ie=UTF8&qid=1506125433&sr=8-1-spons&keywords=2mm+hex+nut&psc=1) |
 
-For all issues not addressed in this document, please submit them to our online community forum [​ https://communities.intel.com/community/tech/intel-aero](​ https://communities.intel.com/community/tech/intel-aero)
+For all issues not addressed in this document, please submit them to the Aero online [Community Support Forum](https://communities.intel.com/community/tech/intel-aero)
