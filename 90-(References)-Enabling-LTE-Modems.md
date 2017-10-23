@@ -79,7 +79,7 @@ to​ ​ sit​ ​ comfortably​ ​ within​ ​ the​ ​ enclosure​ �
 # Software Configuration
 
 ### Install Necessary Software
-Follow [these instructions](http://need_instructions_here/) for downloading and installing the software [update](https://downloadcenter.intel.com/download/27019/Intel-Aero-Platform-for-UAVs-Installation-Files?product=100011). Both the BSP and BIOS must be updated to at least the following versions
+Follow [these instructions](02-Initial-Setup) for downloading and installing the software [update](https://downloadcenter.intel.com/download/27019/Intel-Aero-Platform-for-UAVs-Installation-Files?product=100011). Both the BSP and BIOS must be updated to at least the following versions
 * BSP v1.5.1
 * BIOS v01.00.13  
 
