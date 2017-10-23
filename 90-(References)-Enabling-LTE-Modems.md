@@ -1,8 +1,3 @@
-
-
-
-
-
 With​ ​ the​ ​ addition​ ​ of​ ​ LTE​ ​ wireless​ ​ connectivity,​ ​ the​ ​ Intel​ ​ Aero​ ​ platform​ ​ enables​ ​ a ​ ​ broader​ ​ range
 of​ ​ use​ ​ cases.​ ​ ​ Your​ ​ drone​ ​ can​ ​ now​ ​ be​ ​ controlled​ ​ remotely​ ​ anywhere​ ​ there​ ​ is​ ​ a ​ ​ cellular​ ​ signal.
 And​ ​ data​ ​ can​ ​ be​ ​ transmitted​ ​ over​ ​ the​ ​ LTE​ ​ wireless​ ​ link​ ​ to​ ​ provide​ ​ continuous​ ​ connectivity.
@@ -44,7 +39,7 @@ To preform the LTE modem hardware installation, you will need to purchase the fo
 * Tray to hold the micro SIM card
 * 2mm hex nut
 
-Links to online retailers where these items can be purchased are at the end of these [instructions](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-Enabling-LTE-Modems#resources).
+[Links to online retailers](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-Enabling-LTE-Modems#resources) where these items can be purchased are found at the end of these instructions.
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_required_hw.png?raw=true" width=50%/><br>
 **Figure 1.** Required Hardware
@@ -60,7 +55,7 @@ When installing the LTE modem, two antennas are required for proper operation. B
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_wifi_wings.png?raw=true" width=50%/><br>
 **Figure 4.** Image showing location of the wings
 
-if WiFi communication is not needed, then carefully disconnect the antennas micro SMA connectors from the WiFi module on the bottom of the Aero Compute Board and connect them to the two SMA connectors on the LTE modem. These are very small connectors. They "pop" off. Be gentle and careful when removing them. After connecting them to the LTE modem, verify a good connection is made by rotating the antenna on the micro SMA connector to verify that it can rotate freely. If the antenna does not rotate freely, then the antenna is not properly seated on the micro SMA connector.
+if WiFi communication is not needed, then carefully disconnect the antennas micro SMA connectors from the WiFi module on the bottom of the Aero Compute Board and connect them to the two micro SMA connectors on the LTE modem. These are very small connectors. The antennas will "pop" off. Be gentle and careful when removing them. After connecting them to the LTE modem, verify a good connection is made by rotating the antenna on the micro SMA connector to verify that it can rotate freely. If the antenna does not rotate freely, then the antenna is not properly seated on the micro SMA connector.
 
 <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_wifi_antenna.png?raw=true" width= 40%/> <img src="https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/lte_modem_antenna.png?raw=true" width=40%/> <br>
 **Figure 5.** Image on the left shows the removal of the antenna from the WiFi module underneath the Aero Compute Board. Then on the right they are attached to the modem. 
@@ -84,9 +79,10 @@ to​ ​ sit​ ​ comfortably​ ​ within​ ​ the​ ​ enclosure​ �
 # Software Configuration
 
 ### Install Necessary Software
-Follow [these instructions](http://need_instructions_here/) for downloading and installing the software [update](https://downloadcenter.intel.com/download/27019/Intel-Aero-Platform-for-UAVs-Installation-Files?product=100011). Both the BSP and BIOS requires update to at least the following versions
+Follow [these instructions](http://need_instructions_here/) for downloading and installing the software [update](https://downloadcenter.intel.com/download/27019/Intel-Aero-Platform-for-UAVs-Installation-Files?product=100011). Both the BSP and BIOS must be updated to at least the following versions
 * BSP v1.5.1
 * BIOS v01.00.13
+Note that the Aero Ready to Fly Drone will also require the flight controller firmware to be updated as well.  Review the Aero [software release notes] (https://github.com/intel-aero/meta-intel-aero/wiki/98-Software-Release-Notes)for details.
 
 ### Verify Hardware is Recognized
 After​ ​ updating,​ ​ open​ ​ up​ ​ a ​ ​ SSH​ ​ terminal​ ​ by​ ​ connecting​ ​ to​ ​ Aero's WiFi​ ​ Access​ ​ Point​ ​ (refer​ ​ to​ ​ this
