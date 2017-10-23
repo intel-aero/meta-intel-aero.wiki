@@ -18,7 +18,7 @@ Intel Aero Ready to Fly Drone:
 * [Spare parts](http://us.yuneec.com/intelaerodroneparts)
 
 Intel Aero Compute Board:
-* [Intel Aero Compute Board: Hardware Features and Usage](https://communities.intel.com/servlet/JiveServlet/download/453901-164636/Intel_Aero_Compute_Board_Hardware_Feature_Usage_v1.pdf)
+* [Intel Aero Compute Board: Hardware Features and Usage](https://www.intel.com/content/www/us/en/support/articles/000023602/drones/development-drones.html)
 * [Intel Aero Compute Board: Product page](https://software.intel.com/en-us/aero/dev-kit)
 * [STL/STP files](https://github.com/intel-aero/Documents/tree/master/mechanical_cad/compute-board)
 * [Hardware Features and Usage for the Intel Aero Compute Board](https://www.intel.com/content/www/us/en/support/drones/development-drones/000023602.html)
