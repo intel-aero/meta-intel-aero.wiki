@@ -280,13 +280,13 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
    ![](https://github.com/intel-aero/images/blob/master/4.jpg)
 
-* Then ssh on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate QGC streaming before running below command):
+* Then ssh on to Intel Aero (192.168.8.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate QGC streaming before running below command):
 
-        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5600
+        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.8.2 port=5600
 
  _**Notes**_:
 
- 1.  Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your host PC and change the above command with appropriate IP address.
+ 1.  Usually the IP address assigned by Intel Aero is 192.168.8.2. However, you can verify the IP address assigned to your host PC and change the above command with appropriate IP address.
  2.  Above commands are for VGA (640x480) resolution at 15 FPS. Frame size and Frame rate parameters in the above commands 
 can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
 
@@ -318,13 +318,13 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
         gst-launch-1.0.exe -e udpsrc port=5013 caps = "application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)H264, a-framerate=(string)30.000000, a-framesize=(string)640-480" ! rtph264depay ! avdec_h264 ! autovideosink
 
-* Then Putty (ssh) on to Intel Aero (192.168.1.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate gst-launch prior to running below command):
+* Then Putty (ssh) on to Intel Aero (192.168.8.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate gst-launch prior to running below command):
 
-        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.2 port=5013
+        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.8.2 port=5013
 
   _**Notes**_:
 
- 1.  Usually the IP address assigned by Intel Aero is 192.168.1.2. However, you can verify the IP address assigned to your Windows host by running `ipconfig/all` on command prompt and change the above command with appropriate IP address.
+ 1.  Usually the IP address assigned by Intel Aero is 192.168.8.2. However, you can verify the IP address assigned to your Windows host by running `ipconfig/all` on command prompt and change the above command with appropriate IP address.
  2.  Above commands are for VGA (640x480) resolution at 30 FPS. Frame size and Frame rate parameters in the above commands can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
 
 
