@@ -113,12 +113,11 @@ LED colors and frequencies:
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
 
 ## Flashing the BIOS
-* The BIOS files are part of iso file, will be placed on Intel Aero's disk and will be ready for you to flash.
-* Type
+* The BIOS files are part of iso file, will be placed on Intel Aero's disk and will be ready for you to flash. Type
 ```
   aero-bios-update
 ```
-* Then reboot, the UEFI BIOS will detect the files and update. You should see:
+* Then reboot, the UEFI BIOS will detect the files and update. You should see (if you have a screen connected):
   ```
   GoTo FOTA Process Begin.
   Back up BIOS for seamless recovery. File size is: 0x3C9000
