@@ -34,13 +34,13 @@ Intel Aero Compute Board is like your laptop or server: it has an UEFI BIOS and 
 
 But the Compute Board also has a FPGA, in charge of routing the IOs between the processor (SoC, System-on-Chip to be precise) and the motors plus flight controller. In certain cases, the FPGA will need to be flashed too.
 
-If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight Controller in it. You may have to flash it in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. (By default Intel is proposing and supporting px4 on Aero Flight Controller, but [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot).
+If you have the Intel Aero Ready To Fly drone, you also have the Intel Aero Flight Controller in it. You will have to flash it when you first use the drone and in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. Intel is shipping the drone with PX4 alreayd flashed, but you can choose between PX4 and Ardupilot as both are included in the default filesystem iso image. [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) also has some documentation.
 
 To summarize:
 1. .iso files for the Linux operating system
 2. .rpm for the BIOS, part of the iso file (also available as a separate downloadable file).
 3. .jam for the FPGA, part of the iso file
-4. .px4 for the Flight Controller, part of the iso file
+4. .px4 for the Flight Controller, part of the iso file (both PX4 and Ardupilot have a PX4 extension)
 
 Where to get the files:
 * [downloadcenter.intel.com page to download the .iso linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t).
@@ -165,13 +165,17 @@ In which `<firmware>` is one of the firmwares above.
 A Flight Controller is included in the Intel Aero Ready-To-Fly drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 
 ```bash
-cd /etc/px4-fw/
+cd /etc/aerofc/px4/
 aerofc-update.sh nuttx-aerofc-v1-default.px4
 ```
 
 You can also flash a new version of the firmware directly from the [PX4 repository](https://github.com/PX4/Firmware/). Follow the instructions on their [wiki](https://dev.px4.io/hardware-intel-aero.html) for that.
 
-Note: In parallel of the Intel provided PX4 version, [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot.
+Note: In parallel of the Intel provided PX4 version, you can install the Ardupilot version:
+```bash
+cd /etc/aerofc/ardupilot/
+aerofc-update.sh arducopter-aerofc-v1.px4
+```
 
 After updating the flight stack, make sure to go through the calibration procedures.
 
