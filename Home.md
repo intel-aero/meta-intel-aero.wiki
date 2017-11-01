@@ -1,4 +1,4 @@
-_**Important: [Upgrade to BSP](02-Initial-Setup) Image v1.5.1, Released on 2017-08-09**_
+_**Important: [Upgrade to BSP](02-Initial-Setup) Image v1.6, Released on 2017-10-31**_
 
 _**Update: [LTE Modem integration](90-(References)-Enabling-LTE-Modems) documentation is improved.**_
 
