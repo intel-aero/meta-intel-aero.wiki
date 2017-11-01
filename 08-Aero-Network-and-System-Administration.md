@@ -18,14 +18,14 @@ ssh root@192.168.8.1
 After connecting to Aero it's advised to change the passkey and ssid by using the following commands:
 
 ```bash
-# nmcli c modify hotspot 802-11-wireless-security.psk <new passkey>
-# nmcli c modify hotspot 802-11-wireless.ssid <new ssid>
+nmcli c modify hotspot 802-11-wireless-security.psk <new passkey>
+nmcli c modify hotspot 802-11-wireless.ssid <new ssid>
 ```
 
 Need to restart NetworkManager with below command to take effect of new SSID
 
-```
-# systemctl restart NetworkManager
+```bash
+systemctl restart NetworkManager
 ```
 
 You can also edit the configuration file in /etc/NetworkManager/system-connections/hotspot.
@@ -45,13 +45,13 @@ In order to have internet access on Aero board it's possible to switch it to cli
 Here's the procedure:
 * First you need to disable AP mode which is the default one:
 ```bash
-# nmcli c down hotspot
+nmcli c down hotspot
 Connection 'hotspot' successfully deactivated (D-Bus active path: ...
-# nmcli c modify hotspot connection.autoconnect no
+nmcli c modify hotspot connection.autoconnect no
 ```
 * Scan WiFi networks with nmcli dev wifi command. Example:
 ```
-# nmcli dev wifi
+nmcli dev wifi
    ABCD-C072-5         Infra  157   54 Mbit/s  79      ***   WPA1 WPA2
    MYOFFICEWLAN        Infra  44    54 Mbit/s  75      ***   WPA1 WPA2 802.1X 
    LabWLAN             Infra  44    54 Mbit/s  75      ***   WPA2 802.1X
@@ -68,9 +68,9 @@ With this configuration it will try to autoconnect to this network every time yo
 
 In case you switched the interface to work in client (e.g. to connect to the Internet) mode you may get it back in AP mode with the following commands:
 ```
-# nmcli c up hotspot
+nmcli c up hotspot
 Connection successfully activated (D-Bus active path: ... 
-# nmcli c modify hotspot connection.autoconnect yes
+nmcli c modify hotspot connection.autoconnect yes
 ```
 
 ## WiFi factory reset
@@ -102,8 +102,8 @@ the container environment. The run command requires a docker image name in order
 a new container. The following example shows the execution of a container based on Ubuntu
 16.04:
 
-```
-$ docker run --privileged -it ubuntu:16.04
+```bash
+docker run --privileged -it ubuntu:16.04
 ```
 
 The parameter `--privileged` grants full access to host devices.
