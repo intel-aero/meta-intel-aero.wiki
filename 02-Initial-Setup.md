@@ -38,9 +38,9 @@ If you have the Intel Aero Ready To Fly kit, you also have the Intel Aero Flight
 
 To summarize:
 1. .iso files for the Linux operating system
-2. .rpm for the BIOS, part of the iso file.
-3. .jam for the FPGA, in certain cases
-4. .px4 for the Flight Controller, in certain cases
+2. .rpm for the BIOS, part of the iso file (also available as a separate downloadable file).
+3. .jam for the FPGA, part of the iso file
+4. .px4 for the Flight Controller, part of the iso file
 
 Where to get the files:
 * [downloadcenter.intel.com page to download the .iso linux image](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t).
