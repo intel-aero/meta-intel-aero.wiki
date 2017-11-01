@@ -50,7 +50,7 @@ Checking the .iso file:
 * After downloading files, always check the md5 hash of the file matches the md5 published on Intel's download website. Do not flash if the hashes do not match.
 * To get the checksum on a linux workstation type:
 ```shell
-md5sum intel-aero-image-intel-aero.iso
+md5sum intel-aero-image-intel-aero-1.6.iso
 ```
 ![md5sum on linux](/intel-aero/Documents/raw/master/doc_photos/install_01_md5sum_linux.png)
 * On windows, open [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and check the "md5 hash" option:
@@ -70,7 +70,7 @@ Easy method: For Linux, Windows and MacOS you can use [Etcher](https://etcher.io
 Alternate method: There are other tools available for specific operating systems, if it's preferred. Windows users can use [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) and Linux/MacOS users can use the following command in the terminal:
 
   ```shell
-  sudo dd if=/path/to/your/image/intel-aero-image-intel-aero.iso of=/dev/sdX bs=1M
+  sudo dd if=/path/to/your/image/intel-aero-image-intel-aero-1.6.iso of=/dev/sdX bs=1M
   ```
 
 Where X is the letter of your USB key (be careful to format the USB key and not your main disk !). It may take a few minutes.
