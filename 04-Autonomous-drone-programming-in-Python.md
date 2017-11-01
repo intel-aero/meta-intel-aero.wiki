@@ -34,7 +34,7 @@ mav.mav.command_long_send(mav.target_system, mav.target_component,
 It’s important to know the basics of MAVLINK, as it the base of all communications with the Flight Controllers.
 But coding frames with python-mavlink is not developer friendly.
 DroneKit, developed by [3D Robotics](http://3drobotics.com), is one of the friendly python abstractions available under Apache v2 Licence : [python.dronekit.io](http://python.dronekit.io) 
-To install on Intel Aero:
+To install on Intel Aero, first connect your drone to a [WiFi network (in client mode)](08-Aero-Network-and-System-Administration#networking-internet-access) with internet access and install Dronekit:
 ```shell
 pip install dronekit
 ```
