@@ -75,11 +75,19 @@ Alternate method: There are other tools available for specific operating systems
 
 Where X is the letter of your USB key (be careful to format the USB key and not your main disk !). It may take a few minutes.
 
-### Flash Intel Aero Linux distribution
+### Flash Intel Aero Linux distribution - recommended method
 
-Connect the USB drive to Intel Aero using the OTG cable.
+For the recommended method (HDMI screen connected):
+* shut down Intel Aero (unplug-wait 5s-replug)
+* press ESC to enter the BIOS
+* select boot from USB key
+* when booting from USB key, select "install"
 
-If you already have a system with firmware v1.2 or more recent, type the command:
+### Flash Intel Aero Linux distribution - alternate method
+
+For the alternate method (no screen attached):
+* Connect the USB drive to Intel Aero using the OTG cable.
+* If you already have a system with firmware v1.2 or more recent, type the command:
 ```bash
 aero-reboot-update.py
 ```
@@ -92,8 +100,7 @@ mount -o loop,ro /tmp/iso/rootfs.img /tmp/newroot
 ```
 The commands above will verify you have a valid USB drive connected, do some sanity checks and reboot into the update image.
 
-Here's how to follow the flash progress:
-* If you have a HDMI screen connected to aero, you will see the progress on screen.
+Here's how to follow the flash progress during the alternate method flash:
 * If you have the Aero Compute Board, the RGB LED on the board will blink and change color.
 * If you have the Aero RTF Drone, the blue LEDs next to the power button to convey feedback about the update progress. The RGB LED may be difficult to see on the RTF since it's inside the case. You can look to the hole through each the FAN cable is passing in order to check the color of the RGB LED.
 ![RGB Led on RTF](https://github.com/intel-aero/Documents/raw/master/doc_photos/rgb-led-rtf.png)
@@ -106,16 +113,7 @@ LED colors and frequencies:
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
 
 ## Flashing the BIOS
-* When you flash the OS with v1.5 or newer, the BIOS files will be placed on aero's disk and will be ready for you to flash.
-<!-- Get an empty USB thumb drive, format it as FAT32 from your workstation and copy the rpm file you got from the [download center](https://downloadcenter.intel.com/download/26389/UAV-installation-files-for-Intel-Aero-Platform?v=t) on it.
-* Plug it on aero and type the following commands for the installation:
-  ```shell
-  sh-4.3# mount /dev/sda1 /mnt # we mount the drive
-  sh-4.3# rpm -ivh /mnt/capsule*.rpm # install rpm
-  sh-4.3# reboot
-  ```
-  It will copy some files to the /boot directory.
--->
+* The BIOS files are part of iso file, will be placed on Intel Aero's disk and will be ready for you to flash.
 * Type
 ```
   aero-bios-update
@@ -140,24 +138,25 @@ LED colors and frequencies:
   ```
   You should see a message like this (or newer):
   ```shell
-  BIOS_VERSION = Aero-01.00.13_Prod
-  OS_VERSION = v1.5.1
+  BIOS_VERSION = Aero-01.00.13
+  OS_VERSION = Poky Aero (Intel Aero linux distro) v1.6.0 (pyro)
   AIRMAP_VERSION = 1.8
-  FPGA_VERSION = 0xc0
+  FPGA_VERSION = 0xc2
+  Aero FC Firmware Version = 1.6.5
   ```
 
 
 ## Flashing the FPGA
 
 Aero comes with 3 FPGA firmwares that can be used, all of them under the `/etc/fpga/` directory.
-
 * `aero-rtf.jam`: this is for use with RTF
 * `aero-rtf-recovery.jam`: this is for use with the RTF under special circunstances: it allows Aero to instruct the flight controller to stop on bootloader so we can flash new versions of the firmware even if the firmware stops responding due to a bad update
 * `aero-compute-board.jam`: this should be selected if using only the compute board. Note that the labels that accompany the compute board have no meaning. Check the official documentation for each pin.
 
 Flash the new FPGA firmware:
 ```bash
-jam -aprogram /etc/fpga/<firmware>.jam
+cd /etc/fpga/
+jam -aprogram <firmware>.jam
 ```
 
 In which `<firmware>` is one of the firmwares above.
@@ -167,6 +166,7 @@ In which `<firmware>` is one of the firmwares above.
 The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 
 ```bash
+cd /etc/px4-fw/
 aerofc-update.sh nuttx-aerofc-v1-default.px4
 ```
 
@@ -174,7 +174,7 @@ You can also flash a new version of the firmware directly from the [PX4 reposito
 
 Note: In parallel of the Intel provided PX4 version, [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) has documented the flashing procedure for ArduPilot.
 
-After updating the flight stack, make sure to go through the calibration procedures as detailed on [QGroundControl](http://qgroundcontrol.org/setup_view)
+After updating the flight stack, make sure to go through the calibration procedures.
 
 # [Calibration](#calibration)
 ## Calibration?
