@@ -64,8 +64,10 @@ vehicle.armed   = False
 
 On top of being a developer friendly layer on top of MAVLINK, MAVProxy was designed to bridge the gap between programming-only libraries like DroneKit and graphical-only tools like QGroundControl.
 Check: [ardupilot.github.io/MAVProxy](http://ardupilot.github.io/MAVProxy)
-Some people use it on a remote computer to control the drone and have optional user interfaces to complex functions, but you an use on the drone itself for autonomous drone development.
-To install on Intel Aero:
+Some people use it on a remote computer to control the drone and have optional user interfaces to complex functions, but you can use on the drone itself for autonomous drone development.
+
+MAVProxy is using the MAVLINK protocol, but is focused on the Ardupilot variant, not the PX4 variant. IF you're interested in MAVProxy, you'll have to flash the Flight Controller with the Ardupilot firmware.
+To install on Intel Aero, first connect your drone to a [WiFi network (in client mode)](08-Aero-Network-and-System-Administration#networking-internet-access) with internet access and install MAVProxy:
 ```shell
 pip install MAVProxy
 ```
