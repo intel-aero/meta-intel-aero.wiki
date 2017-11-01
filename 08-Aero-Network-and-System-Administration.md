@@ -78,8 +78,8 @@ nmcli c modify hotspot connection.autoconnect yes
 If you changed the WiFi configuration and don't remember the passkey, or would just like to reset to the initial configuration given by the OS, you can use the following commands:
 
 ```bash
-# rm /etc/sysconfig/networkmanager
-# reboot
+rm /etc/sysconfig/networkmanager
+reboot
 ```
 
 The board will reboot and re-configure itself with default configuration.
