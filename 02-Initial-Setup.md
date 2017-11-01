@@ -176,6 +176,19 @@ Note: In parallel of the Intel provided PX4 version, [ArduPilot.org](http://ardu
 
 After updating the flight stack, make sure to go through the calibration procedures.
 
+## Check the BIOS-FPGA-FC-OS version:
+  ```shell
+  aero-get-version.py
+  ```
+  You should see a message like this (or newer):
+  ```shell
+  BIOS_VERSION = Aero-01.00.13
+  OS_VERSION = Poky Aero (Intel Aero linux distro) v1.6.0 (pyro)
+  AIRMAP_VERSION = 1.8
+  FPGA_VERSION = 0xc2
+  Aero FC Firmware Version = 1.6.5
+  ```
+
 # [Calibration](#calibration)
 ## Calibration?
 The Inertial Motion Unit (IMU) and compass used by the Intel Aero Flight Controller to stabilize the drone need to be calibrated. When you receive the RTF Drone from the factory, it is already calibrated.
