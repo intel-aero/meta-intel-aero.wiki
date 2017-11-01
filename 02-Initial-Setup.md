@@ -162,7 +162,7 @@ In which `<firmware>` is one of the firmwares above.
 
 ## Flashing the Flight Controller (RTF only)
 
-The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
+A Flight Controller is included in the Intel Aero Ready-To-Fly drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 
 ```bash
 cd /etc/px4-fw/
