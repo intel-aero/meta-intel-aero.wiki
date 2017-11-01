@@ -1,1 +1,1 @@
-_**Latest Software (BIOS & OS image) BSP Released v1.5.1 on 2017-08-09**_
+_**Latest Software (BIOS & OS image) BSP Released v1.6 on 2017-11-01**_
