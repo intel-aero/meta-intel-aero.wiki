@@ -5,10 +5,12 @@ Introduction:
 * [Video course](/intel-aero/Documents/tree/master/course)
 * [External Links](99-External-Links)
 * [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
+
 Programming:
 * [Python](04-Autonomous-drone-programming-in-Python)
 * [ROS](05-Autonomous-drone-programming-with-ROS)
 * [Cameras and Video](06-Cameras-and-Video)
+
 References:
 * [Ubuntu installation](90-(References)-Ubuntu)
 * [Network-SysAdmin](08-Aero-Network-and-System-Administration)
