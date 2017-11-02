@@ -131,6 +131,7 @@ LED colors and frequencies:
   AFU: Delete File BIOSUpdate.FV on eMMC.
   Finish FOTA Capsule Update Process.
   ```
+* If the Intel Aero Compute Board reboots automatically and endlessly after the completion of the BIOS update process, a cold reboot is required.
 * Check the BIOS version:
   ```shell
   aero-get-version.py
