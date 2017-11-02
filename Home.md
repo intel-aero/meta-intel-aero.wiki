@@ -26,7 +26,7 @@ _**Update: [LTE Modem integration](91-(References)-LTE-Modems) documentation is 
 * Why ROS?
 * ROS as a Docker container
 
-# [Computer Vision, 3D, Artificial Intelligence](06-Computer-Vision-3D-AI)
+# [Cameras: Photos and Video](06-Cameras-and-Video)
 * Intel RealSense
 * Streaming
 
@@ -35,23 +35,18 @@ _**Update: [LTE Modem integration](91-(References)-LTE-Modems) documentation is 
 * Wifi modes: access point, client mode for internet access
 * Docker: why Docker, how to host services, ROS in docker
 
-
 # [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
-* Drotek
-* Ardupilot
-* PX4
-* Airmap
-* Dronesmith
-* FlytBase
+Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
-# [References: LTE Modem integration](90-(References)-Enabling-LTE-Modems)
+# [References: Installing Ubuntu](90-(References)-Ubuntu)
 
-# [References: FlightController, IOs, sensors](90-%28References%29-Flight-Controller-and-Compute-Board%3A-Sensors-GPIOs-LEDs-CAN-bus)
+# [References: LTE Modem integration](90-(References)-LTE-Modems)
 
-# [References: FPGA](91-(References)-FPGA)
+# [References: Connecting the Pixhawk Flight Controller](93-(References)-Connecting-the-Pixhawk-Flight-Controller)
 
-# [References: Embedded development with Yocto](92-(References)-Embedded-development-with-Yocto)
-* Building your own image, for advanced embedded users
+# [References: Sensors, GPIOs, LEDs, CAN, bus](94-(References)-Sensors-GPIOs-LEDs-CAN-bus)
+
+# [References: FPGA](95-(References)-FPGA)
 
 # [Software Release Notes](98-Software-Release-Notes)
 
