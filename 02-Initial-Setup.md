@@ -163,11 +163,11 @@ In which `<firmware>` is one of the firmwares above.
 ## Flashing the Flight Controller (RTF only)
 
 A Flight Controller is included in the Intel Aero Ready-To-Fly drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
-
 ```bash
 cd /etc/aerofc/px4/
 aerofc-update.sh nuttx-aerofc-v1-default.px4
 ```
+Note: the script will try all the possible serial port speeds. It is usually able to sync and flash within 10 seconds, but can take longer in some cases. If it does not, let it try for a few minutes and try again.
 
 You can also flash a new version of the firmware directly from the [PX4 repository](https://github.com/PX4/Firmware/). Follow the instructions on their [wiki](https://dev.px4.io/hardware-intel-aero.html) for that.
 
@@ -176,6 +176,7 @@ Note: In parallel of the Intel provided PX4 version, you can install the Ardupil
 cd /etc/aerofc/ardupilot/
 aerofc-update.sh arducopter-aerofc-v1.px4
 ```
+Note: the script will try all the possible serial port speeds. It is usually able to sync and flash within 10 seconds, but can take longer in some cases. If it does not, let it try for a few minutes and try again.
 
 After updating the flight stack, make sure to go through the calibration procedures.
 
