@@ -1,1 +1,0 @@
-Content moved to [this page.](https://github.com/intel-aero/meta-intel-aero/wiki/98-Software-Release-Notes)
