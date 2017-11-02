@@ -260,46 +260,21 @@ When this procedure is finished, you should be able to get data in QGC from the 
 
 
 # [Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
-## Pre-requisites:
-* A Host PC with WiFi
-* Install QGroundControl by following [this link](http://qgroundcontrol.com/downloads/)
-
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
 ## Procedure:
-* Connect your Host PC to Intel Aero WiFi access point as described in [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#ap-access-point-mode).
+* Following the calibration procedure, you should have QGroundControl already installed and connected to Intel Aero.
 * Make sure you have disabled any sort of firewall/VPN on your Host PC.
-* Launch QGroundControl on Host PC. It will open into the flight path mode. You need to click on the QGC Icon to get at the configuration area as shown below:
+* Launch QGroundControl on Host PC. It will open into the flight path mode. You need to click on the QGC Icon to see the configuration and scroll down:
 
-   ![](https://github.com/intel-aero/images/blob/master/1.jpg)
+   ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp.png)
 
-* Click on the Comm Links button. This will bring up the Comm Links configuration page. Then click on Add as shown below:
+* Video settings: RTSP
+* URL: rtsp://192.168.8.1:8554/video13
 
-   ![](https://github.com/intel-aero/images/blob/master/2.jpg)
+* Go back to the flight view. The bottom left view should show the video.
 
-* This will bring up the Create New Link Configuration. Configure the link as shown below:
-
-   ![](https://github.com/intel-aero/images/blob/master/3.jpg)
-
-* You will now see the new comm link in QGroundControl as shown below:
-
-   ![](https://github.com/intel-aero/images/blob/master/4.jpg)
-
-* Then ssh on to Intel Aero (192.168.8.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate QGC streaming before running below command):
-
-        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.8.72 port=5600
-
- _**Notes**_:
-
- 1.  Usually the IP address assigned by Intel Aero is 192.168.8.72. However, you can verify the IP address assigned to your host PC and change the above command with appropriate IP address.
- 2.  Above commands are for VGA (640x480) resolution at 15 FPS. Frame size and Frame rate parameters in the above commands 
-can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
-
-* Once you launch gstreamer command on Intel Aero, go back to flight path mode (as shown in the image below) and you will start seeing video stream from Intel Aero at the bottom left corner in QGroundControl window.
-
-   ![](https://github.com/intel-aero/images/blob/master/5.JPG)
-
-
+   ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp_video.png)
 
 # [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
 ## Pre-requisites:
