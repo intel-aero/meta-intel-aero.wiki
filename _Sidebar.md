@@ -21,4 +21,6 @@
 * [Software Release Notes](98-Software-Release-Notes)
 
 # Important notes:
-* [Upgrade to v1.6](02-Initial-Setup)
+* [NEW! Intel Aero Software v1.6](02-Initial-Setup)
+* [NEW! LTE Modems on Intel Aero](91-(References)-LTE-Modems)
+
