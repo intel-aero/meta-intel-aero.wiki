@@ -1,7 +1,5 @@
 _**Important: [Upgrade to BSP](02-Initial-Setup) Image v1.6, Released on 2017-11-01**_
 
-_**Update: [LTE Modem integration](91-(References)-LTE-Modems) documentation is improved.**_
-
 # [Introduction](/intel-aero/meta-intel-aero/wiki)
 
 ### [About Intel Aero](01-About-Intel-Aero)
