@@ -3,19 +3,14 @@
 By default, Intel Aero is shipping with Yocto installed and is proposing an access point with SSID Aero-<MAC> (where <MAC> is the MAC address of Intel Aero) and password 1234567890. IP of Intel Aero is 192.168.8.1. You can ssh to this IP address with login root and no password.
 
 If you want Intel Aero to join a WiFi network in client mode, here is the procedure:
-* `/etc/init.d/autostart-supplicant.sh start` to start the WiFi password management.
-* `wpa_cli –iwlan0` to open an interactive shell to perform below steps
-  * `scan` --> Scan for all available networks or request new BSS scan
-  * `scan_res` --> get latest scan results
-  * `add_net` --> add a network. This command returns a number i.e. network ID
-  * `set_net <network ID> ssid "AP SSID"` --> sets the SSID to desired access point. NOTE: If there are spaces in SSID, use BSSID instead: set_net <network ID> bssid "BSSID". Format for BSSID is "xx:xx:xx:xx:xx:xx", which is MAC address for wireless access point
-  * `set_net <network ID> psk "AP PSK"` --> sets the password to desired access point
-  * `enable_net <network ID>` --> enable the selected network
-  * `select_net <network ID>` --> select a network and connect. This also disables other networks
-  * `save_config` --> save the current configuration to /etc/wpa_supplicant.conf (Beware: it overwrites /etc/wpa_supplicant.conf)
-  For detailed list of available wpa_cli commands run: help
-  For help on specific available wpa_cli commands run: help <command name>, for example: help scan_res
-  * `quit` --> exit wpa_cli
+```
+nmcli c down hotspot
+nmcli c modify hotspot connection.autoconnect no
+# scan wifi networks
+nmcli dev wifi
+# connect
+nmcli dev wifi connect <network name> password <password>
+```
 
 If you install Ubuntu manually on Intel Aero, it will work in client mode by default. You can join a WiFi network using the typical network manager tools.
 
