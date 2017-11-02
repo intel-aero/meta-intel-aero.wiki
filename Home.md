@@ -1,6 +1,6 @@
 _**Important: [Upgrade to BSP](02-Initial-Setup) Image v1.6, Released on 2017-11-01**_
 
-# [Introduction](/intel-aero/meta-intel-aero/wiki)
+# Introduction
 
 ### [About Intel Aero](01-About-Intel-Aero)
 * Is Intel Aero right for me?
@@ -24,8 +24,7 @@ _**Important: [Upgrade to BSP](02-Initial-Setup) Image v1.6, Released on 2017-11
 Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 
-
-# [Programming](/intel-aero/meta-intel-aero/wiki)
+# Programming
 
 ### [Autonomous drone programming in Python](04-Autonomous-drone-programming-in-Python)
 * Why Python?
@@ -41,7 +40,9 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 * Intel RealSense
 * Streaming
 
-# [References](/intel-aero/meta-intel-aero/wiki)
+
+
+# References
 
 ### [References: Installing Ubuntu](90-(References)-Ubuntu)
 
