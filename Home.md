@@ -47,20 +47,20 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 # [References](/intel-aero/meta-intel-aero/wiki)
 
-## [Network and System Administration](08-Aero-Network-and-System-Administration)
+### [References: Installing Ubuntu](90-(References)-Ubuntu)
+
+### [Network and System Administration](08-Aero-Network-and-System-Administration)
 * LTE Modem Integration
 * Wifi modes: access point, client mode for internet access
 * Docker: why Docker, how to host services, ROS in docker
 
-## [References: Installing Ubuntu](90-(References)-Ubuntu)
+### [References: LTE Modem integration](90-(References)-LTE-Modems)
 
-## [References: LTE Modem integration](90-(References)-LTE-Modems)
+### [References: Pixhawk Flight Controller](93-(References)-Pixhawk-FC)
 
-## [References: Pixhawk Flight Controller](93-(References)-Pixhawk-FC)
+### [References: Sensors, GPIOs, LEDs, CAN, bus](94-(References)-Sensors-GPIOs-LEDs-CAN-bus)
 
-## [References: Sensors, GPIOs, LEDs, CAN, bus](94-(References)-Sensors-GPIOs-LEDs-CAN-bus)
+### [References: FPGA](95-(References)-FPGA)
 
-## [References: FPGA](95-(References)-FPGA)
-
-## [Software Release Notes](98-Software-Release-Notes)
+### [Software Release Notes](98-Software-Release-Notes)
 
