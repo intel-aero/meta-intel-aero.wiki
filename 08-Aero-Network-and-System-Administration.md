@@ -286,5 +286,16 @@ And display the image in your home folder.
 
 We now have a working ROS container, with Intel RealSense working.
 
+# UART speed between Intel Aero Compute Board and Intel Aero Flight Controller
+
+This changes the baudrate that communicates between the Intel Aero Flight Controller and the Intel Aero Computer Board. In order to get a reliable communication there are some changes on the Linux side that's done here and will be part of a new version in future. Without upgrading the distro/packages these are the equivalent instructions:
+
+* Add this line to the `/lib/systemd/system/mavlink-router.service` under `[Service]` section:
+```
+ExecStartPre=/bin/bash -c 'echo 4 > /sys/class/tty/ttyS1/rx_trig_bytes'
+```
+* Change baudrate of the uart port for mavlink-router in `/etc/mavlink-router/main.conf`
+* Change baudrate of the update script in `/usr/sbin/aerofc-update.sh`
+
 
 
