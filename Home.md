@@ -4,7 +4,6 @@ _**Important: [Upgrade to BSP](02-Initial-Setup) Image v1.6, Released on 2017-11
 
 ### [About Intel Aero](01-About-Intel-Aero)
 * Is Intel Aero right for me?
-* Aero resources : specifications, pdfs, forums
 * OS and SW development methods
 * What’s in the box, what’s not in the box
 
