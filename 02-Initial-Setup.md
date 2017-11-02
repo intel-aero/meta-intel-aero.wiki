@@ -277,38 +277,23 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
    ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp_video.png)
 
 # [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
-## Pre-requisites:
-* A Windows Host PC with WiFi
-* Install gstreamer on your windows machine by following [this link](https://gstreamer.freedesktop.org/data/pkg/windows/1.10.0/). If your Windows machine is 32 bit, use "gstreamer-1.0-x86-1.10.0.msi" and if your Windows machine is 64-bit, use "gstreamer-1.0-x86_64-1.10.0.1.msi".
 
-_**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
+Intel Aero is proposing 5 RTSP video feeds:
+* RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
+* RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
+* RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
+* RealSense R200, infrared second camera: rtsp://192.168.8.1:8554/rsir2
+* Bottom facing black and white global shutter: rtsp://192.168.8.1:8554/bottom
 
-## Procedure:
-* Connect your Windows Host PC to Intel Aero WiFi access point as described in [this link](https://github.com/intel-aero/meta-intel-aero/wiki/Functionality#ap-access-point-mode).
-* Make sure you have disabled any sort of firewall/VPN on your Windows Host PC.
-* Open command prompt on Windows host PC and:
-
-        cd C:\gstreamer\1.0\x86\bin
-
-  or
-
-      cd C:\gstreamer\1.0\x86_64\bin
-
-* Launch gstreamer on Windows host PC:
-
-        gst-launch-1.0.exe -e udpsrc port=5013 caps = "application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)H264, a-framerate=(string)30.000000, a-framesize=(string)640-480" ! rtph264depay ! avdec_h264 ! autovideosink
-
-* Then Putty (ssh) on to Intel Aero (192.168.8.1) using username ‘root’ and launch gstreamer on Intel Aero (Initiate gst-launch prior to running below command):
-
-        gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=30/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.8.72 port=5013
-
-  _**Notes**_:
-
- 1.  Usually the IP address assigned by Intel Aero is 192.168.8.72. However, you can verify the IP address assigned to your Windows host by running `ipconfig/all` on command prompt and change the above command with appropriate IP address.
- 2.  Above commands are for VGA (640x480) resolution at 30 FPS. Frame size and Frame rate parameters in the above commands can be configured as required. WiFi streaming has been tested upto HD (1280x720) resolution.
-
-
-
+You can access the RTSP feeds from QGroundControl or any compatible video player.
+If you have a linux PC, try gstreamer with the latency=0 setting:
+```bash
+gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decodebin ! autovideosink
+```
+Or use VLC:
+```bash
+vlc rtsp://192.168.8.1:8554/bottom
+```
 
 # [Next steps](#next-steps)
 After flashing, you have a updated working RTF Drone or Compute Board.
@@ -319,4 +304,6 @@ By default the Drone is working:
 
 If you plan to fly with the remote control, go to the [first flight page](03-First-flight).
 
-But if you plan to start coding from your workstation on aero over the network, install software on aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#internet-access).
+But if you plan to start coding from your workstation on aero over the network, install software on Intel Aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#internet-access).
+
+After your first flight, you may want to install Ubuntu if you prefer Ubuntu to Yocto.
