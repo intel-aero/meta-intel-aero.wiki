@@ -42,7 +42,7 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 # [References: LTE Modem integration](90-(References)-LTE-Modems)
 
-# [References: Connecting the Pixhawk Flight Controller](93-(References)-Connecting-the-Pixhawk-Flight-Controller)
+# [References: Pixhawk Flight Controller](93-(References)-Pixhawk-FC)
 
 # [References: Sensors, GPIOs, LEDs, CAN, bus](94-(References)-Sensors-GPIOs-LEDs-CAN-bus)
 
