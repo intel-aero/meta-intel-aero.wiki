@@ -23,6 +23,15 @@ gstreamer is a great tool to work with video devices:
 ```
 gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=1 ! jpegenc ! filesink location="rs.jpg"
 ```
+## Record video
+let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
+```
+gst-launch-1.0 -e v4l2src device=/dev/video2 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
+```
+and limit the recording to 3000 frames:
+```
+ gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=2000 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
+```
 
 
 ## Control the camera settings
