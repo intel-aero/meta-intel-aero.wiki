@@ -293,7 +293,7 @@ gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decod
 ```
 Or use VLC:
 ```bash
-vlc rtsp://192.168.8.1:8554/bottom
+vlc rtsp://192.168.8.1:8554/video13
 ```
 
 # [Next steps](#next-steps)
