@@ -1,6 +1,6 @@
 # Camera Streaming Daemon (Yocto-QGroundControl)
 
-If you're using the Yocto build provided by Intel (v1.6 or newer), camera streaming with QGroundControl is (covered in this page)[https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup#video-streaming-using-qgroundcontrol]. This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
+If you're using the Yocto build provided by Intel (v1.6 or newer), camera streaming with QGroundControl is [covered in this page](https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup#video-streaming-using-qgroundcontrol). This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
 You can access the video feeds from QGroundControl or typical players like VLC or gstreamer.
 
 # Intel RealSense R200 (Ubuntu)
