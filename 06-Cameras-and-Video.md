@@ -51,9 +51,9 @@ We covered the Camera Streaming Daemon to stream RTSP feeds. But you can also us
 gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
 ```
 
-# Video and photo devices on Intel Aero
+# [Video and photo devices on Intel Aero](#video-and-photo-devices-on-intel-aero)
 
-## Linux setup
+## [Linux setup](#linux-setup)
 Let's focus on the Intel RealSense R200 camera included in the Intel Aero Ready-To-Fly Drone. A single R200 camera has 3 feeds. The first two are for depth, the third for RGB. But other than that, it's a standard video device on linux.
 
 * If you're working with Ubuntu 16.04.3, as [installed on this page](90-(References)-Ubuntu). You should see the camera as a video device when you run ``ls /dev/video*``:
@@ -62,13 +62,13 @@ Let's focus on the Intel RealSense R200 camera included in the Intel Aero Ready-
 ```
 * If you using Yocto, the R200 feeds are `/dev/video[11-13]`.
 
-## Take a RGB photo
+## [Take a RGB photo](#take-a-rgb-photo)
 gstreamer is a great tool to work with video devices:
 ```
 gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=1 ! jpegenc ! filesink location="rs.jpg"
 ```
 
-## Record video
+## [Record video](#record-video)
 let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
 ```
 gst-launch-1.0 -e v4l2src device=/dev/video2 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
@@ -77,7 +77,8 @@ and limit the recording to 3000 frames:
 ```
  gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=2000 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
 ```
-## Control the camera settings
+
+## [Control the camera settings](#control-the-camera-settings)
 We'll use the standard V4L2 tools. Install with ``apt install v4l-utils`` and run ``v4l2-ctl --list-devices`` :
 ```
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
@@ -107,7 +108,7 @@ And change one, as a test:
 v4l2-ctl -d /dev/video2 -c brightness=56
 ```
 
-## gstreamer graphical output
+## [gstreamer graphical output](#gstreamer-graphical-output)
 If you are connected to Intel Aero graphically, with a HDMI cable, you can run a graphical tool.
 The simplest tool is gstreamer:
 ```
@@ -118,10 +119,8 @@ You can play around with the settings, like changing to VGA, 30fps:
 gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
 ```
 
-### guvcview
+## [guvcview](#guvcview)
 For a more user friendly tool, install guvcview with ```apt install guvcview```.
-
-
 
 
 # Third party USB cameras
