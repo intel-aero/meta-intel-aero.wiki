@@ -1,8 +1,40 @@
-# Camera Streaming Daemon (Yocto-QGroundControl)
+# [Video streaming](#video-streaming)
+## [Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
+If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed. If you're using Ubuntu, it's a [manual installation](). This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
 
-If you're using the Yocto build provided by Intel (v1.6 or newer), camera streaming with QGroundControl is [covered in this page](https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup#video-streaming-using-qgroundcontrol). This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
+Procedure:
+* Following the calibration procedure, you should have QGroundControl already installed and connected to Intel Aero.
+* Make sure you have disabled any sort of firewall/VPN on your Host PC.
+* Launch QGroundControl on Host PC. It will open into the flight path mode. You need to click on the QGC Icon to see the configuration and scroll down:
 
-You can access the video feeds from QGroundControl or typical players like VLC or gstreamer.
+   ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp.png)
+
+* Video settings: RTSP
+* URL: rtsp://192.168.8.1:8554/video13
+
+* Go back to the flight view. The bottom left view should show the video.
+
+   ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp_video.png)
+
+## [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
+
+Intel Aero is proposing 5 RTSP video feeds:
+* RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
+* RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
+* RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
+* RealSense R200, infrared second camera: rtsp://192.168.8.1:8554/rsir2
+* Bottom facing black and white global shutter: rtsp://192.168.8.1:8554/bottom
+
+You can access the RTSP feeds from QGroundControl or any compatible video player.
+If you have a linux PC, try gstreamer with the latency=0 setting:
+```bash
+gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decodebin ! autovideosink
+```
+Or use VLC:
+```bash
+vlc rtsp://192.168.8.1:8554/video13
+```
+_**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
 # Intel RealSense R200 (Ubuntu)
 
