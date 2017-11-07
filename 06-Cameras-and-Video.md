@@ -16,6 +16,8 @@ Procedure:
 
    ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp_video.png)
 
+_**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
+
 ## [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
 
 Intel Aero is proposing 5 RTSP video feeds:
@@ -30,7 +32,11 @@ If you have a linux PC, try gstreamer with the latency=0 setting:
 ```bash
 gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decodebin ! autovideosink
 ```
-Or use VLC:
+
+_**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
+
+## [Video streaming using VLC](#video-streaming-using-vlc)
+You can use VLC:
 ```bash
 vlc rtsp://192.168.8.1:8554/video13
 ```
