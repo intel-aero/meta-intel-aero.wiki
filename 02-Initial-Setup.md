@@ -179,6 +179,16 @@ aerofc-update.sh arducopter-aerofc-v1.px4
 ```
 Note: the script will try all the possible serial port speeds. It is usually able to sync and flash within 10 seconds, but can take longer in some cases. If it does not, let it try for a few minutes and try again.
 
+Note: if you see an infinite loop you can run: 
+```bash
+aerofc-force-bootloader-pin.py 1
+```
+to force flight stack go to bootloader and start the update, then after the update he need to run:
+```bash
+aerofc-force-bootloader-pin.py 0
+```
+to allow PX4/Ardupilot to boot.
+
 After updating the flight stack, make sure to go through the calibration procedures.
 
 ## Check the BIOS-FPGA-FC-OS version:
