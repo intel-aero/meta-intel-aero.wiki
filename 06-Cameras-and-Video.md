@@ -1,5 +1,5 @@
 # [Video streaming](#video-streaming)
-## [Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
+## [RTSP video streaming using QGroundControl](rtsp-video-streaming-using-qgroundcontrol)
 If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed. If you're using Ubuntu, it's a [manual installation](). This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
 
 Procedure:
@@ -18,7 +18,7 @@ Procedure:
 
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
-## [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
+## [RTSP video streaming using Gstreamer](#rtsp-video-streaming-using-gstreamer)
 
 Intel Aero is proposing 5 RTSP video feeds:
 * RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
@@ -35,12 +35,21 @@ gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decod
 
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
-## [Video streaming using VLC](#video-streaming-using-vlc)
+## [RTSP video streaming using VLC](#rtsp-video-streaming-using-vlc)
 You can use VLC:
 ```bash
 vlc rtsp://192.168.8.1:8554/video13
 ```
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
+
+## Network streaming with gstreamer
+We covered the Camera Streaming Daemon to stream RTSP feeds. But you can also use gstreamer directly to encode (using the GPU) and send video over the network. gstreamer is not as easy as CSD but very powerful.
+
+* First, install the required gstreamer encoder with ``apt install gstreamer1.0-vaapi``.
+* Then, on Intel Aero, launch a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video2), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP (my laptop is 192.168.1.147).
+```
+gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
+```
 
 # Intel RealSense R200 (Ubuntu)
 
@@ -118,20 +127,8 @@ gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,fr
 ### guvcview
 For a more user friendly tool, install guvcview with ```apt install guvcview```.
 
-# Network Video Streaming
 
-You have the video device available on linux, it's up to you to process and store or send the video over the network using the tool of your choice. A typical choice is to use gstreamer as it is very versatile and standard. A nicer tool is proposed by Intel's open source Camera Streaming Daemon. We'll cover both.
 
-In the following examples, my drone has the IP 192.168.1.4 and my laptop 192.168.1.147.
-
-## Network streaming with gstreamer
-First, install the required gstreamer encoder with ``apt install gstreamer1.0-vaapi``.
-
-Then, on Aero, launch a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video2), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP.
-```
-gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
-```
-On my laptop
 
 # Third party USB cameras
 
