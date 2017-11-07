@@ -183,7 +183,7 @@ Note: if you see an infinite loop you can run:
 ```bash
 aerofc-force-bootloader-pin.py 1
 ```
-to force flight stack go to bootloader and start the update, then after the update he need to run:
+to force flight stack go to bootloader and start the update, then update, and after the update run:
 ```bash
 aerofc-force-bootloader-pin.py 0
 ```
