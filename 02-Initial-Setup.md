@@ -266,46 +266,6 @@ Navigate to Flight Modes and set the following 3 modes:
 
 When this procedure is finished, you should be able to get data in QGC from the drone (ex: GPS coordinates) but also act on the drone (ex: ARM motors, without propellers first).
 
-
-
-
-
-# [Video streaming using QGroundControl](video-streaming-using-qgroundcontrol)
-_**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
-
-## Procedure:
-* Following the calibration procedure, you should have QGroundControl already installed and connected to Intel Aero.
-* Make sure you have disabled any sort of firewall/VPN on your Host PC.
-* Launch QGroundControl on Host PC. It will open into the flight path mode. You need to click on the QGC Icon to see the configuration and scroll down:
-
-   ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp.png)
-
-* Video settings: RTSP
-* URL: rtsp://192.168.8.1:8554/video13
-
-* Go back to the flight view. The bottom left view should show the video.
-
-   ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp_video.png)
-
-# [Video streaming using Gstreamer](#video-streaming-using-qgroundcontrol)
-
-Intel Aero is proposing 5 RTSP video feeds:
-* RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
-* RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
-* RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
-* RealSense R200, infrared second camera: rtsp://192.168.8.1:8554/rsir2
-* Bottom facing black and white global shutter: rtsp://192.168.8.1:8554/bottom
-
-You can access the RTSP feeds from QGroundControl or any compatible video player.
-If you have a linux PC, try gstreamer with the latency=0 setting:
-```bash
-gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decodebin ! autovideosink
-```
-Or use VLC:
-```bash
-vlc rtsp://192.168.8.1:8554/video13
-```
-
 # [Next steps](#next-steps)
 After flashing, you have a updated working RTF Drone or Compute Board.
 
@@ -314,6 +274,8 @@ By default the Drone is working:
 * login: presenting a very basic terminal on the display
 
 If you plan to fly with the remote control, go to the [first flight page](03-First-flight).
+
+You can also enable the [video streaming](06-Cameras-and-Video) between the drone and your computer.
 
 But if you plan to start coding from your workstation on aero over the network, install software on Intel Aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#networking-wifi).
 
