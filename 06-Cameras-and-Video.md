@@ -123,15 +123,15 @@ gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,fr
 For a more user friendly tool, install guvcview with ```apt install guvcview```.
 
 
-# Third party USB cameras
+# [Third party USB cameras](#third-party-usb-cameras)
 
-## Camera choice
+## [Camera choice](#camera-choice)
 To plug another camera, you have to consider the type of IO and the drivers.
 * We have lots of possible ports, including. SPI, CAN, USB2 or USB3.
 * Intel Aero is linux based (yocto as factory install or Ubuntu 16.04.3 as manual installation), you should target cameras with drivers for this selection of linux distributions. Typically it means UVC, USB Video Class.
 Note: most action cameras do NOT have linux drivers publicly available.
 
-## Connecting and first camera shot
+## [Connecting and first camera shot](#connecting-and-first-camera-shot)
 Here's an example with e-con systems [See3Cam USB3 camera](https://www.e-consystems.com/UltraHD-USB-Camera.asp).
 It is not an Intel recommended/supported hardware. We just provide the documentation as a typical example of linux camera integration.
 
@@ -180,13 +180,9 @@ test.jpg JPEG 4224x3156 4224x3156+0+0 8-bit sRGB 2.398MB 0.000u 0:00.000
 ```
 The quality of the photo may not be optimal, as we have not played with the camera settings yet.
 
-## Camera settings, graphical tool
-To launch a graphical tool, make sure you're connected to the graphical console (HDMI cable).
-A typical graphical tool to control the UVC setting is guvcview (install with ``apt install guvcview``).
-It's convenient to play around with your camera settings and find a good set of camera parameters.
-
-## Camera settings, command line
-To control the settings from command line, install V4L2 tools with ``apt install v4l-utils`` and list the devices with ``v4l2-ctl --list-devices``:
+## [Camera settings](#camera-settings)
+As with Intel RealSense R200, you can use guvcview and v4l2-ctl.
+``v4l2-ctl --list-devices``:
 ```
 See3CAM_CU130 (usb-0000:00:14.0-1):
 	/dev/video3
