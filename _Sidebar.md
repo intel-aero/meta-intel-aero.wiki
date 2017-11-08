@@ -8,7 +8,7 @@
 # Programming:
 * [Python](04-Autonomous-drone-programming-in-Python)
 * [ROS](05-Autonomous-drone-programming-with-ROS)
-* [Cameras and Video](06-Cameras-and-Video)
+* [Cameras: Photos and Video](06-Cameras-and-Video)
 
 # References:
 * [Ubuntu installation](90-(References)-Ubuntu)
