@@ -8,7 +8,7 @@ You can use this linux system to fly, stream video to QGroundControl on your lap
 
 You can also access the system with ssh as root and start coding. C/C++ compiler and scripting engines such as  python are included.
 
-But in the yocto project concept, if you are developing with C/C++, you often choose to rebuild your full system from scratch instead of compiling a small piece of code on the live system. This page will show you how, and it's good to know you can in case you want to, but remember YOU DO NOT HAVE THE REBUILD THE IMAGE.
+But in the yocto project concept, if you are developing with C/C++, you often choose to rebuild your full system from scratch instead of compiling a small piece of code on the live system. This page will show you how, and it's good to know you can recompile everything in case you want to, but remember **YOU DO NOT HAVE THE REBUILD THE IMAGE**.
 
 ## [One Time Pre-requisites](#one-time-pre-requisites)
 
