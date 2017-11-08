@@ -58,6 +58,8 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 ### [References: FPGA](95-(References)-FPGA)
 
+### [References: Rebuild Yocto](96-(References)-Rebuild-Yocto)
+
 ### [External documentations](99-External-Links)
 
 ### [Software Release Notes](98-Software-Release-Notes)
