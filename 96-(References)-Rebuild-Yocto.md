@@ -1,6 +1,6 @@
-# Rebuild Yocto
+# [Rebuild Yocto](#rebuild-yocto)
 
-## Why rebuild Yocto
+## [Why rebuild Yocto](#why-rebuild-yocto)
 
 Intel Aero comes with a custom build of Linux Yocto flashed from the factory, and you should [upgrade it to the latest release](02-Initial-Setup).
 
@@ -8,7 +8,7 @@ You can use this linux system to fly, stream video to QGroundControl on your lap
 
 But in the yocto project concept, you often choose to rebuild your full system from scratch instead of compiling a small piece of code on the live system. This page will show you how, but remember you DO NOT have to rebuild the image.
 
-## One Time Pre-requisites
+## [One Time Pre-requisites](#one-time-pre-requisites)
 
 ### Linux Distribution
 
@@ -41,7 +41,7 @@ export PATH=$HOME/bin:$PATH
 
 Note that `~/bin` is just a suggestion. If you choose a different path, adjust instructions accordingly.
 
-## Build
+## [Build](#build)
 
 ### Get sources
 
@@ -82,3 +82,5 @@ bitbake intel-aero-image
 ```
 
 Upon build completion, the image will be available at `~/intel_aero/poky/build/tmp/deploy/images/intel-aero/`
+
+Refer to the [setup page](02-Initial-Setup) for instructions on how to flash this image.
