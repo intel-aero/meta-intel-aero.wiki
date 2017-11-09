@@ -85,7 +85,12 @@ Similar to Yocto: `sudo jam -aprogram /etc/fpga/aero-rtf.jam` (`aero-rtf.jam` if
 
 ### Flight Controller
 
-For now, update the FC from Yocto before you switch to Ubuntu.
+That's valid only for the Ready To Fly drone.
+```bash
+cd /etc/aerofc/px4/
+sudo aerofc-update.sh nuttx-aerofc-v1-default.px4
+```
+For more details, refer to the [02-Initial-Setup#flashing-the-flight-controller-rtf-only](main setup page).
 
 ## Intel's Camera Streaming Daemon
 
