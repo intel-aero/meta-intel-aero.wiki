@@ -37,6 +37,7 @@ sudo grub-set-default "Advanced options for Ubuntu>Ubuntu, with Linux 4.4.76-aer
 sudo update-grub
 sudo reboot
 ```
+## Check
 * Check kernel version with `uname -a`, you should see:
 ```
   Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
@@ -47,9 +48,17 @@ sudo reboot
 ```bash
   ls /dev/video*
 ```
-  You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13.
+  You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13. If less than 13, it's a problem (If you see only 3 video devices, it means you booted the wrong kernel).
 
-  If you see only 3 video devices, it means you booted the wrong kernel.
+* Check if the system is listening for MAVLink messages on port 5760 (for the Ready To Fly Drone only):
+```bash
+netstat -l|grep 5760
+```
+you should see:
+```
+tcp        0      0 *:5760                  *:*                     LISTEN     
+```
+If not, it's a problem. (You may have booted the wrong kernel, or something else is wrong)
 
 ## Additional packages
 
@@ -58,6 +67,23 @@ We propose you install the following packages, as **everything we'll do next dep
 sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 sudo apt-get install openssh-server python-pip
 ```
+
+## Intel Aero Maintenance tools
+
+### Get Version
+
+```bash
+sudo aero-get-version.py
+```
+will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
+
+### FPGA
+
+Similar to Yocto: `sudo jam -aprogram /etc/fpga/aero-rtf.jam` (`aero-rtf.jam` if you are using the RTF drone, `aero-compute-board.jam` if you are using the board only).
+
+### Flight Controller
+
+Update the FC from Yocto for now.
 
 ## Intel's Camera Streaming Daemon
 
@@ -97,20 +123,3 @@ tcp        0      0 *:8554                  *:*                     LISTEN
 ```
 We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
 ![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
-
-## Intel Aero Maintenance tools
-
-### Get Version
-
-```bash
-sudo aero-get-version.py
-```
-will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
-
-### FPGA
-
-Similar to Yocto: `sudo jam -aprogram /etc/fpga/aero-rtf.jam` (`aero-rtf.jam` if you are using the RTF drone, `aero-compute-board.jam` if you are using the board only).
-
-### Flight Controller
-
-
