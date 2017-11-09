@@ -85,7 +85,7 @@ Similar to Yocto: `sudo jam -aprogram /etc/fpga/aero-rtf.jam` (`aero-rtf.jam` if
 
 ### Flight Controller
 
-Update the FC from Yocto for now.
+For now, update the FC from Yocto before you switch to Ubuntu.
 
 ## Intel's Camera Streaming Daemon
 
