@@ -8,7 +8,7 @@ Yocto for a Ready-To-Fly experience or Ubuntu for prototyping and development, y
 
 # Installing Ubuntu on Intel Aero
 
-* Download Ubuntu 16.04.3 x64 Desktop
+* Download [Ubuntu 16.04.3 x64 Desktop](https://www.ubuntu.com/download/desktop/thank-you?country=US&version=16.04.3&architecture=amd64)
 * Create a bootable disk (refer to the Ubuntu documentation)
 * Plug Intel Aero to the wall power supply, the USB-OTG adapter, bootable USB key, hub, keyboard and mouse.
 Power on
