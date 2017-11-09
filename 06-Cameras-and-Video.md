@@ -56,7 +56,7 @@ gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, form
 ## [Linux setup](#linux-setup)
 Let's focus on the Intel RealSense R200 camera included in the Intel Aero Ready-To-Fly Drone. A single R200 camera has 3 feeds. The first two are for depth, the third for RGB. But other than that, it's a standard video device on linux.
 
-* If you're working with Ubuntu 16.04.3, as [installed on this page](90-(References)-Ubuntu). You should see the camera as a video device when you run ``ls /dev/video*``:
+* If you're working with Ubuntu 16.04.3, as [installed on this page](90-(References)-OS-user-Installation). You should see the camera as a video device when you run ``ls /dev/video*``:
 ```
 /dev/video0  /dev/video1  /dev/video2
 ```
