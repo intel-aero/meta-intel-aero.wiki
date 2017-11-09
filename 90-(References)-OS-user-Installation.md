@@ -8,6 +8,8 @@ Yocto for a Ready-To-Fly experience or Ubuntu for prototyping and development, y
 
 # Installing Ubuntu on Intel Aero
 
+## OS
+
 * Download [Ubuntu 16.04.3 x64 Desktop](https://www.ubuntu.com/download/desktop/thank-you?country=US&version=16.04.3&architecture=amd64)
 * Create a bootable disk (refer to the Ubuntu documentation)
 * Plug Intel Aero to the wall power supply, the USB-OTG adapter, bootable USB key, hub, keyboard and mouse.
@@ -15,6 +17,9 @@ Power on
 * Type ESC to enter the BIOS
 * Select boot manager, select your USB key and press Enter
 * Install Ubuntu as you would on a computer
+
+## Intel repository
+
 * Connect Intel Aero to the network with internet access (using Ubuntu's network manager)
 * Open a terminal
 * Add the Intel Aero repository (and key) to your sources:
@@ -32,5 +37,12 @@ ls /dev/video*
 ```
 You should see a list like `/dev/video0  /dev/video1  /dev/video2`. We currently propose drivers for the Intel RealSense R200 camera only.
 
+## Additional packages
+
+We propose you install the following packages, as we'll use them in the other pages:
+```
+sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav
+sudo apt-get install openssh-server
+```
 
 
