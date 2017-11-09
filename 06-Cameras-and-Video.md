@@ -1,8 +1,23 @@
 # [Video streaming](#video-streaming)
-## [RTSP video streaming from Yocto using QGroundControl](#rtsp-video-streaming-from-yocto-using-qgroundcontrol)
-If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed. This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
 
-Instruction on how to install CSD on Ubuntu will come later.
+## [RTSP Streaming with the Camera Streaming Daemon](#rtsp-streaming-with-the-camera-streaming-daemon)
+Camera Streaming Daemon will stream the video feeds over the network with RTSP, a standard protocol. RTSP video can be received by QGroundControl, VLC and typical video players on mot platforms. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
+* If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed and configured.
+* If you're using Ubuntu, you'll need to [install it manually](#intels-camera-streaming-daemon).
+
+On Yocto (v1.6 minimum), Intel Aero is proposing 5 RTSP video feeds:
+* RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
+* RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
+* RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
+* RealSense R200, infrared second camera: rtsp://192.168.8.1:8554/rsir2
+* Bottom facing black and white global shutter: rtsp://192.168.8.1:8554/bottom
+
+On Ubuntu, Intel Aero is proposing 3 RTSP video feeds:
+* RealSense R200, HD camera: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2
+* RealSense R200, infrared first camera: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video1
+* RealSense R200, infrared second camera: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video0
+
+## [RTSP video streaming from Yocto using QGroundControl](#rtsp-video-streaming-from-yocto-using-qgroundcontrol)
 
 Procedure:
 * Following the calibration procedure, you should have QGroundControl already installed and connected to Intel Aero.
@@ -12,7 +27,8 @@ Procedure:
    ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp.png)
 
 * Video settings: RTSP
-* URL: rtsp://192.168.8.1:8554/video13
+* URL on Yocto: rtsp://192.168.8.1:8554/video13
+* URL on Ubuntu: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2
 
 * Go back to the flight view. The bottom left view should show the video.
 
@@ -22,15 +38,8 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
 ## [RTSP video streaming from Yocto using Gstreamer](#rtsp-video-streaming-from-yocto-using-gstreamer)
 
-Intel Aero with Yocto BSP build 1.6 is proposing 5 RTSP video feeds:
-* RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
-* RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
-* RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
-* RealSense R200, infrared second camera: rtsp://192.168.8.1:8554/rsir2
-* Bottom facing black and white global shutter: rtsp://192.168.8.1:8554/bottom
-
 You can access the RTSP feeds from QGroundControl or any compatible video player.
-If you have a linux PC, try gstreamer with the latency=0 setting:
+If you have a linux PC, try gstreamer with the latency=0 setting to receive video from CSD running on Intel Aero:
 ```bash
 gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decodebin ! autovideosink
 ```
@@ -45,10 +54,7 @@ vlc rtsp://192.168.8.1:8554/video13
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
 ## [Network streaming with gstreamer](#network-streaming-with-gstreamer)
-We covered the Camera Streaming Daemon to stream RTSP feeds. But you can also use gstreamer directly to encode (using the GPU) and send video over the network. gstreamer is not as easy as CSD but very powerful.
-
-* First, install the required gstreamer encoder with ``apt install gstreamer1.0-vaapi``.
-* Then, on Intel Aero, launch a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video2), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP (my laptop is 192.168.1.147).
+We covered the Camera Streaming Daemon to stream RTSP feeds. But you can also use gstreamer directly to encode (using the GPU) and send video over the network. gstreamer is not as easy to use as CSD but very flexible. Here an example using Ubuntu, launching a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video2), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP (my laptop is 192.168.1.147).
 ```
 gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
 ```
