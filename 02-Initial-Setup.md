@@ -4,7 +4,7 @@ If you use the wall socket power adapter, connect the cable as described in [the
 If you use a LiPo battery, refer to the manual of your charger and battery to safely charge your LiPo battery. Then connect the battery to Intel Aero XT60 connector.
 
 A short press of the power button should switch on Intel aero. You'll hear a bip and see light coming from the arm LEDs.
-Fla
+
 ## Connecting cables
 You have the choice between 2 options:
 * recommended method: connect a USB key, hub, keyboard, mouse and HDMI screen to flash the system and have full local graphical login
