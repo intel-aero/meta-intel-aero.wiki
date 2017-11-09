@@ -154,8 +154,10 @@ sudo gst-launch-1.0 v4l2src device=/dev/video2 ! video/x-raw,width=640,height=48
 ```
 
 ## [guvcview](#guvcview)
-For a more user friendly tool, install guvcview with ```sudo apt install guvcview```.
+For a more user friendly tool, install guvcview with ```sudo apt install guvcview``` on Ubuntu.
+Remember, there's 3 feeds for the R200 Camera. Select the third one for the color output.
 
+![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/guvcview.png)
 
 # [Third party USB cameras](#third-party-usb-cameras)
 
