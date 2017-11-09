@@ -8,6 +8,10 @@ Yocto for a Ready-To-Fly experience or Ubuntu for prototyping and development, y
 
 # Installing Ubuntu on Intel Aero
 
+## Upgrade Yocto first
+
+To keep it simple, [please upgrade to the latest version of Yocto](02-Initial-Setup) and flash the BIOS, FPGA, Flight Controller. Check everything works, then install Ubuntu. It will replace Yocto and keep the BIOS, FPGA and Flight Controller.
+
 ## OS
 
 * Download [Ubuntu 16.04.3 x64 Desktop](https://www.ubuntu.com/download/desktop/thank-you?country=US&version=16.04.3&architecture=amd64)
@@ -39,10 +43,10 @@ You should see a list like `/dev/video0  /dev/video1  /dev/video2`. We currently
 
 ## Additional packages
 
-We propose you install the following packages, as we'll use them in the next pages:
+We propose you install the following packages, as **everything we'll do next depends on them**:
 ```
 sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
-sudo apt-get install openssh-server
+sudo apt-get install openssh-server python-pip
 ```
 
 ## Intel's Camera Streaming Daemon
@@ -83,5 +87,18 @@ tcp        0      0 *:8554                  *:*                     LISTEN
 We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
 ![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
 
+## Intel Aero Maintenance tools
+
+### Get Version
+
+sudo apt install python-pip
+
+`sudo aero-get-version.py` will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
+
+### FPGA
+
+Similar to Yocto: `sudo jam -aprogram /etc/fpga/aero-rtf.jam` (`aero-rtf.jam` if you are using the RTF drone, `aero-compute-board.jam` if you are using the board only).
+
+### Flight Controller
 
 
