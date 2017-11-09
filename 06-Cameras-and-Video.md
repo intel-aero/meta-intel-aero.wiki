@@ -47,10 +47,11 @@ gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decod
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
 ## [RTSP video streaming from Yocto using VLC](#rtsp-video-streaming-from-yocto-using-vlc)
-You can use VLC:
-```bash
-vlc rtsp://192.168.8.1:8554/video13
-```
+Using Yocto, open the network video `rtsp://192.168.8.1:8554/video13`.
+
+If you're using Ubuntu, the IP will depend on your network settings and the video device will be video2 `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2`
+![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
+
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
 ## [Network streaming with gstreamer](#network-streaming-with-gstreamer)
