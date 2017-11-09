@@ -45,4 +45,3 @@ sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libg
 sudo apt-get install openssh-server
 ```
 
-
