@@ -35,11 +35,17 @@ sudo apt-get upgrade
 sudo apt-get install aero-system
 sudo reboot
 ```
-* To check if the drives are correctly installed, list the video devices with
+* Check kernel version with `uname -a`, you should see:
 ```
-ls /dev/video*
+Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
 ```
-You should see a list like `/dev/video0  /dev/video1  /dev/video2`. We currently propose drivers for the Intel RealSense R200 camera only.
+* To check if the camera drivers are correctly installed, list the video devices with
+```
+  ls /dev/video*
+```
+  You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13.
+
+  If you see only 3 video devices, it means you booted the wrong kernel (it should have aero in the name).
 
 ## Additional packages
 
