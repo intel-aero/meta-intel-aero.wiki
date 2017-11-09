@@ -81,7 +81,7 @@ If you check the port 8554 with `netstat -l|grep 8554`, it's listening:
 tcp        0      0 *:8554                  *:*                     LISTEN
 ```
 We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
-![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/unboxing_Intel_Aero_Compute_Board_small.jpg)
+![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
 
 
 
