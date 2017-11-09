@@ -1,5 +1,5 @@
 # [Video streaming](#video-streaming)
-## [RTSP video streaming using QGroundControl](#rtsp-video-streaming-using-qgroundcontrol)
+## [RTSP video streaming from Yocto using QGroundControl](#rtsp-video-streaming-from-yocto-using-qgroundcontrol)
 If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed. This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
 
 Instruction on how to install CSD on Ubuntu will come later.
@@ -20,7 +20,7 @@ Procedure:
 
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
-## [RTSP video streaming using Gstreamer](#rtsp-video-streaming-using-gstreamer)
+## [RTSP video streaming from Yocto using Gstreamer](#rtsp-video-streaming-from-yocto-using-gstreamer)
 
 Intel Aero with Yocto BSP build 1.6 is proposing 5 RTSP video feeds:
 * RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
@@ -37,7 +37,7 @@ gst-launch-1.0 rtspsrc location=rtsp://192.168.8.1:8554/bottom latency=0 ! decod
 
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
-## [RTSP video streaming using VLC](#rtsp-video-streaming-using-vlc)
+## [RTSP video streaming from Yocto using VLC](#rtsp-video-streaming-from-yocto-using-vlc)
 You can use VLC:
 ```bash
 vlc rtsp://192.168.8.1:8554/video13
