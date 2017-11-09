@@ -26,5 +26,11 @@ sudo apt-get upgrade
 sudo apt-get install aero-system
 sudo reboot
 ```
-* To check if the drives are correctly installed, list the video devices with `ls /dev/video*`. You should see a list like `/dev/video0  /dev/video1  /dev/video2`
+* To check if the drives are correctly installed, list the video devices with
+```
+ls /dev/video*
+```
+You should see a list like `/dev/video0  /dev/video1  /dev/video2`
+
+
 
