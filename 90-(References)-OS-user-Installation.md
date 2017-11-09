@@ -68,6 +68,7 @@ make
 sudo make install
 sudo systemctl start csd
 sudo systemctl status csd
+sudo systemctl enable csd
 ```
 You should see something like:
 ```
