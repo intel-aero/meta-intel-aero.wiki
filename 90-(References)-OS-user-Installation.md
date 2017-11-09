@@ -40,7 +40,7 @@ sudo reboot
 Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
 ```
 * To check if the camera drivers are correctly installed, list the video devices with
-```
+```bash
   ls /dev/video*
 ```
   You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13.
@@ -50,7 +50,7 @@ Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x
 ## Additional packages
 
 We propose you install the following packages, as **everything we'll do next depends on them**:
-```
+```bash
 sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 sudo apt-get install openssh-server python-pip
 ```
@@ -71,7 +71,7 @@ sudo systemctl status csd
 sudo systemctl enable csd
 ```
 You should see something like:
-```
+```bash
 csd.service - Camera Streaming Daemon
    Loaded: loaded (/lib/systemd/system/csd.service; disabled; vendor preset: enabled)
    Active: active (running) since Wed 2017-11-08 17:28:00 PST; 6min ago
@@ -88,7 +88,7 @@ Nov 08 17:28:01 frelon csd[14616]: (gst-plugin-scanner:14618): Clutter-Gst-CRITI
 Nov 08 17:28:02 frelon csd[14616]: AVAHI START
 ```
 If you check the port 8554 with `netstat -l|grep 8554`, it's listening:
-```
+```bash
 tcp        0      0 *:8554                  *:*                     LISTEN
 ```
 We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
@@ -98,7 +98,7 @@ We have started CSD without configuring it manually: it will find the video devi
 
 ### Get Version
 
-```
+```bash
 sudo aero-get-version.py
 ```
 will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
