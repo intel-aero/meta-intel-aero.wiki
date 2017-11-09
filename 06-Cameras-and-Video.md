@@ -208,7 +208,7 @@ It means this camera can be used as a video device, not only to take pictures.
 
 To capture a frame from the /dev/video3 device, you could use a variety of methods, but gstreamer is incredibly versatile:
 ```
-gst-launch-1.0 v4l2src device=/dev/video3 num-buffers=1 ! jpegenc ! filesink location="test.jpg"
+sudo gst-launch-1.0 v4l2src device=/dev/video3 num-buffers=1 ! jpegenc ! filesink location="test.jpg"
 ```
 
 A 13Mpixels, 2.4Mo jpg file is created, here are the ``identify test.jpg`` results:
