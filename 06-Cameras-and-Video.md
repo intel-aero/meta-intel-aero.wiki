@@ -69,16 +69,20 @@ gstreamer is a great tool to work with video devices:
 ```
 gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=1 ! jpegenc ! filesink location="rs.jpg"
 ```
+This example is for Ubuntu, as we used /dev/video2 for the device.
 
 ## [Record video](#record-video)
 let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
 ```
 gst-launch-1.0 -e v4l2src device=/dev/video2 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
 ```
+This example is for Ubuntu, as we used /dev/video2 for the device.
+
 and limit the recording to 2000 frames:
 ```
  gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=2000 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
 ```
+This example is for Ubuntu, as we used /dev/video2 for the device.
 
 ## [Control the camera settings](#control-the-camera-settings)
 We'll use the standard V4L2 tools. Install with ``apt install v4l-utils`` and run ``v4l2-ctl --list-devices`` :
