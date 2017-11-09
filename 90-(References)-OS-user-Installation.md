@@ -76,7 +76,8 @@ sudo apt-get install openssh-server python-pip
 ```bash
 sudo aero-get-version.py
 ```
-will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
+will return BIOS, FPGA and OS information, but not yet the Flight Controller version. We'll update the tool very soon.
+Airmap is not installed yet, so version not reported is expected. 
 
 ### FPGA
 
