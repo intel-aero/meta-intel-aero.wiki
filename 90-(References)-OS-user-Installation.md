@@ -39,9 +39,9 @@ You should see a list like `/dev/video0  /dev/video1  /dev/video2`. We currently
 
 ## Additional packages
 
-We propose you install the following packages, as we'll use them in the other pages:
+We propose you install the following packages, as we'll use them in the next pages:
 ```
-sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg
+sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 sudo apt-get install openssh-server
 ```
 
