@@ -33,6 +33,8 @@ wget -qO - https://download.01.org/aero/deb/intel-aero-deb.key | sudo apt-key ad
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install aero-system
+sudo grub-set-default "Advanced options for Ubuntu>Ubuntu, with Linux 4.4.76-aero-1.2"
+sudo update-grub
 sudo reboot
 ```
 * Check kernel version with `uname -a`, you should see:
