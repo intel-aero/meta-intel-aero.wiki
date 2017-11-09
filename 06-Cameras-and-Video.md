@@ -88,7 +88,21 @@ This example is for Ubuntu, as we used /dev/video2 for the device.
 let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
 ```
 sudo gst-launch-1.0 -e v4l2src device=/dev/video2 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
-identify encoded_video.mp4
+ffmpeg -i encoded_video.mp4
+```
+you should see as output the specs of the FullHD video encoded:
+```
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'encoded_video.mp4':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2017-11-09 02:01:08
+  Duration: 00:00:05.70, start: 0.000000, bitrate: 11712 kb/s
+    Stream #0:0(eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1920x1080 [SAR 1:1 DAR 16:9], 11705 kb/s, 30 fps, 30 tbr, 3k tbn, 60 tbc (default)
+    Metadata:
+      creation_time   : 2017-11-09 02:01:08
+      handler_name    : VideoHandler
 ```
 This example is for Ubuntu, as we used /dev/video2 for the device.
 
@@ -99,7 +113,7 @@ sudo gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=2000 ! autovideoconve
 This example is for Ubuntu, as we used /dev/video2 for the device.
 
 ## [Control the camera settings](#control-the-camera-settings)
-We'll use the standard V4L2 tools. Install with ``apt install v4l-utils`` and run ``v4l2-ctl --list-devices`` :
+We'll use the standard V4L2 tools: ``v4l2-ctl --list-devices`` :
 ```
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
 	/dev/video0
