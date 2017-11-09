@@ -219,7 +219,7 @@ The quality of the photo may not be optimal, as we have not played with the came
 
 ## [Camera settings](#camera-settings)
 As with Intel RealSense R200, you can use guvcview and v4l2-ctl.
-``v4l2-ctl --list-devices``:
+`sudo v4l2-ctl --list-devices`:
 ```
 See3CAM_CU130 (usb-0000:00:14.0-1):
 	/dev/video3
@@ -229,7 +229,7 @@ Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
 	/dev/video2
 ```
 
-List possible controls with ``v4l2-ctl --list-ctrls -d /dev/video3``:
+List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video3``:
 ```
                      brightness (int)    : min=-15 max=15 step=1 default=0 value=0
                        contrast (int)    : min=0 max=30 step=1 default=10 value=10
@@ -247,7 +247,7 @@ List possible controls with ``v4l2-ctl --list-ctrls -d /dev/video3``:
 ```
 And change one, as a test:
 ```
-v4l2-ctl -d /dev/video2 -c brightness=56
+sudo v4l2-ctl -d /dev/video2 -c brightness=56
 ```
 
 
