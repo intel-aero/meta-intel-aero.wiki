@@ -6,16 +6,16 @@ Camera Streaming Daemon will stream the video feeds over the network with RTSP, 
 * If you're using Ubuntu, you'll need to [install it manually](#intels-camera-streaming-daemon).
 
 On Yocto (v1.6 minimum), Intel Aero is proposing 5 RTSP video feeds:
-* RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
-* RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
-* RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
-* RealSense R200, infrared second camera: rtsp://192.168.8.1:8554/rsir2
-* Bottom facing black and white global shutter: rtsp://192.168.8.1:8554/bottom
+* RealSense R200, HD camera: `rtsp://192.168.8.1:8554/video13`
+* RealSense R200, depth sensor: `rtsp://192.168.8.1:8554/rsdepth`
+* RealSense R200, infrared first camera: `rtsp://192.168.8.1:8554/rsir`
+* RealSense R200, infrared second camera: `rtsp://192.168.8.1:8554/rsir2`
+* Bottom facing black and white global shutter: `rtsp://192.168.8.1:8554/bottom`
 
 On Ubuntu, Intel Aero is proposing 3 RTSP video feeds:
-* RealSense R200, HD camera: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2
-* RealSense R200, infrared first camera: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video1
-* RealSense R200, infrared second camera: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video0
+* RealSense R200, HD camera: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2`
+* RealSense R200, infrared first camera: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video1`
+* RealSense R200, infrared second camera: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video0`
 
 ## [RTSP video streaming from Yocto using QGroundControl](#rtsp-video-streaming-from-yocto-using-qgroundcontrol)
 
@@ -27,8 +27,8 @@ Procedure:
    ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/qgc_rtsp.png)
 
 * Video settings: RTSP
-* URL on Yocto: rtsp://192.168.8.1:8554/video13
-* URL on Ubuntu: rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2
+* URL on Yocto: `rtsp://192.168.8.1:8554/video13`
+* URL on Ubuntu: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video2`
 
 * Go back to the flight view. The bottom left view should show the video.
 
