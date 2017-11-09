@@ -200,15 +200,15 @@ The camera is recognized as a UVC device, as expected (and as a HID device, too)
 
 Run ``ls /dev/video*`` to list the video devices:
 ```
-/dev/video0  /dev/video1  /dev/video2  /dev/video3
+/dev/video0  /dev/video1  /dev/video2  /dev/video3 ...
 ```
-Before connecting the camera, we could see video0,1,2 corresponding to the Intel RealSense R200 camera (depth and RGB sensors). We now have a new video device. Depending on how the device is found by linux, it may be device0 or device2. Use `sudo v4l2-ctl --list-devices` to get the details.
+Before connecting the camera, we could see video0,1,2 corresponding to the Intel RealSense R200 camera (depth and RGB sensors). Plus other cameras listed. We now have a new video device /dev/video14. Depending on how the device is found by linux, it may have a different index number. Use `sudo v4l2-ctl --list-devices` to get the details about the camera-number association. Note: this number may change at the next boot.
 
-It means this camera can be used as a video device, not only to take pictures.
+It means this camera is seen as a video device by linux and can be used for video or pictures.
 
-To capture a frame from the /dev/video3 device, you could use a variety of methods, but gstreamer is incredibly versatile:
-```
-sudo gst-launch-1.0 v4l2src device=/dev/video3 num-buffers=1 ! jpegenc ! filesink location="test.jpg"
+To capture a frame from the /dev/video14 device, you could use a variety of methods, but gstreamer is incredibly versatile:
+```bash
+sudo gst-launch-1.0 v4l2src device=/dev/video14 num-buffers=1 ! jpegenc ! filesink location="test.jpg"
 ```
 
 A 13Mpixels, 2.4Mo jpg file is created, here are the ``identify test.jpg`` results:
@@ -222,14 +222,15 @@ As with Intel RealSense R200, you can use guvcview and v4l2-ctl.
 `sudo v4l2-ctl --list-devices`:
 ```
 See3CAM_CU130 (usb-0000:00:14.0-1):
-	/dev/video3
+	/dev/video14
+...
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
 	/dev/video0
 	/dev/video1
 	/dev/video2
 ```
 
-List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video3``:
+List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video14``:
 ```
                      brightness (int)    : min=-15 max=15 step=1 default=0 value=0
                        contrast (int)    : min=0 max=30 step=1 default=10 value=10
@@ -247,7 +248,7 @@ List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video3``:
 ```
 And change one, as a test:
 ```
-sudo v4l2-ctl -d /dev/video2 -c brightness=56
+sudo v4l2-ctl -d /dev/video14 -c brightness=56
 ```
 
 
