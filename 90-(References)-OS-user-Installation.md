@@ -91,9 +91,10 @@ We have started CSD without configuring it manually: it will find the video devi
 
 ### Get Version
 
-sudo apt install python-pip
-
-`sudo aero-get-version.py` will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
+```
+sudo aero-get-version.py
+```
+will return BIOS and OS information, but not yet FPGA and Flight Controller. We'll update the tool very soon.
 
 ### FPGA
 
