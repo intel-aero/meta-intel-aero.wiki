@@ -23,7 +23,7 @@ Power on
 * Connect Intel Aero to the network with internet access (using Ubuntu's network manager)
 * Open a terminal
 * Add the Intel Aero repository (and key) to your sources:
-```
+```bash
 echo 'deb https://download.01.org/aero/deb xenial main' | sudo tee /etc/apt/sources.list.d/intel-aero.list
 wget -qO - https://download.01.org/aero/deb/intel-aero-deb.key | sudo apt-key add -
 sudo apt-get update
@@ -44,4 +44,44 @@ We propose you install the following packages, as we'll use them in the other pa
 sudo apt-get install install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav
 sudo apt-get install openssh-server
 ```
+
+## Intel's Camera Streaming Daemon
+
+We propose you install CSD to stream video with RTSP over the network.
+```bash
+sudo apt install autoconf automake autogen git libavahi-client-dev libavahi-core-dev libavahi-glib-dev gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev libtool
+git clone https://github.com/01org/camera-streaming-daemon.git
+cd camera-streaming-daemon
+git submodule update --init --recursive
+./autogen.sh c
+make
+sudo make install
+sudo systemctl start csd
+sudo systemctl status csd
+```
+You should see something like:
+```
+csd.service - Camera Streaming Daemon
+   Loaded: loaded (/lib/systemd/system/csd.service; disabled; vendor preset: enabled)
+   Active: active (running) since Wed 2017-11-08 17:28:00 PST; 6min ago
+ Main PID: 14616 (csd)
+   CGroup: /system.slice/csd.service
+           └─14616 /usr/bin/csd
+
+Nov 08 17:28:00 frelon systemd[1]: Started Camera Streaming Daemon.
+Nov 08 17:28:00 frelon csd[14616]: Could not open conf file '/etc/csd/main.conf' (No such file or directory)
+Nov 08 17:28:01 frelon csd[14616]: Failed to connect to Mir: Failed to connect to server socket: No such file or directory
+Nov 08 17:28:01 frelon csd[14616]: Unable to init server: Could not connect: Connection refused
+Nov 08 17:28:01 frelon csd[14616]: (gst-plugin-scanner:14618): Clutter-CRITICAL **: Unable to initialize Clutter: Could not initialize 
+Nov 08 17:28:01 frelon csd[14616]: (gst-plugin-scanner:14618): Clutter-Gst-CRITICAL **: Unable to initialize Clutter
+Nov 08 17:28:02 frelon csd[14616]: AVAHI START
+```
+If you check the port 8554 with `netstat -l|grep 8554`, it's listening:
+```
+tcp        0      0 *:8554                  *:*                     LISTEN
+```
+We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
+![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/unboxing_Intel_Aero_Compute_Board_small.jpg)
+
+
 
