@@ -39,15 +39,17 @@ sudo reboot
 ```
 * Check kernel version with `uname -a`, you should see:
 ```
-Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
+  Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
 ```
+  It should have aero in the kernel name.
+
 * To check if the camera drivers are correctly installed, list the video devices with
 ```bash
   ls /dev/video*
 ```
   You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13.
 
-  If you see only 3 video devices, it means you booted the wrong kernel (it should have aero in the name).
+  If you see only 3 video devices, it means you booted the wrong kernel.
 
 ## Additional packages
 
