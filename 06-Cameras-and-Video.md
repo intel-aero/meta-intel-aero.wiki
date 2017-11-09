@@ -22,7 +22,7 @@ _**Note**: It may be possible that video stream is blocked by firewall/VPN. In t
 
 ## [RTSP video streaming using Gstreamer](#rtsp-video-streaming-using-gstreamer)
 
-Intel Aero is proposing 5 RTSP video feeds:
+Intel Aero with Yocto BSP build 1.6 is proposing 5 RTSP video feeds:
 * RealSense R200, HD camera: rtsp://192.168.8.1:8554/video13
 * RealSense R200, depth sensor: rtsp://192.168.8.1:8554/rsdepth
 * RealSense R200, infrared first camera: rtsp://192.168.8.1:8554/rsir
