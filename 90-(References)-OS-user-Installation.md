@@ -30,7 +30,7 @@ sudo reboot
 ```
 ls /dev/video*
 ```
-You should see a list like `/dev/video0  /dev/video1  /dev/video2`
+You should see a list like `/dev/video0  /dev/video1  /dev/video2`. We currently propose drivers for the Intel RealSense R200 camera only.
 
 
 
