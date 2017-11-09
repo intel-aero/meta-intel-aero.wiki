@@ -113,7 +113,7 @@ sudo gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=2000 ! autovideoconve
 This example is for Ubuntu, as we used /dev/video2 for the device.
 
 ## [Control the camera settings](#control-the-camera-settings)
-We'll use the standard V4L2 tools: ``v4l2-ctl --list-devices`` :
+On Ubuntu, we'll use the standard V4L2 tools: ``sudo v4l2-ctl --list-devices`` :
 ```
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
 	/dev/video0
@@ -121,7 +121,7 @@ Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
 	/dev/video2
 ```
 
-List possible controls with ``v4l2-ctl --list-ctrls -d /dev/video2``:
+List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video2``:
 ```
                      brightness (int)    : min=0 max=255 step=1 default=56 value=56
                        contrast (int)    : min=16 max=64 step=1 default=32 value=32
@@ -137,24 +137,24 @@ List possible controls with ``v4l2-ctl --list-ctrls -d /dev/video2``:
                   exposure_auto (menu)   : min=0 max=3 default=3 value=3
               exposure_absolute (int)    : min=1 max=666 step=1 default=1 value=1 flags=inactive
 ```
-And change one, as a test:
+And change a setting, as a test:
 ```
-v4l2-ctl -d /dev/video2 -c brightness=56
+sudo v4l2-ctl -d /dev/video2 -c brightness=56
 ```
 
 ## [gstreamer graphical output](#gstreamer-graphical-output)
 If you are connected to Intel Aero graphically, with a HDMI cable, you can run a graphical tool.
 The simplest tool is gstreamer:
 ```
-gst-launch-1.0 v4l2src device=/dev/video2 ! xvimagesink
+sudo gst-launch-1.0 v4l2src device=/dev/video2 ! xvimagesink
 ```
 You can play around with the settings, like changing to VGA, 30fps:
 ```
-gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
+sudo gst-launch-1.0 v4l2src device=/dev/video2 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
 ```
 
 ## [guvcview](#guvcview)
-For a more user friendly tool, install guvcview with ```apt install guvcview```.
+For a more user friendly tool, install guvcview with ```sudo apt install guvcview```.
 
 
 # [Third party USB cameras](#third-party-usb-cameras)
