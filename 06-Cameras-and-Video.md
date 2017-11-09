@@ -1,6 +1,8 @@
 # [Video streaming](#video-streaming)
 ## [RTSP video streaming using QGroundControl](#rtsp-video-streaming-using-qgroundcontrol)
-If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed. If you're using Ubuntu, it's a [manual installation](). This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
+If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed. This daemon will stream the video feeds over the network with RTSP. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
+
+Instruction on how to install CSD on Ubuntu will come later.
 
 Procedure:
 * Following the calibration procedure, you should have QGroundControl already installed and connected to Intel Aero.
