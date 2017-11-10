@@ -92,7 +92,7 @@ And one from the bottom black and white camera:
 
 ![](/intel-aero/Documents/raw/master/doc_photos/camera_bottom.png)
 
-## [Take a depth/infrared photo](#take-a-rgb-photo)
+## [Take a depth/infrared photo](#take-a-depthinfrared-photo)
 
 You can use the sample tools from the Intel RealSense SDK
 ```bash
