@@ -125,16 +125,25 @@ bat
 We're covering Python programming with Intel RealSense SDK (pyrealsense) with model R200, included in the Intel Aero Ready To Fly Drone. If you have a newer camera like the D430, you'll need [another SDK](90-(References)-OS-user-Installation#intel-realsense-sdk).
 
 ```python
-import pyrealsense as pyrs
-serv = pyrs.Service()
+## setup logging
 import logging
 logging.basicConfig(level = logging.INFO)
 
+## import the package
+import pyrealsense as pyrs
+
+## start the service - also available as context manager
+serv = pyrs.Service()
+
 ## create a device from device id and streams of interest
-cam = serv.Device(device_id = 0, streams = [pyrs.stream.ColorStream(fps = 10)])
+cam = serv.Device(device_id = 0, streams = [pyrs.stream.ColorStream(fps = 60)])
+
+## retrieve 60 frames of data
 for _ in range(60):
     cam.wait_for_frames()
     print(cam.color)
+
+## stop camera and service
 cam.stop()
 serv.stop()
 ```
