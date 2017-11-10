@@ -92,7 +92,65 @@ sudo aerofc-update.sh nuttx-aerofc-v1-default.px4
 ```
 For more details, refer to the [02-Initial-Setup#flashing-the-flight-controller-rtf-only](main setup page).
 
-## Intel's Camera Streaming Daemon
+## Intel RealSense SDK
+
+Different hardware sensors:
+* If you have the Intel Aero Ready To Fly Drone, you have Intel RealSense R200 Camera included.
+* If you buy a third party RealSense Camera, you may have a newer model such as D435.
+
+Different libraries: The R200 requires the `legacy` branch of the SDK, and D435 the main branch.
+
+Different kernel drivers: the kernel driver for Intel RealSense R200 is already included in the Intel Aero repository. Nothing else to do. Do NOT try to install the module from the SDK or with snap.
+
+### Intel RealSense SDK - legacy (for R200)
+```bash
+sudo apt-get install libusb-1.0-0-dev pkg-config libgtk-3-dev libglfw3-dev cmake
+git clone -b legacy --single-branch https://github.com/IntelRealSense/librealsense.git
+cd librealsense
+mkdir build && cd build
+cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=true
+make
+sudo make install
+```
+Test: run `cpp-enumerate-devices` to see if your camera is detected. On the Ready To Fly Drone, you should see:
+```
+Device 0 - Intel RealSense R200:
+ Serial number: 2481009843
+ Firmware version: 1.0.71.06
+ USB Port ID: 2-4
+ Camera info: 
+    DEVICE_NAME         : 	Intel RealSense R200
+    DEVICE_SERIAL_NUMBER: 	2481009843
+    CAMERA_FIRMWARE_VERSION: 	1.0.71.06
+    CAMERA_TYPE         : 	PRQ-Ready
+    OEM_ID              : 	OEM None
+    ISP_FW_VERSION      : 	0x0
+    CONTENT_VERSION     : 	12
+    MODULE_VERSION      : 	4.2.5.0
+    IMAGER_MODEL_NUMBER : 	31
+    CALIBRATION_DATE    : 	2014-07-04 08:18:35 UTC
+    EMITTER_TYPE        : 	Laser Driver 3
+    FOCUS_VALUE         : 	0
+    LENS_TYPE           : 	Newmax 58.9 x 45.9 degs in VGA
+    3RD_LENS_TYPE       : 	Newmax 71.7 x 44.2 degs in 1080p
+    LENS_COATING__TYPE  : 	Visible-light block / IR pass 43 nm width
+    3RD_LENS_COATING_TYPE: 	IR coating
+    NOMINAL_BASELINE    : 	70 mm
+    3RD_NOMINAL_BASELINE: 	58 mm
+ Supported options:                                    min        max       step  default  
+    COLOR_BACKLIGHT_COMPENSATION                       : 0    ... 4           1     1         
+    COLOR_BRIGHTNESS                                   : 0    ... 255         1     56        
+...
+```
+
+To see the output of a camera, use the SDK tools. Examples:
+* `cpp-tutorial-1-depth` (command line)
+* `cpp-capture` (graphical). You should something like:
+
+![RS output](/intel-aero/Documents/raw/master/doc_photos/rs_cpp-capture_chairs.jpg)
+
+
+## Intel Camera Streaming Daemon
 
 We propose you install CSD to stream video with RTSP over the network.
 ```bash
