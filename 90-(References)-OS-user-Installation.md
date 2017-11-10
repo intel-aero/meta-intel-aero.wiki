@@ -84,7 +84,7 @@ That's valid only for the Ready To Fly drone.
 cd /etc/aerofc/px4/
 sudo aerofc-update.sh nuttx-aerofc-v1-default.px4
 ```
-For more details, refer to the [02-Initial-Setup#flashing-the-flight-controller-rtf-only](main setup page).
+For more details, refer to the [main setup page](02-Initial-Setup#flashing-the-flight-controller-rtf-only).
 
 ## Intel RealSense SDK
 
