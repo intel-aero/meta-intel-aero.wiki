@@ -60,6 +60,7 @@ When you're using Yocto, the drone is a DHCP server (and WiFi hotspot). So the d
 Mode = Normal
 Address = 192.168.1.147
 ```
+(my laptop IP is 192.168.1.147 but your IP will be different)
 * restart the router: `sudo systemctl restart mavlink-router`
 * launch QGroundControl on your laptop. It should receive automatically the telemetry feed from the drone.
 * Follow the [setup procedure](02-Initial-Setup) to calibrate your Flight Controller, unless you've done it already.
