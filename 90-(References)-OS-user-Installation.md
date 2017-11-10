@@ -35,8 +35,8 @@ echo 'deb https://download.01.org/aero/deb xenial main' | sudo tee /etc/apt/sour
 wget -qO - https://download.01.org/aero/deb/intel-aero-deb.key | sudo apt-key add -
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
-sudo apt-get install aero-system
+sudo apt-get -y install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
+sudo apt-get -y install aero-system
 sudo reboot
 ```
 
@@ -93,7 +93,7 @@ Different kernel drivers: the kernel driver for Intel RealSense R200 is already 
 ### Intel RealSense SDK - legacy (for R200)
 ```bash
 cd
-sudo apt-get install git libusb-1.0-0-dev pkg-config libgtk-3-dev libglfw3-dev cmake
+sudo apt-get -y install git libusb-1.0-0-dev pkg-config libgtk-3-dev libglfw3-dev cmake
 git clone -b legacy --single-branch https://github.com/IntelRealSense/librealsense.git
 cd librealsense
 mkdir build && cd build
