@@ -236,3 +236,8 @@ Check the port 8554 is listening with `netstat -l|grep 8554`. You should see:
 ```bash
 tcp        0      0 *:8554                  *:*                     LISTEN
 ```
+
+# [Next steps](#next-steps)
+
+You now have a working Ubuntu setup working on Intel Aero.
+If you want to start coding, check the [Autonomous Drone Programming with Python](04-Autonomous-drone-programming-in-Python) page.
