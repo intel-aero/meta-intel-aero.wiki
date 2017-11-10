@@ -5,13 +5,11 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 * what's the general software architecture
 * how to use yocto or ubuntu or the linux OS of choice in a container
 
-On this page, I suppose you're using Ubuntu installed [as described on this page](90-(References)-OS-user-Installation).
-
 # [Installation](#installation)
 
-This page will cover installation on Ubuntu. Install the packages:
+On this page, I suppose you're using Ubuntu installed [as described on this page](90-(References)-OS-user-Installation). Install the packages:
 ```bash
-sudo apt-get install python-pip python-opencv python-opencv-apps python-zbar zbar-tools
+sudo apt-get install python-pip python-opencv python-opencv-apps python-zbar zbar-tools vim-python-jedi vim-python-jedi python-editor eric vim-python
 pip install Cython numpy
 pip install pyrealsense
 ```
