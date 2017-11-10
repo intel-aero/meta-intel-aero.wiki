@@ -250,7 +250,7 @@ Here's the client code, running on Intel Aero:
 import paho.mqtt.client as mqtt
 from dronekit import connect, VehicleMode, LocationGlobalRelative
 import time
-vehicle = connect('tcp:127.0.0.1:5760', wait_ready=True)
+vehicle = connect('tcp:127.0.0.1:5760', wait_ready=False)
 vehicle.mode    = VehicleMode("GUIDED")
 print("Flight Controller Connected")
 
