@@ -121,6 +121,29 @@ cam.stop()
 serv.stop()
 ```
 
+## [Barcodes](#barcodes)
+
+Let's use zbar to detect barcodes from the camera:
+```shell
+sudo apt-get install python-zbar zbar-tools
+```
+
+```python
+from sys import argv
+import zbar
+proc = zbar.Processor()
+proc.parse_config('enable')
+
+# set the correct device number for your system
+device = '/dev/video13'
+if len(argv) > 1:
+    device = argv[1]
+proc.init(device)
+proc.process_one()
+for symbol in proc.results:
+    print 'barcode type=', symbol.type, ' data=', '"%s"' % symbol.data
+
+```
 
 # [Networking](#networking)
 
