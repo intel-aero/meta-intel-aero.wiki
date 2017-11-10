@@ -279,4 +279,4 @@ You can also enable the [video streaming](06-Cameras-and-Video) between the dron
 
 But if you plan to start coding from your workstation on aero over the network, install software on Intel Aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#networking-wifi).
 
-After your first flight, you may want to install Ubuntu if you prefer Ubuntu to Yocto.
+After your first flight, you may want to [install Ubuntu](90-(References)-OS-user-Installation) if you prefer Ubuntu to Yocto.
