@@ -86,7 +86,7 @@ This example is for Ubuntu, as we used /dev/video2 for the device.
 
 Here is an example of a photo of the R200 color camera (resized):
 
-![](/intel-aero/Documents/raw/master/doc_photos/rs_color.png)
+![](/intel-aero/Documents/raw/master/doc_photos/rs_color_intel.png)
 
 And one from the bottom black and white camera:
 
