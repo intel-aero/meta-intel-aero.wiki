@@ -28,17 +28,23 @@ from __future__ import print_function
 
 import pymavlink.mavutil as mavutil
 import sys
+import time
 
 mav = mavutil.mavlink_connection('tcp:127.0.0.1:5760')
 mav.wait_heartbeat()
 mav.mav.command_long_send(mav.target_system, mav.target_component,
                           mavutil.mavlink.MAV_CMD_COMPONENT_ARM_DISARM, 0, 1,
                           0, 0, 0, 0, 0, 0)
-sleep(3)
+time.sleep(3)
 mav.mav.command_long_send(mav.target_system, mav.target_component,
                           mavutil.mavlink.MAV_CMD_COMPONENT_ARM_DISARM, 0, 0,
                           0, 0, 0, 0, 0, 0)
 ```
+The motors should spin for 3 seconds.
+If they don't, it may be because:
+* you have not calibrated your flight controller with QGroundControl
+* the radio remote is not connected
+* your wall power supply does not provide enough power
 
 ## [Hello world in DroneKit](#hello-world-dronekit)
 It’s important to know the basics of MAVLINK, as it the base of all communications with the Flight Controllers.
