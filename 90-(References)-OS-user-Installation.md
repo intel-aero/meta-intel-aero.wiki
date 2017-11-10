@@ -23,7 +23,7 @@ Power on
 * Install Ubuntu as you would on a computer
 * In terms of options:
   * I do not install third party proprietary software (flash, mp3)
-  * I choose to have my session open automatically (it has networking consequences).
+  * I choose to have my session opening automatically (it has networking consequences).
 
 ## Intel repository
 
