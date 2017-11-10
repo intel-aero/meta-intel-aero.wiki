@@ -1,4 +1,4 @@
-# Choice of OSes
+# [Choice of OSes](#choice-of-oses)
 
 Intel is shipping Intel Aero (RTF Drone and Compute Board) with Yocto linux preinstalled and you should download and flash the updated version of this image ([details here](02-Initial-Setup)) to update the hardware when you receive it. This Yocto build is preconfigured and highly customized for Intel Aero.
 
@@ -6,13 +6,13 @@ In parallel to this Intel supported Yocto image, Intel is providing documentatio
 
 Yocto for a Ready-To-Fly experience or Ubuntu for prototyping and development, you have the choice.
 
-# Installing Ubuntu on Intel Aero
+# [Installing Ubuntu on Intel Aero](#installing-ubuntu-on-intel-aero)
 
-## Upgrade Yocto first
+## [Upgrade Yocto first](#upgrade-yocto-first)
 
 To keep it simple, [please upgrade to the latest version of Yocto](02-Initial-Setup) and flash the BIOS, FPGA, Flight Controller. Check everything works, then install Ubuntu. It will replace Yocto and keep the BIOS, FPGA and Flight Controller.
 
-## OS
+## [OS](#os)
 
 * Download [Ubuntu 16.04.3 x64 Desktop](https://www.ubuntu.com/download/desktop/thank-you?country=US&version=16.04.3&architecture=amd64)
 * Create a bootable disk (refer to the Ubuntu documentation)
@@ -25,7 +25,7 @@ Power on
   * I do not install third party proprietary software (flash, mp3)
   * I choose to have my session opening automatically (it has networking consequences).
 
-## Intel repository
+## [Intel Aero repository](#intel-aero-repository)
 
 * Connect Intel Aero to the network with internet access (using Ubuntu's network manager)
 * Open a terminal
@@ -39,14 +39,14 @@ sudo apt-get install aero-system
 sudo reboot
 ```
 
-## Additional packages
+## [Additional packages](#additional-packages)
 
 We propose you install the following packages, as **everything we'll do next depends on them**:
 ```bash
 sudo apt-get install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 ```
 
-## Intel Aero Maintenance tools
+## [Intel Aero Maintenance tools](#intel-aero-maintenance-tools)
 
 ### QGroundControl
 
@@ -86,7 +86,7 @@ sudo aerofc-update.sh nuttx-aerofc-v1-default.px4
 ```
 For more details, refer to the [main setup page](02-Initial-Setup#flashing-the-flight-controller-rtf-only).
 
-## Intel RealSense SDK
+## [Intel RealSense SDK](#intel-realsense-sdk)
 
 Different hardware sensors:
 * If you have the Intel Aero Ready To Fly Drone, you have Intel RealSense R200 Camera included.
@@ -109,7 +109,7 @@ sudo make install
 
 
 
-## Intel Camera Streaming Daemon
+## [Intel Camera Streaming Daemon](#intel-camera-streaming-daemon)
 
 We propose you install CSD to stream video with RTSP over the network.
 ```bash
@@ -148,8 +148,10 @@ tcp        0      0 *:8554                  *:*                     LISTEN
 We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
 ![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
 
-## Checks
+## [Checks](#checks)
+
 ### Kernel version
+
 Check the kernel version with `uname -a`, you should see:
 ```
 Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
@@ -157,6 +159,7 @@ Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x
   It should have aero in the kernel name.
 
 ### Number of video devices
+
 To check if the camera drivers are correctly installed, list the video devices with
 ```bash
 ls /dev/video*
@@ -164,6 +167,7 @@ ls /dev/video*
 You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13. If less than 13, it's a problem (If you see only 3 video devices, it means you booted the wrong kernel).
 
 ### MAVLink router
+
 Check if the system is listening for MAVLink messages on port 5760 thanks to MAVLink router (for the Ready To Fly Drone only):
 ```bash
 netstat -l|grep 5760
