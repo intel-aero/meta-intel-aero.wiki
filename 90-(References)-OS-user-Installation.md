@@ -165,7 +165,10 @@ ls /dev/video*
 ```
 You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13. If less than 13, it's a problem (If you see only 3 video devices, it means you booted the wrong kernel).
 
-The order of devices is also important. Check the details with `sudo v4l2-ctl --list-devices`
+The order of devices is also important. Check the details with
+```
+sudo v4l2-ctl --list-devices
+```
 
 You should see a long listing, including:
 ```
