@@ -9,7 +9,7 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 
 This page will cover installation on Ubuntu. Install the packages:
 ```bash
-sudo apt-get install python-pip
+sudo apt-get install python-pip python-opencv python-opencv-apps python-zbar zbar-tools
 pip install Cython numpy
 pip install pyrealsense
 ```
@@ -102,32 +102,28 @@ bat
 We're covering Python programming with Intel RealSense SDK (pyrealsense) with model R200, included in the Intel Aero Ready To Fly Drone. If you have a newer camera like the D430, you'll need [another SDK](90-(References)-OS-user-Installation#intel-realsense-sdk).
 
 ```python
+import pyrealsense as pyrs
+serv = pyrs.Service()
 import logging
 logging.basicConfig(level = logging.INFO)
 
-import pyrealsense as pyrs
-serv = pyrs.Service()
-
 ## create a device from device id and streams of interest
-cam = serv.Device(device_id = 0, streams = [pyrs.stream.ColorStream(fps = 60)])
-
-## retrieve 60 frames of data
+cam = serv.Device(device_id = 0, streams = [pyrs.stream.ColorStream(fps = 10)])
 for _ in range(60):
     cam.wait_for_frames()
     print(cam.color)
-
-## stop camera and service
 cam.stop()
 serv.stop()
 ```
 
+## [OpenCV and RealSense][#opencv-and-realsense]
+
+You can consider the depth data coming from the RealSense camera as an image, and manipulate it with OpenCV.
+[Here's an example](https://github.com/toinsson/pyrealsense/blob/master/examples/show_cv2.py).
+
 ## [Barcodes](#barcodes)
 
 Let's use zbar to detect barcodes from the camera:
-```shell
-sudo apt-get install python-zbar zbar-tools
-```
-
 ```python
 from sys import argv
 import zbar
