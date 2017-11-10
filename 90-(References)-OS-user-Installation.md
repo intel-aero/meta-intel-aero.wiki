@@ -147,7 +147,7 @@ To see the output of a camera, use the SDK tools. Examples:
 * `cpp-tutorial-1-depth` (command line)
 * `cpp-capture` (graphical). You should something like:
 
-![RS output](/intel-aero/Documents/raw/master/doc_photos/rs_cpp-capture_chairs.jpg)
+![RS output](/intel-aero/Documents/raw/master/doc_photos/rs_cpp-capture_chairs.png)
 
 
 ## Intel Camera Streaming Daemon
