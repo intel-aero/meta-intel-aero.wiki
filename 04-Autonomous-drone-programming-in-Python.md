@@ -62,7 +62,7 @@ Here's the code, still arming the motors for 5 seconds:
 from dronekit import connect, VehicleMode, LocationGlobalRelative
 import time
 
-vehicle = connect('tcp:127.0.0.1:5760', wait_ready=True)
+vehicle = connect('tcp:127.0.0.1:5760', wait_ready=False)
 print "Arming motors:"
 vehicle.mode    = VehicleMode("GUIDED")
 vehicle.armed   = True
