@@ -42,6 +42,8 @@ We propose you install the following packages, as **everything we'll do next dep
 ```bash
 sudo apt-get install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 sudo apt-get install openssh-server python-pip
+pip install Cython numpy
+pip install pyrealsense
 ```
 
 ## Intel Aero Maintenance tools
