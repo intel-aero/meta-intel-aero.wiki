@@ -145,7 +145,7 @@ To re-calibrate the drone using QGroundControl:
 1. Download and install the QGroundControl software application (QGC) onto a laptop. Please read all instructions and release notes for your laptop’s operating system. The Intel Aero Ready to Fly Drone was tested with QGroundControl using a laptop running QGC for Windows*. Support for the Aero Ready to Fly Drone is available in QGroundControl version 3.1.0 and newer.
 
 2. Connect your device running QGC to the Intel Aero Ready to Fly Drone using WiFi:
-   1. The WiFi access point SSID for the drone will appear as "CR_AP_xxxxx" or "Aero-xxxxx" where xxxxx will be the MAC address of the drone. If it's "CR_AP_xxxxx" you have an old version and it's highly recommended to go through the update procedure.
+   1. The WiFi access point SSID for the drone will appear as "Aero-xxxxx" where xxxxx will be the MAC address of the drone.
    2. The passkey for the Aero WiFi access point is “1234567890”.
    3. Disable any firewall or VPN service on the laptop which is running QGC.
 
