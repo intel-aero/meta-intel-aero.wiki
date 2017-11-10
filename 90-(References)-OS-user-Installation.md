@@ -46,6 +46,22 @@ sudo apt-get install openssh-server
 
 ## Intel Aero Maintenance tools
 
+### QGroundControl
+
+QGroundControl is required to calibrate the Flight Controller and useful to pilot the drone.
+
+When you're using Yocto, the drone is a DHCP server (and WiFi hotspot). So the drone knows the IP of your laptop and is able to send the MAVLink telemetry feed to the right IP. But if you're using Ubuntu, you are probably connected to the same network with variable IPs. Get your laptop IP and run on Aero:
+* `sudo mkdir /etc/mavlink-router/config.d`
+* create this file: `/etc/mavlink-router/config.d/qgc.conf` and full it with:
+```
+[UdpEndpoint wifi]
+Mode = Normal
+Address = 192.168.1.147
+```
+* restart the router: `sudo systemctl restart mavlink-router`
+* launch QGroundControl on your laptop. It should receive automatically the telemetry feed from the drone.
+* Follow the [setup procedure](02-Initial-Setup) to calibrate your Flight Controller, unless you've done it already.
+
 ### Get Version
 
 ```bash
