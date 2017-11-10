@@ -144,11 +144,7 @@ Nov 08 17:28:01 frelon csd[14616]: (gst-plugin-scanner:14618): Clutter-CRITICAL 
 Nov 08 17:28:01 frelon csd[14616]: (gst-plugin-scanner:14618): Clutter-Gst-CRITICAL **: Unable to initialize Clutter
 Nov 08 17:28:02 frelon csd[14616]: AVAHI START
 ```
-If you check the port 8554 with `netstat -l|grep 8554`, it's listening:
-```bash
-tcp        0      0 *:8554                  *:*                     LISTEN
-```
-We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
+We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video13`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
 ![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
 
 ## [Checks](#checks)
@@ -219,3 +215,10 @@ To see the output of a camera, use the SDK tools. Examples:
 * `cpp-capture` (graphical). You should something like:
 
 ![RS output](/intel-aero/Documents/raw/master/doc_photos/rs_cpp-capture_chairs.png)
+
+### CSD
+
+Check the port 8554 is listening with `netstat -l|grep 8554`. You should see:
+```bash
+tcp        0      0 *:8554                  *:*                     LISTEN
+```
