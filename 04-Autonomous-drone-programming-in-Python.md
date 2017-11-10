@@ -5,6 +5,8 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 * what's the general software architecture
 * how to use yocto or ubuntu or the linux OS of choice in a container
 
+On this page, I suppose you're using Ubuntu installed [as described on this page](90-(References)-OS-user-Installation).
+
 # [Installation](#installation)
 
 This page will cover installation on Ubuntu. Install the packages:
