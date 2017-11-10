@@ -2,6 +2,7 @@
 * [About Intel Aero](01-About-Intel-Aero)
 * [Initial Setup](02-Initial-Setup)
 * [First Flight](03-First-flight)
+* [Ubuntu installation](90-(References)-OS-user-Installation)
 * [Video course](/intel-aero/Documents/tree/master/course)
 * [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 
@@ -11,7 +12,6 @@
 * [Cameras: Photos and Video](06-Cameras-and-Video)
 
 # References:
-* [Ubuntu installation](90-(References)-OS-user-Installation)
 * [Network-SysAdmin](08-Aero-Network-and-System-Administration)
 * [LTE Modem](91-(References)-LTE-Modems)
 * [Pixhawk link](https://github.com/intel-aero/meta-intel-aero/wiki/93-(References)-Pixhawk-FC)
