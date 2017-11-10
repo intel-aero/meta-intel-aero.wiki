@@ -92,6 +92,13 @@ And one from the bottom black and white camera:
 
 ![](/intel-aero/Documents/raw/master/doc_photos/camera_bottom.png)
 
+## [Take a depth/infrared photo](#take-a-rgb-photo)
+
+You can use the sample tools from the Intel RealSense SDK
+```bash
+cpp-headless
+```
+It will create 4 files from the R200 Camera: color, depth, infrared left, infrared right.
 
 ## [Record video](#record-video)
 let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
