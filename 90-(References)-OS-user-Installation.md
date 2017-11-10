@@ -35,15 +35,9 @@ echo 'deb https://download.01.org/aero/deb xenial main' | sudo tee /etc/apt/sour
 wget -qO - https://download.01.org/aero/deb/intel-aero-deb.key | sudo apt-key add -
 sudo apt-get update
 sudo apt-get upgrade
+sudo apt-get install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 sudo apt-get install aero-system
 sudo reboot
-```
-
-## [Additional packages](#additional-packages)
-
-We propose you install the following packages, as **everything we'll do next depends on them**:
-```bash
-sudo apt-get install gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav ffmpeg v4l-utils
 ```
 
 ## [Intel Aero Maintenance tools](#intel-aero-maintenance-tools)
