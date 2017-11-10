@@ -238,9 +238,9 @@ See3CAM_CU130 (usb-0000:00:14.0-1):
 	/dev/video14
 ...
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
-	/dev/video0
-	/dev/video1
-	/dev/video2
+	/dev/video11
+	/dev/video12
+	/dev/video13
 ```
 
 List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video14``:
