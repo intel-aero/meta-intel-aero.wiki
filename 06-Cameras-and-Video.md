@@ -84,6 +84,15 @@ rs.jpg JPEG 1920x1080 1920x1080+0+0 8-bit sRGB 50.4KB 0.000u 0:00.000
 ```
 This example is for Ubuntu, as we used /dev/video2 for the device.
 
+Here is an example of a photo of the R200 color camera (resized):
+
+![](/intel-aero/Documents/raw/master/doc_photos/rs_color.png)
+
+And one from the bottom black and white camera:
+
+![](/intel-aero/Documents/raw/master/doc_photos/camera_bottom.png)
+
+
 ## [Record video](#record-video)
 let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
 ```
