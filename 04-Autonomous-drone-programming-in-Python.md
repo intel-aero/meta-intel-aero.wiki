@@ -19,13 +19,17 @@ pip install pyrealsense
 With Ubuntu running on Intel Aero, you have a full desktop running locally.
 When you have a keyboard, mouse and hdmi screen connected on Intel Aero, you can launch regular graphical Ubuntu editors (eric, idle, ...). Or you can launch a terminal on your development station and run a command line editor (vim, nano) over ssh.
 
-* example: vim
+* example: vim over ssh
 
+![vim](/intel-aero/Documents/raw/master/doc_photos/python_vim.png)
 
 * example: IDLE
 
+![idle](/intel-aero/Documents/raw/master/doc_photos/python_idle.png)
+
 * example: eric
 
+![eric](/intel-aero/Documents/raw/master/doc_photos/python_eric.png)
 
 # [Flight control](#flight-control)
 ## [Hello world in PyMAVLINK](#hello-world-pymavlink)
