@@ -54,34 +54,27 @@ Using Yocto, open the network video `rtsp://192.168.8.1:8554/video13`.
 _**Note**: It may be possible that video stream is blocked by firewall/VPN. In that case, you may want to disable the firewall/VPN on the host PC_
 
 ## [Network streaming with gstreamer](#network-streaming-with-gstreamer)
-We covered the Camera Streaming Daemon to stream RTSP feeds. But you can also use gstreamer directly to encode (using the GPU) and send video over the network. gstreamer is not as easy to use as CSD but very flexible. Here an example using Ubuntu, launching a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video2), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP (my laptop is 192.168.1.147 and I have a RTSP software ready to receive the video on this machine).
+We covered the Camera Streaming Daemon to stream RTSP feeds. But you can also use gstreamer directly to encode (using the GPU) and send video over the network. gstreamer is not as easy to use as CSD but very flexible. Here an example using Ubuntu, launching a gstreamer command to get video from the RGB sensor of the R200 camera (/dev/video13), select a VGA resolution at 15fps, use the hardware accelerated h264 encoder and send it to my laptop's IP (my laptop is 192.168.1.147 and I have a RTSP software ready to receive the video on this machine).
 ```
-sudo gst-launch-1.0 v4l2src  device=/dev/video2 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
+sudo gst-launch-1.0 v4l2src  device=/dev/video13 do-timestamp=true ! video/x-raw, format=YUY2, width=640, height=480, framerate=15/1 ! autovideoconvert ! vaapih264enc ! rtph264pay !  udpsink host=192.168.1.147 port=5600
 ```
 It is an advanced topic posted for reference, don't worry if it looks too complex you won't need it.
 
 # [Video and photo devices on Intel Aero](#video-and-photo-devices-on-intel-aero)
 
 ## [Linux setup](#linux-setup)
-Let's focus on the Intel RealSense R200 camera included in the Intel Aero Ready-To-Fly Drone. A single R200 camera has 3 feeds. The first two are for depth, the third for RGB. But other than that, it's a standard video device on linux.
-
-* If you're working with Ubuntu 16.04.3, as [installed on this page](90-(References)-OS-user-Installation). You should see the camera as a video device when you run ``ls /dev/video*``:
-```
-/dev/video0  /dev/video1  /dev/video2
-```
-* If you using Yocto, the R200 feeds are `/dev/video[11-13]`.
+Let's focus on the Intel RealSense R200 camera included in the Intel Aero Ready-To-Fly Drone. A single R200 camera has 3 feeds. The first two are for depth, the third for RGB. Other than that, it's a standard video device on linux, and the R200 feeds are `/dev/video[11-13]`.
 
 ## [Take a RGB photo](#take-a-rgb-photo)
 gstreamer is a great tool to work with video devices:
 ```
-sudo gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=1 ! jpegenc ! filesink location="rs.jpg"
+sudo gst-launch-1.0 v4l2src device=/dev/video13 num-buffers=1 ! jpegenc ! filesink location="rs.jpg"
 identify rs.jpg 
 ```
 should see a photo file created with the following FullHD specs:
 ```
 rs.jpg JPEG 1920x1080 1920x1080+0+0 8-bit sRGB 50.4KB 0.000u 0:00.000
 ```
-This example is for Ubuntu, as we used /dev/video2 for the device.
 
 Here is an example of a photo of the R200 color camera (resized):
 
@@ -98,11 +91,23 @@ You can use the sample tools from the Intel RealSense SDK
 cpp-headless
 ```
 It will create 4 files from the R200 Camera: color, depth, infrared left, infrared right.
+```
+There are 1 connected RealSense devices.
+
+Using device 0, an Intel RealSense R200
+    Serial number: 2481009843
+    Firmware version: 1.0.71.06
+Writing cpp-headless-output-DEPTH.png, 480 x 360 pixels
+Writing cpp-headless-output-COLOR.png, 640 x 480 pixels
+Writing cpp-headless-output-INFRARED.png, 480 x 360 pixels
+Writing cpp-headless-output-INFRARED2.png, 480 x 360 pixels
+wrote frames to current working directory.
+```
 
 ## [Record video](#record-video)
-let's use vaapih264enc to take advantage of the hardware accelerated video encoding (Ctrl-C to stop):
+let's use vaapih264enc to take advantage of the hardware accelerated video encoding:
 ```
-sudo gst-launch-1.0 -e v4l2src device=/dev/video2 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
+sudo gst-launch-1.0 -e v4l2src device=/dev/video13 num-buffers=2000 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
 ffmpeg -i encoded_video.mp4
 ```
 you should see as output the specs of the FullHD video encoded:
@@ -119,24 +124,17 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'encoded_video.mp4':
       creation_time   : 2017-11-09 02:01:08
       handler_name    : VideoHandler
 ```
-This example is for Ubuntu, as we used /dev/video2 for the device.
-
-and limit the recording to 2000 frames:
-```
-sudo gst-launch-1.0 v4l2src device=/dev/video2 num-buffers=2000 ! autovideoconvert format=i420 width=1920 height=1080 framerate=30/1 ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=encoded_video.mp4
-```
-This example is for Ubuntu, as we used /dev/video2 for the device.
 
 ## [Control the camera settings](#control-the-camera-settings)
 On Ubuntu, we'll use the standard V4L2 tools: ``sudo v4l2-ctl --list-devices`` :
 ```
 Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
-	/dev/video0
-	/dev/video1
-	/dev/video2
+	/dev/video11
+	/dev/video12
+	/dev/video13
 ```
 
-List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video2``:
+List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video13``:
 ```
                      brightness (int)    : min=0 max=255 step=1 default=56 value=56
                        contrast (int)    : min=16 max=64 step=1 default=32 value=32
@@ -154,18 +152,18 @@ List possible controls with ``sudo v4l2-ctl --list-ctrls -d /dev/video2``:
 ```
 And change a setting, as a test:
 ```
-sudo v4l2-ctl -d /dev/video2 -c brightness=56
+sudo v4l2-ctl -d /dev/video13 -c brightness=56
 ```
 
 ## [gstreamer graphical output](#gstreamer-graphical-output)
 If you are connected to Intel Aero graphically, with a HDMI cable, you can run a graphical tool.
 The simplest tool is gstreamer:
 ```
-sudo gst-launch-1.0 v4l2src device=/dev/video2 ! xvimagesink
+sudo gst-launch-1.0 v4l2src device=/dev/video13 ! xvimagesink
 ```
 You can play around with the settings, like changing to VGA, 30fps:
 ```
-sudo gst-launch-1.0 v4l2src device=/dev/video2 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
+sudo gst-launch-1.0 v4l2src device=/dev/video13 ! video/x-raw,width=640,height=480,framerate=30/1  ! xvimagesink
 ```
 
 ## [guvcview](#guvcview)
