@@ -116,7 +116,7 @@ cam.stop()
 serv.stop()
 ```
 
-## [OpenCV and RealSense][#opencv-and-realsense]
+## [OpenCV and RealSense](#opencv-and-realsense)
 
 You can consider the depth data coming from the RealSense camera as an image, and manipulate it with OpenCV.
 [Here's an example](https://github.com/toinsson/pyrealsense/blob/master/examples/show_cv2.py).
