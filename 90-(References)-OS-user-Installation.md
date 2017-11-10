@@ -165,6 +165,17 @@ ls /dev/video*
 ```
 You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13. If less than 13, it's a problem (If you see only 3 video devices, it means you booted the wrong kernel).
 
+The order of devices is also important. Check the details with `sudo v4l2-ctl --list-devices`
+
+You should see a long listing, including:
+```
+Intel RealSense 3D Camera R200 (usb-0000:00:14.0-4):
+	/dev/video11
+	/dev/video12
+	/dev/video13
+```
+R200 should have the devices 11, 12, 13.
+
 ### MAVLink router
 
 Check if the system is listening for MAVLink messages on port 5760 thanks to MAVLink router (for the Ready To Fly Drone only):
