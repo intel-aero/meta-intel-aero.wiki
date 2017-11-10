@@ -99,7 +99,7 @@ Different kernel drivers: the kernel driver for Intel RealSense R200 is already 
 ### Intel RealSense SDK - legacy (for R200)
 ```bash
 cd
-sudo apt-get install libusb-1.0-0-dev pkg-config libgtk-3-dev libglfw3-dev cmake
+sudo apt-get install git libusb-1.0-0-dev pkg-config libgtk-3-dev libglfw3-dev cmake
 git clone -b legacy --single-branch https://github.com/IntelRealSense/librealsense.git
 cd librealsense
 mkdir build && cd build
