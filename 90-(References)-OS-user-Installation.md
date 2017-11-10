@@ -35,31 +35,6 @@ sudo apt-get upgrade
 sudo apt-get install aero-system
 sudo reboot
 ```
-## Checks
-### Kernel version
-Check the kernel version with `uname -a`, you should see:
-```
-Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
-```
-  It should have aero in the kernel name.
-
-### Number of video devices
-To check if the camera drivers are correctly installed, list the video devices with
-```bash
-ls /dev/video*
-```
-You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13. If less than 13, it's a problem (If you see only 3 video devices, it means you booted the wrong kernel).
-
-### MAVLink router
-Check if the system is listening for MAVLink messages on port 5760 thanks to MAVLink router (for the Ready To Fly Drone only):
-```bash
-netstat -l|grep 5760
-```
-you should see:
-```
-tcp        0      0 *:5760                  *:*                     LISTEN     
-```
-If not, it's a problem. (You may have booted the wrong kernel, or something else is wrong)
 
 ## Additional packages
 
@@ -112,42 +87,7 @@ cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=true
 make
 sudo make install
 ```
-Test: run `cpp-enumerate-devices` to see if your camera is detected. On the Ready To Fly Drone, you should see:
-```
-Device 0 - Intel RealSense R200:
- Serial number: 2481009843
- Firmware version: 1.0.71.06
- USB Port ID: 2-4
- Camera info: 
-    DEVICE_NAME         : 	Intel RealSense R200
-    DEVICE_SERIAL_NUMBER: 	2481009843
-    CAMERA_FIRMWARE_VERSION: 	1.0.71.06
-    CAMERA_TYPE         : 	PRQ-Ready
-    OEM_ID              : 	OEM None
-    ISP_FW_VERSION      : 	0x0
-    CONTENT_VERSION     : 	12
-    MODULE_VERSION      : 	4.2.5.0
-    IMAGER_MODEL_NUMBER : 	31
-    CALIBRATION_DATE    : 	2014-07-04 08:18:35 UTC
-    EMITTER_TYPE        : 	Laser Driver 3
-    FOCUS_VALUE         : 	0
-    LENS_TYPE           : 	Newmax 58.9 x 45.9 degs in VGA
-    3RD_LENS_TYPE       : 	Newmax 71.7 x 44.2 degs in 1080p
-    LENS_COATING__TYPE  : 	Visible-light block / IR pass 43 nm width
-    3RD_LENS_COATING_TYPE: 	IR coating
-    NOMINAL_BASELINE    : 	70 mm
-    3RD_NOMINAL_BASELINE: 	58 mm
- Supported options:                                    min        max       step  default  
-    COLOR_BACKLIGHT_COMPENSATION                       : 0    ... 4           1     1         
-    COLOR_BRIGHTNESS                                   : 0    ... 255         1     56        
-...
-```
 
-To see the output of a camera, use the SDK tools. Examples:
-* `cpp-tutorial-1-depth` (command line)
-* `cpp-capture` (graphical). You should something like:
-
-![RS output](/intel-aero/Documents/raw/master/doc_photos/rs_cpp-capture_chairs.png)
 
 
 ## Intel Camera Streaming Daemon
@@ -188,3 +128,68 @@ tcp        0      0 *:8554                  *:*                     LISTEN
 ```
 We have started CSD without configuring it manually: it will find the video devices automatically and propose feeds. As a test, use VLC on your computer and open the video2 feed `rtsp://192.168.1.4:8554/video2`. On my network, Intel Aero has IP 192.168.1.4 but yours will be different of course (type `ifconfig wlp1s0` to see your IP).
 ![VLC RTSP](/intel-aero/Documents/raw/master/doc_photos/vlc_rtsp.png)
+
+## Checks
+### Kernel version
+Check the kernel version with `uname -a`, you should see:
+```
+Linux frelon 4.4.76-aero-1.2 #1 SMP PREEMPT Mon Nov 6 19:42:57 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
+```
+  It should have aero in the kernel name.
+
+### Number of video devices
+To check if the camera drivers are correctly installed, list the video devices with
+```bash
+ls /dev/video*
+```
+You should see a list like `/dev/video0  /dev/video1  /dev/video2 ...` up to 13. If less than 13, it's a problem (If you see only 3 video devices, it means you booted the wrong kernel).
+
+### MAVLink router
+Check if the system is listening for MAVLink messages on port 5760 thanks to MAVLink router (for the Ready To Fly Drone only):
+```bash
+netstat -l|grep 5760
+```
+you should see:
+```
+tcp        0      0 *:5760                  *:*                     LISTEN     
+```
+If not, it's a problem. (You may have booted the wrong kernel, or something else is wrong)
+
+### RealSense
+
+Test: run `cpp-enumerate-devices` to see if your camera is detected. On the Ready To Fly Drone, you should see:
+```
+Device 0 - Intel RealSense R200:
+ Serial number: 2481009843
+ Firmware version: 1.0.71.06
+ USB Port ID: 2-4
+ Camera info: 
+    DEVICE_NAME         : 	Intel RealSense R200
+    DEVICE_SERIAL_NUMBER: 	2481009843
+    CAMERA_FIRMWARE_VERSION: 	1.0.71.06
+    CAMERA_TYPE         : 	PRQ-Ready
+    OEM_ID              : 	OEM None
+    ISP_FW_VERSION      : 	0x0
+    CONTENT_VERSION     : 	12
+    MODULE_VERSION      : 	4.2.5.0
+    IMAGER_MODEL_NUMBER : 	31
+    CALIBRATION_DATE    : 	2014-07-04 08:18:35 UTC
+    EMITTER_TYPE        : 	Laser Driver 3
+    FOCUS_VALUE         : 	0
+    LENS_TYPE           : 	Newmax 58.9 x 45.9 degs in VGA
+    3RD_LENS_TYPE       : 	Newmax 71.7 x 44.2 degs in 1080p
+    LENS_COATING__TYPE  : 	Visible-light block / IR pass 43 nm width
+    3RD_LENS_COATING_TYPE: 	IR coating
+    NOMINAL_BASELINE    : 	70 mm
+    3RD_NOMINAL_BASELINE: 	58 mm
+ Supported options:                                    min        max       step  default  
+    COLOR_BACKLIGHT_COMPENSATION                       : 0    ... 4           1     1         
+    COLOR_BRIGHTNESS                                   : 0    ... 255         1     56        
+...
+```
+
+To see the output of a camera, use the SDK tools. Examples:
+* `cpp-tutorial-1-depth` (command line)
+* `cpp-capture` (graphical). You should something like:
+
+![RS output](/intel-aero/Documents/raw/master/doc_photos/rs_cpp-capture_chairs.png)
