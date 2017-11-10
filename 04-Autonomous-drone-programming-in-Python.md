@@ -5,6 +5,15 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 * what's the general software architecture
 * how to use yocto or ubuntu or the linux OS of choice in a container
 
+# [Installation](#installation)
+
+This page will cover installation on Ubuntu. Install the packages:
+```bash
+sudo apt-get install python-pip
+pip install Cython numpy
+pip install pyrealsense
+```
+
 # [Flight control](#flight-control)
 ## [Hello world in PyMAVLINK](#hello-world-pymavlink)
 Here's a simple python script using the basic pymavlink wrapper to arm the motors for 3 seconds.
@@ -85,6 +94,33 @@ arm throttle
 disarm
 bat
 ```
+
+# [Cameras](#cameras)
+
+## [Intel RealSense](#intel-realsense)
+
+We're covering Python programming with Intel RealSense SDK (pyrealsense) with model R200, included in the Intel Aero Ready To Fly Drone. If you have a newer camera like the D430, you'll need [another SDK](90-(References)-OS-user-Installation#intel-realsense-sdk).
+
+```python
+import logging
+logging.basicConfig(level = logging.INFO)
+
+import pyrealsense as pyrs
+serv = pyrs.Service()
+
+## create a device from device id and streams of interest
+cam = serv.Device(device_id = 0, streams = [pyrs.stream.ColorStream(fps = 60)])
+
+## retrieve 60 frames of data
+for _ in range(60):
+    cam.wait_for_frames()
+    print(cam.color)
+
+## stop camera and service
+cam.stop()
+serv.stop()
+```
+
 
 # [Networking](#networking)
 
