@@ -114,6 +114,7 @@ sudo make install
 
 We propose you install CSD to stream video with RTSP over the network.
 ```bash
+cd
 sudo apt install autoconf automake autogen git libavahi-client-dev libavahi-core-dev libavahi-glib-dev gstreamer-1.0 libgstreamer-plugins-base1.0-dev libgstrtspserver-1.0-dev libtool
 git clone https://github.com/01org/camera-streaming-daemon.git
 cd camera-streaming-daemon
@@ -124,6 +125,7 @@ sudo make install
 sudo systemctl start csd
 sudo systemctl status csd
 sudo systemctl enable csd
+cd
 ```
 You should see something like:
 ```bash
