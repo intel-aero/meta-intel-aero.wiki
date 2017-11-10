@@ -21,6 +21,9 @@ Power on
 * Type ESC to enter the BIOS
 * Select boot manager, select your USB key and press Enter
 * Install Ubuntu as you would on a computer
+* In terms of options:
+  * I do not install third party proprietary software (flash, mp3)
+  * I choose to have my session open automatically (it has networking consequences).
 
 ## Intel repository
 
