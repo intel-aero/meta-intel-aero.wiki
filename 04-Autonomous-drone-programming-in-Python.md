@@ -5,14 +5,27 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 * what's the general software architecture
 * how to use yocto or ubuntu or the linux OS of choice in a container
 
-# [Installation](#installation)
+## [Installation](#installation)
 
 On this page, I suppose you're using Ubuntu installed [as described on this page](90-(References)-OS-user-Installation). Install the packages:
 ```bash
-sudo apt-get install python-pip python-opencv python-opencv-apps python-zbar zbar-tools vim-python-jedi vim-python-jedi python-editor eric vim-python
+sudo apt-get install python-pip python-opencv python-opencv-apps python-zbar zbar-tools vim-python-jedi vim-python-jedi python-editor eric idle vim-nox-py2
 pip install Cython numpy
 pip install pyrealsense
 ```
+
+## [Local / Remote editing](#)
+
+With Ubuntu running on Intel Aero, you have a full desktop running locally.
+When you have a keyboard, mouse and hdmi screen connected on Intel Aero, you can launch regular graphical Ubuntu editors (eric, idle, ...). Or you can launch a terminal on your development station and run a command line editor (vim, nano) over ssh.
+
+* example: vim
+
+
+* example: IDLE
+
+* example: eric
+
 
 # [Flight control](#flight-control)
 ## [Hello world in PyMAVLINK](#hello-world-pymavlink)
