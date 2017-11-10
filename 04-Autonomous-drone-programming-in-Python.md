@@ -200,7 +200,7 @@ from websocket_server import WebsocketServer
 import re
 from dronekit import connect, VehicleMode, LocationGlobalRelative
 import time
-vehicle = connect('tcp:127.0.0.1:5760', wait_ready=True)
+vehicle = connect('tcp:127.0.0.1:5760', wait_ready=False)
 vehicle.mode    = VehicleMode("GUIDED")
 print("Flight Controller Connected")
 def new_client(client, server):
