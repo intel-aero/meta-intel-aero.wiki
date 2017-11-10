@@ -144,8 +144,7 @@ for symbol in proc.results:
     print 'barcode type=', symbol.type, ' data=', '"%s"' % symbol.data
 
 ```
-And here's a [test sheet with various sizes of barcodes](/intel-aero/Documents/raw/master/doc_photos/barcode_test.png)
-).
+And here's a [test sheet with various sizes of barcodes](/intel-aero/Documents/raw/master/doc_photos/barcode_test.png).
 
 # [Networking](#networking)
 
