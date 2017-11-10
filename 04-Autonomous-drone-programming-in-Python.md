@@ -5,7 +5,8 @@ Please check our [online course](https://github.com/intel-aero/Documents/tree/ma
 * what's the general software architecture
 * how to use yocto or ubuntu or the linux OS of choice in a container
 
-# [Hello world in PyMAVLINK](#hello-world-pymavlink)
+# [Flight control](#flight-control)
+## [Hello world in PyMAVLINK](#hello-world-pymavlink)
 Here's a simple python script using the basic pymavlink wrapper to arm the motors for 3 seconds.
 Arming the motors is the simplest action we can test to show everything is connected.
 Note: we're using `tcp:127.0.0.1:5760` to connect to the flight controller, as we'll do for all the following examples.
@@ -30,7 +31,7 @@ mav.mav.command_long_send(mav.target_system, mav.target_component,
                           0, 0, 0, 0, 0, 0)
 ```
 
-# [Hello world in DroneKit](#hello-world-dronekit)
+## [Hello world in DroneKit](#hello-world-dronekit)
 It’s important to know the basics of MAVLINK, as it the base of all communications with the Flight Controllers.
 But coding frames with python-mavlink is not developer friendly.
 DroneKit, developed by [3D Robotics](http://3drobotics.com), is one of the friendly python abstractions available under Apache v2 Licence : [python.dronekit.io](http://python.dronekit.io) 
@@ -60,7 +61,7 @@ vehicle.armed   = False
 
 ```
 
-# [Hello world in PyMAVProxy](#hello-world-PyMAVProxy)
+## [Hello world in PyMAVProxy](#hello-world-PyMAVProxy)
 
 On top of being a developer friendly layer on top of MAVLINK, MAVProxy was designed to bridge the gap between programming-only libraries like DroneKit and graphical-only tools like QGroundControl.
 Check: [ardupilot.github.io/MAVProxy](http://ardupilot.github.io/MAVProxy)
@@ -85,7 +86,9 @@ disarm
 bat
 ```
 
-# [Networked drone in WebSockets](#network-ws)
+# [Networking](#networking)
+
+## [Networked drone in WebSockets](#network-ws)
 Please refer to the module `D2 - Software - Networked Drone` of the course for more information about the following codes.
 
 __UNPLUG THE PROPELLERS BEFORE RUNNING THIS CODE. WE INSIST.__
@@ -141,7 +144,7 @@ result = ws.recv()
 print("Received '%s'" % result)
 ws.close()
 ```
-# [Networked drone in MQTT](#network-mqtt)
+## [Networked drone in MQTT](#network-mqtt)
 Please refer to the module `D2 - Software - Networked Drone` of the course for more information about the following codes.
 
 To install the Python MQTT API on Intel Aero (should be there already):
