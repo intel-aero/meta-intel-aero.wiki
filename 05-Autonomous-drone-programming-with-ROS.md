@@ -21,6 +21,7 @@ sudo rosdep init
 rosdep update
 echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
+sudo geographiclib-get-geoids egm96-5
 ```
 # [Launching](#launching)
 
@@ -28,6 +29,7 @@ source ~/.bashrc
 roscore &
 roscd realsense_camera
 roslaunch realsense_camera r200_nodelet_default.launch &
+rosrun mavros mavros_node _fcu_url:=tcp://127.0.0.1:5760 _system_id:=2 &
 ```
 
 # [Visualization with rviz](#visualization-with-rviz)
