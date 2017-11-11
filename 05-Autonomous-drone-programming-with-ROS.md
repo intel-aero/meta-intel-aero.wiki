@@ -78,3 +78,14 @@ When you move, odometry is computed visually and a larger 3D model of the room i
 
 ![](https://raw.githubusercontent.com/intel-aero/Documents/master/doc_photos/ros_slam.png)
 
+# [Computer Vision with VISP](#computer-vision-with-visp)
+
+You have access to the camera and depth data, you're free to develop your own code.
+If you want to go higher, use OpenCV.
+And if you need a very high level computer vision library, use VISP. With VISP, you can perform tasks like model based tracking.
+
+[Demo videos are available on their video feed](https://www.youtube.com/user/VispTeam).
+
+
+
+
