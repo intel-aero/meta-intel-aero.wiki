@@ -59,7 +59,6 @@ you can also try realsenseRvizConfiguration2.rviz and realsenseRvizConfiguration
 # [SLAM with RTAB](#slam-with-RTAB)
 A SLAM library is provided by [RTAB-Map](http://wiki.ros.org/rtabmap_ros).
 ```
-roscore &
 roscd realsense_camera
 roslaunch realsense_camera r200_nodelet_rgbd.launch &
 roslaunch rtabmap_ros rgbd_mapping.launch rtabmap_args:="--delete_db_on_start" depth_registered_topic:=/camera/depth_registered/sw_registered/image_rect_raw
