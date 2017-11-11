@@ -3,7 +3,6 @@
 * [Initial Setup](02-Initial-Setup)
 * [First Flight](03-First-flight)
 * [Ubuntu installation](90-(References)-OS-user-Installation)
-* [Video course](/intel-aero/Documents/tree/master/course)
 * [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 
 # Programming:
