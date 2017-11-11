@@ -1,6 +1,10 @@
+# [Networking: LTE](#networking-lte)
+
+Please refer to the [Enabling LTE Modems page](90-(References)-Enabling-LTE-Modems). You will need firmware 1.6.0 or newer with ALL PARTS FLASHED (BIOS, ...).
+
 # [Networking: WiFi](#networking-wifi)
 
-By default, Intel Aero is shipping with Yocto installed and is proposing an access point with SSID Aero-<MAC> (where <MAC> is the MAC address of Intel Aero) and password 1234567890. IP of Intel Aero is 192.168.8.1. You can ssh to this IP address with login root and no password.
+With Yocto: By default, Intel Aero is shipping with Yocto installed and is proposing an access point with SSID Aero-<MAC> (where <MAC> is the MAC address of Intel Aero) and password 1234567890. IP of Intel Aero is 192.168.8.1. You can ssh to this IP address with login root and no password.
 
 If you want Intel Aero to join a WiFi network in client mode, here is the procedure:
 ```
@@ -12,11 +16,7 @@ nmcli dev wifi
 nmcli dev wifi connect <network name> password <password>
 ```
 
-If you install Ubuntu manually on Intel Aero, it will work in client mode by default. You can join a WiFi network using the typical network manager tools.
-
-# [Networking: LTE](#networking-lte)
-
-Please refer to the [Enabling LTE Modems page](90-(References)-Enabling-LTE-Modems). You will need firmware 1.6.0 or newer with ALL PARTS FLASHED (BIOS, ...).
+With Ubuntu*: If you install Ubuntu* manually on Intel Aero, it will work in client mode by default. You can join a WiFi network using the typical network manager tools.
 
 # [Networking: Access Point Wifi](#networking-access-point-wifi)
 Please refer to the module `C2 - Lab Setup - Network and ssh` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
@@ -32,23 +32,19 @@ ssh root@192.168.8.1
 ```
 
 After connecting to Aero it's advised to change the passkey and ssid by using the following commands:
-
 ```bash
 nmcli c modify hotspot 802-11-wireless-security.psk <new passkey>
 nmcli c modify hotspot 802-11-wireless.ssid <new ssid>
 ```
 
 Need to restart NetworkManager with below command to take effect of new SSID
-
 ```bash
 systemctl restart NetworkManager
 ```
-
 You can also edit the configuration file in /etc/NetworkManager/system-connections/hotspot.
 
-On macOS and Linux it's possible to use the link-local name rather than fixed IP. Refer to the documentation of your distro on how to enable it; it's enabled by default on Fedora and [Archlinux's documentation](https://wiki.archlinux.org/index.php/avahi#Hostname_resolution)
+On macOS and Linux it's possible to use the `link-local` name rather than fixed IP 192.168.8.1. Refer to the documentation of your distro on how to enable it; it's enabled by default on Fedora and [Archlinux's documentation](https://wiki.archlinux.org/index.php/avahi#Hostname_resolution)
 works on several Linux distributions and macOS:
-
 ```bash
 ssh root@intel-aero.local
 ```
@@ -82,7 +78,7 @@ With this configuration it will try to autoconnect to this network every time yo
 
 ## Switch WiFi back to Access Point mode
 
-In case you switched the interface to work in client (e.g. to connect to the Internet) mode you may get it back in AP mode with the following commands:
+With Yocto: In case you switched the interface to work in client (e.g. to connect to the Internet) mode you may get it back in AP mode with the following commands:
 ```
 nmcli c up hotspot
 Connection successfully activated (D-Bus active path: ... 
@@ -100,11 +96,23 @@ reboot
 
 The board will reboot and re-configure itself with default configuration.
 
+# [UART speed between Intel Aero Compute Board and Intel Aero Flight Controller](#uart-speed-between-intel-aero-compute-board-and-intel-aero-flight-controller)
+
+This changes the baudrate that communicates between the Intel Aero Flight Controller and the Intel Aero Computer Board. In order to get a reliable communication there are some changes on the Linux side that's done here and will be part of a new version in future. Without upgrading the distro/packages these are the equivalent instructions:
+
+* Add this line to the `/lib/systemd/system/mavlink-router.service` under `[Service]` section:
+```
+ExecStartPre=/bin/bash -c 'echo 4 > /sys/class/tty/ttyS1/rx_trig_bytes'
+```
+* Change baudrate of the uart port for mavlink-router in `/etc/mavlink-router/main.conf`
+* Change baudrate of the update script in `/usr/sbin/aerofc-update.sh`
+
+
 # [SysAdmin: Docker Introduction](#sysadmin-docker-intro)
-Please refer to the module `D3 - Software - Docker containers` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
+If you are using Yocto but would like to deploy a separate OS on top of Yocto, you can use a docker image of this OS. But remember you can also use [Ubuntu* and install it manually on Intel Aero](90-(References)-OS-user-Installation). Docker is an advanced and complex topic, use at your risk.
 
 Intel Aero is shipped with a Yocto Linux build: Yocto is great as an embedded build system for professionals, including in the aeronautics sector where it is widely used.
-But it is not very friendly for rapid prototyping: Some may prefer an OS like Ubuntu Linux https://www.ubuntu.com (Copyright 2017 Canonical) or Debian.
+But it is not very friendly for rapid prototyping: Some may prefer an OS like Ubuntu*.
 
 There’s several possible mechanisms to create this separation and choice of OS for deployment. On Intel Aero we support containers. A container is a set of resources (cpu, memory ...) allocated to a set of processes. It’s a lot like a virtual machine but much lighter and efficient as it works at the process level and not the OS level.
 It is very popular in the server world, where the toolbox Docker is allowing you to create development environments on your station (Linux, Mac, Windows) and migrate them to servers seamlessly.
@@ -115,7 +123,7 @@ Here's how to get started:
 The `docker` command line tool allow the management of containers.
 The `run` command with parameters `--interactive (-i)` and `--tty (-t)` opens a console session within
 the container environment. The run command requires a docker image name in order to create
-a new container. The following example shows the execution of a container based on Ubuntu
+a new container. The following example shows the execution of a container based on Ubuntu*
 16.04:
 
 ```bash
@@ -125,7 +133,7 @@ docker run --privileged -it ubuntu:16.04
 The parameter `--privileged` grants full access to host devices.
 Notice the first execution of run will download a docker image to satisfy the request for a new
 container.
-After that, an Ubuntu 16.04 environment will be available, providing commands such as apt for
+After that, an Ubuntu* 16.04 environment will be available, providing commands such as apt for
 package management, etc.
 To exit a container, simply use Ctrl+d or execute the exit ​command. When you exit a container,
 all of the modifications you have done inside *will be lost* unless you explicitly save the state
@@ -152,6 +160,8 @@ container
 
 ### Container network connectivity
 
+If you are using Yocto but would like to deploy a separate OS on top of Yocto, you can use a docker image of this OS. But remember you can also use Ubuntu* and install it manually on Intel Aero. Docker is an advanced and complex topic, use at your risk.
+
 To allow docker to forward IPv4 and thus allow a container to communicate with the network, you can choose between:
 
 1. **enable ip_forward by default** so all containers will have access to the network: `sysctl -w net.ipv4.ip_forward=1` in the root console
@@ -162,10 +172,11 @@ Also, you might want to allow other machines in the **local network to have acce
 
 
 # [SysAdmin: Docker Network Server](#sysadmin-docker-network-server)
-Please refer to the module `D3 - Software - Docker containers` [of the course](https://github.com/intel-aero/Documents/tree/master/course) for more details. Here are the basic facts:
+
+If you are using Yocto but would like to deploy a separate OS on top of Yocto, you can use a docker image of this OS. But remember you can also use Ubuntu* and install it manually on Intel Aero. Docker is an advanced and complex topic, use at your risk.
 
 As seen in the previous example, you can instantiate a live image from a downloaded image and modify it on the fly. But you can also define one programmatically.
-In this example, I'll build an image based on Ubuntu 16.04, will add openssh-server and set a default password.
+In this example, I'll build an image based on Ubuntu* 16.04, will add openssh-server and set a default password.
 I will then instantiate this image with the right settings to listen to a network port on Intel Aero. Users will then be able to access the docker running on Intel Aero from the network with ssh. Check the course to understand the details.
 
 First, create a file called `Dockerfile`:
@@ -187,7 +198,7 @@ Then launch the creation process:
 ```
 docker build -t "guermonprez/aero-demo" .
 ```
-It will download the Ubuntu docker, if needed. Then run `apt-get install` and all the commands.
+It will download the Ubuntu* docker, if needed. Then run `apt-get install` and all the commands.
 Instantiate the container, listening on port 2222:
 ```
 docker run -d --name aero-demo -h aero-demo -p 2222:22 guermonprez/aero-demo
@@ -199,7 +210,7 @@ docker exec -i -t aero-demo bash
 Or a ssh connection from your station, first to the Yocto layer:
 (change the IP to reflect the drone's IP on YOUR NETWORK)
 `ssh root@192.168.0.13`
-Then to the docker instance (here ubuntu):
+Then to the docker instance (here ubuntu*):
 ```
 ssh root@192.168.0.13 -p 2222
 ```
@@ -217,8 +228,10 @@ docker rmi guermonprez/aero-demo
 ```
 
 # [SysAdmin: Docker ROS](#sysadmin-docker-ros)
-As seen in the module `B4 - Architecture - Software Architecture` of the course, ROS is important and a popular choice in education.
-We'll run ROS from a reference docker image called `ros`. It is based on Ubuntu.
+
+If you are using Yocto but would like to deploy a separate OS on top of Yocto, you can use a docker image of this OS. But remember you can also use Ubuntu* and install it manually on Intel Aero. Docker is an advanced and complex topic, use at your risk.
+
+We'll run ROS from a reference docker image called `ros`. It is based on Ubuntu*.
 ```
 docker run -it --name aero-ros -h aero-ros --privileged ros
 ```
@@ -280,17 +293,5 @@ scp left00* paulguermonprez@192.168.0.12:~/
 And display the image in your home folder.
 
 We now have a working ROS container, with Intel RealSense working.
-
-# [UART speed between Intel Aero Compute Board and Intel Aero Flight Controller](#uart-speed-between-intel-aero-compute-board-and-intel-aero-flight-controller)
-
-This changes the baudrate that communicates between the Intel Aero Flight Controller and the Intel Aero Computer Board. In order to get a reliable communication there are some changes on the Linux side that's done here and will be part of a new version in future. Without upgrading the distro/packages these are the equivalent instructions:
-
-* Add this line to the `/lib/systemd/system/mavlink-router.service` under `[Service]` section:
-```
-ExecStartPre=/bin/bash -c 'echo 4 > /sys/class/tty/ttyS1/rx_trig_bytes'
-```
-* Change baudrate of the uart port for mavlink-router in `/etc/mavlink-router/main.conf`
-* Change baudrate of the update script in `/usr/sbin/aerofc-update.sh`
-
 
 
