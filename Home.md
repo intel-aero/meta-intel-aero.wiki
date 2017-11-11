@@ -17,9 +17,7 @@
 ### [First flight](03-First-flight)
 * First flight with the remote
 
-### [Video course](/intel-aero/Documents/tree/master/course)
-* Formats: Youtube playlist, slides, pdfs
-* OpenSource: CreativeCommons-BY
+### [References: Installing Ubuntu*](90-(References)-Ubuntu)
 
 ### [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
@@ -45,8 +43,6 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 # References
 
-### [References: Installing Ubuntu*](90-(References)-Ubuntu)
-
 ### [Network and System Administration](08-Aero-Network-and-System-Administration)
 * LTE Modem Integration
 * Wifi modes: access point, client mode for internet access
@@ -65,4 +61,9 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 ### [External documentations](99-External-Links)
 
 ### [Software Release Notes](98-Software-Release-Notes)
+
+### [Video course](/intel-aero/Documents/tree/master/course)
+* Formats: Youtube playlist, slides, pdfs
+* OpenSource: CreativeCommons-BY
+
 
