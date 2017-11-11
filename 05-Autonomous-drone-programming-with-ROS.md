@@ -28,7 +28,7 @@ sudo geographiclib-get-geoids egm96-5
 ```bash
 roscore &
 roscd realsense_camera
-roslaunch realsense_camera r200_nodelet_default.launch &
+roslaunch realsense_camera r200_nodelet_rgbd.launch &
 rosrun mavros mavros_node _fcu_url:=tcp://127.0.0.1:5760 _system_id:=2 &
 ```
 if you ask for the list of topics, with `rostopic list`, you'll get:
@@ -52,7 +52,7 @@ it means you have both RealSense and MAVlink topics available.
 After you launched ROS, use rossun rviz to see the RealSense output:
 ```
 roscd realsense_camera
-rosrun rviz rviz -d rviz/realsenseRvizConfiguration1.rviz
+rosrun rviz rviz -d rviz/realsense_rgbd_pointcloud.rviz
 ```
 you can also try realsenseRvizConfiguration2.rviz and realsenseRvizConfiguration3.rviz.
 
