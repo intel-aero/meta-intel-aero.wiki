@@ -1,7 +1,7 @@
 # [Why ROS](#why-ros)
 
 ROS, or Robotic Operating System, is an open source stack for robotics.
-It runs on multiple OSes, but we'll cover installing ROS-kinetic on Ubuntu ([Installation described here](90-(References)-OS-user-Installation)).
+It runs on multiple OSes, but we'll cover installing ROS-kinetic on Ubuntu* ([OS installation described here](90-(References)-OS-user-Installation)).
 
 After that, you're in familiar territory. You can run ROS commands as you're used to. Intel Aero has 2 ROS nodes of interest:
 * communicate with the flight controller using the [MAVROS node](http://wiki.ros.org/mavros). MAVROS is designed to work with MAVLINK compatible flight controllers, like Intel Aero Flight Controller with PX4 or Arudpilot stacks.
