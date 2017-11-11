@@ -31,10 +31,27 @@ roscd realsense_camera
 roslaunch realsense_camera r200_nodelet_default.launch &
 rosrun mavros mavros_node _fcu_url:=tcp://127.0.0.1:5760 _system_id:=2 &
 ```
+if you ask for the list of topics, with `rostopic list`, you'll get:
+```
+/camera/color/camera_info
+/camera/color/image_raw/compressed
+/camera/depth/image_raw/compressed
+/camera/ir/image_raw/compressed
+/camera/ir2/image_raw/compressed
+/mavlink/from
+/mavlink/to
+/mavros/actuator_control
+/mavros/adsb/send
+/mavros/adsb/vehicle
+/mavros/altitude
+/mavros/battery
+```
+it means you have both RealSense and MAVlink topics available.
 
 # [Visualization with rviz](#visualization-with-rviz)
-After you launched ROS, use rossun rviz:
+After you launched ROS, use rossun rviz to see the RealSense output:
 ```
+roscd realsense_camera
 rosrun rviz rviz -d rviz/realsenseRvizConfiguration1.rviz
 ```
 you can also try realsenseRvizConfiguration2.rviz and realsenseRvizConfiguration3.rviz.
