@@ -18,7 +18,7 @@ Refer to the [links page](99-External-Links)
 ## OSes
 By default, Intel Aero board and Intel Aero Ready To Fly kit are delivered with a Yocto Project build already flashed. [Yocto project](https://www.yoctoproject.org/) is an open source set of tools for embedded professionals. The UEFI BIOS is maintained by [InsydeH20](https://www.insyde.com/insydeh2o-intel-aero).
 
-Many developers may prefer prototyping with typical linux distributions like [Ubuntu](https://www.ubuntu.com/). That's why Intel Aero is supporting linux containers, or docker. In some ways, dockers are like virtual machines. With docker, you can run an Ubuntu container on Intel Aero.
+Many developers may prefer prototyping with typical linux distributions like [Ubuntu*](https://www.ubuntu.com/) and you can [install it manually on Intel Aero](90-(References)-OS-user-Installation).
 
 To learn more about docker, check our [course modules](https://github.com/intel-aero/Documents/tree/master/course) `B4 - Architecture - Software Architecture` and `D3 - Software - Docker Containers`.
 
