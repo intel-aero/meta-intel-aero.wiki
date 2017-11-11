@@ -30,13 +30,14 @@ roscd realsense_camera
 roslaunch realsense_camera r200_nodelet_default.launch &
 ```
 
-# [Visualization-with-rviz](#visualization-with-rviz)
+# [Visualization with rviz](#visualization-with-rviz)
 After you launched ROS, use rossun rviz:
 ```
 rosrun rviz rviz -d rviz/realsenseRvizConfiguration1.rviz
 ```
 you can also try realsenseRvizConfiguration2.rviz and realsenseRvizConfiguration3.rviz.
 
+# [SLAM with RTAB](#slam-with-RTAB)
 A SLAM library is provided by [RTAB-Map](http://wiki.ros.org/rtabmap_ros).
 ```
 roscore &
