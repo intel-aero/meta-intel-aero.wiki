@@ -6,9 +6,13 @@ Intel Aero comes with a custom build of Linux Yocto flashed from the factory, an
 
 You can use this preconfigured-precompiled linux system to perform task such as fly or stream video to QGroundControl on your laptop.
 
-You can also access the system with ssh as root and start coding. Editors like vi, C/C++ compiler and scripting engines such as python are included.
+In the yocto project concept, you often choose to rebuild your full system from scratch. You compile your app with your OS to have full control over the total software stack. This page will show you how. Note: the process will take hours and tens of gigabits (really) of disk space.
 
-But in the yocto project concept, if you are developing with C/C++, you often choose to rebuild your full system from scratch instead of compiling a small piece of code on the live target system. This page will show you how, and it's good to know you can recompile everything in case you want to, but remember **YOU DO NOT HAVE THE REBUILD THE IMAGE**. Also, the process will take hours and tens of gigabits (really) of disk space.
+But it is important to understand: **YOU DO NOT HAVE THE REBUILD THE IMAGE TO DEVELOP SOFTWARE ON INTEL AERO**:
+* You can also access the system running on Intel Aero with ssh as root and start coding. Editors like vi, C/C++ compiler and scripting engines such as python are included. It's very quick and simple.
+* You can edit your files on your development station with your favorite IDE and transfer your files to the system for execution of compilation.
+* You could even edit and compile on your station and transfer the binary.
+* You can use [Ubuntu on Intel Aero](90-(References)-OS-user-Installation).
 
 ## [One Time Pre-requisites](#one-time-pre-requisites)
 
