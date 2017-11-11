@@ -45,7 +45,7 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 # References
 
-### [References: Installing Ubuntu](90-(References)-Ubuntu)
+### [References: Installing Ubuntu*](90-(References)-Ubuntu)
 
 ### [Network and System Administration](08-Aero-Network-and-System-Administration)
 * LTE Modem Integration
