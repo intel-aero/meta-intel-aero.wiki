@@ -27,7 +27,7 @@ regulatory​ ​ agencies​ ​ as​ ​ well​ ​ as​ ​ the​ ​ cel
 3. Insert the LTE modem into the M.2 connector  
 4. Secure the LTE modem using the 2mm hex nut  
 5. Insert the SIM card into the SIM card tray and slide it into the SIM slot slowly  
-6. Downlaod and install v1.5.1 software update  
+6. Download and install v1.5.1 software update  
   a. Update the BIOS  
   b. Update the BSP  
 7. Configure Modem Manager to establish connectivity
