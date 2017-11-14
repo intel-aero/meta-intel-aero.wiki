@@ -17,7 +17,13 @@
 ### [First flight](03-First-flight)
 * First flight with the remote
 
-### [References: Installing Ubuntu*](90-(References)-Ubuntu)
+### [Installing Ubuntu*](90-(References)-Ubuntu)
+* Installation from from USB
+* Intel repository for drivers and user space tools
+
+### [Video course](/intel-aero/Documents/tree/master/course)
+* Formats: Youtube playlist, slides, pdfs
+* OpenSource: CreativeCommons-BY
 
 ### [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
@@ -62,8 +68,5 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
 ### [Software Release Notes](98-Software-Release-Notes)
 
-### [Video course](/intel-aero/Documents/tree/master/course)
-* Formats: Youtube playlist, slides, pdfs
-* OpenSource: CreativeCommons-BY
 
 
