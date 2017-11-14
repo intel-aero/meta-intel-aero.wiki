@@ -2,8 +2,7 @@
 
 ## Video
 
-You can find a video recordings of the install procedure described in this page here:
-
+Video recording of the install procedure described in this page:
 [Video: Autonomous Drone Engineer Course - Module C1 - Out of Box and Flashing](https://www.youtube.com/watch?v=e9MLnRbMDHo&index=7&list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o)
 
 ## Power
