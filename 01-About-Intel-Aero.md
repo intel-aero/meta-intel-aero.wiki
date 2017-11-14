@@ -9,6 +9,8 @@ Typically, a professional drone project targeting production and certification w
 
 As a professional, you'll have to follow the laws and regulations of your country. As an example, for US consult the [Federal Aviation Authority](https://www.faa.gov/uas/) website on Unmanned Aircraft Systems.
 
+[Video: Autonomous Drone Engineer Course - Module A1 - Intel Aero in 5mn](/intel-aero/Documents/raw/master/doc_photos/playlist.png)
+
 # [Intel Aero: resources, support, links](#intel-aero-ressources-support-links)
 
 Refer to the [links page](99-External-Links)
