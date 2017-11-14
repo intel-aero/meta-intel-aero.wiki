@@ -3,6 +3,7 @@
 * [Initial Setup](02-Initial-Setup)
 * [First Flight](03-First-flight)
 * [Ubuntu* installation](90-(References)-OS-user-Installation)
+* [Video Course - Autonomous Drone Engineer](https://www.youtube.com/playlist?list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o)
 * [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 
 # Programming:
