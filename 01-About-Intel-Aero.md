@@ -11,6 +11,9 @@ As a professional, you'll have to follow the laws and regulations of your countr
 
 [Video: Autonomous Drone Engineer Course - Module A1 - Intel Aero in 5mn](https://www.youtube.com/watch?v=7t7l885g8dI&list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o)
 
+[Video: Autonomous Drone Engineer Course - Module A2 - Usage Models](https://www.youtube.com/watch?v=sLUyQYcc4vc&list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o&index=2)
+
+
 # [Intel Aero: resources, support, links](#intel-aero-ressources-support-links)
 
 Refer to the [links page](99-External-Links)
