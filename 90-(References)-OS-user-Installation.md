@@ -6,6 +6,8 @@ In parallel to this Intel supported Yocto image, Intel is providing documentatio
 
 Yocto for a Ready-To-Fly experience or Ubuntu for prototyping and development, you have the choice.
 
+[Video: Autonomous Drone Engineer Course - Module C3 - Installing Ubuntu](https://www.youtube.com/watch?v=14DZ18dzoEc&list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o&index=9)
+
 # [Installing Ubuntu on Intel Aero](#installing-ubuntu-on-intel-aero)
 
 ## [Upgrade Yocto first](#upgrade-yocto-first)
