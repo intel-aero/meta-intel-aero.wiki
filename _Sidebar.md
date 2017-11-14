@@ -2,8 +2,7 @@
 * [About Intel Aero](01-About-Intel-Aero)
 * [Initial Setup](02-Initial-Setup)
 * [First Flight](03-First-flight)
-* [Ubuntu installation](90-(References)-OS-user-Installation)
-* [Installing Ubuntu*](90-(References)-Ubuntu)
+* [Ubuntu* installation](90-(References)-OS-user-Installation)
 * [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 
 # Programming:
