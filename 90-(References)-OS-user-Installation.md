@@ -69,6 +69,14 @@ sudo aero-get-version.py
 will return BIOS, FPGA and OS information, but not yet the Flight Controller version. We'll update the tool very soon.
 Airmap is not installed yet, so version not reported is expected. 
 
+### BIOS
+
+```bash
+sudo aero-bios-update
+sudo reboot
+```
+Then follow the progress on screen,
+
 ### FPGA
 
 Similar to Yocto: `sudo jam -aprogram /etc/fpga/aero-rtf.jam` (`aero-rtf.jam` if you are using the RTF drone, `aero-compute-board.jam` if you are using the board only).
