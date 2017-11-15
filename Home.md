@@ -2,7 +2,8 @@
 
 **New: [Install Ubuntu* 16.04](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation) then [ROS Kinetic](05-Autonomous-drone-programming-with-ROS) on Intel Aero**
 
-**Contact: Have a project with Intel Aero? contact paul.guermonprez@intel.com Autonomous Drone Solutions Architect**
+**Contact: Have a project with Intel Aero?
+contact paul.guermonprez@intel.com - Autonomous Drone Solutions Architect**
 
 # Introduction
 
