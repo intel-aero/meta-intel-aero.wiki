@@ -17,6 +17,7 @@
 * [Pixhawk link](https://github.com/intel-aero/meta-intel-aero/wiki/93-(References)-Pixhawk-FC)
 * [Sensors, GPIOs, LEDs, CAN](94-(References)-Sensors-GPIOs-LEDs-CAN-bus)
 * [FPGA](95-(References)-FPGA)
+* [LIDAR 1d Laser for height](https://docs.px4.io/en/flight_controller/intel_aero.html)
 * [Rebuild Yocto](96-(References)-Rebuild-Yocto)
 * [External Links](99-External-Links)
 * [Software Release Notes](98-Software-Release-Notes)
