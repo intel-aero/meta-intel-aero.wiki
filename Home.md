@@ -56,7 +56,7 @@ Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 * Wifi modes: access point, client mode for internet access
 * Docker: why Docker, how to host services, ROS in docker
 
-### [References: LTE Modem integration](90-(References)-LTE-Modems)
+### [References: LTE Modem integration](91-(References)-LTE-Modems)
 
 ### [References: Pixhawk Flight Controller](93-(References)-Pixhawk-FC)
 
