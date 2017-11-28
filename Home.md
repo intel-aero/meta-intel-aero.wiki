@@ -19,7 +19,7 @@
 ### [First flight](03-First-flight)
 * First flight with the remote
 
-### [Installing Ubuntu*](90-(References)-Ubuntu)
+### [Installing Ubuntu*](90-(References)-OS-user-Installation)
 * Installation from from USB
 * Intel repository for drivers and user space tools
 
