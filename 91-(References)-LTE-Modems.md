@@ -35,8 +35,8 @@ regulatory​ ​ agencies​ ​ as​ ​ well​ ​ as​ ​ the​ ​ cel
 ### Detailed Hardware Installation
 To preform the LTE modem hardware installation, you will need to purchase the four items shown in Figure 1:
 * LTE modem module
-* Micro SIM card
-* Tray to hold the micro SIM card
+* Nano SIM card
+* Tray to hold the nano SIM card
 * 2mm hex nut
 
 [Links to online retailers](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-Enabling-LTE-Modems#resources) where these items can be purchased are found at the end of these instructions.
@@ -62,7 +62,7 @@ if WiFi communication is not needed, then carefully disconnect the antennas micr
 
 If both WiFi and LTE modem functions are required, we recommend replacing the Intel Aero Ready to Fly Drone's WiFi antennas by following our "[Instructable](http://www.instructables.com/id/Intel-Aero-Drone-Extending-Wifi-Range/)" which will extend the range of the drone's WiFi radio. This will allow you to then use the original WiFi antennas for the LTE modem as described above. 
 
-### Installing the micro SIM card
+### Installing the nano SIM card
 The​ ​ SIM​ ​ card​ ​ slot​ ​ is​ ​ located​ ​ on​ ​ the​ ​ bottom​ ​ side​ ​ of​ ​ the​ ​ Compute​ ​ Board​ ​ underneath​ ​ the​ ​ 80​ ​ pin​ ​ I/O
 Expansion​ ​ Connector.​ ​ You​ ​ will​ ​ notice​ ​ that​ ​ when​ ​ the​ ​ SIM​ ​ card​ ​ is​ ​ inserted,​ ​ the​ ​ SIM​ ​ tray​ ​ sticks​ ​ out
 more​ ​ than​ ​ allowed​ ​ by​ ​ the​ ​ enclosure​ ​ which​ ​ prevents​ ​ the​ ​ Compute​ ​ Board​ ​ from​ ​ being​ ​ fully​ ​ seated.
@@ -183,8 +183,8 @@ Intel does not advocate any specific retailer. Use these links as general refere
 | Item   |      Link      | 
 |----------|-------------|
 | LTE Modem | [Telit LN930](http://www.telit.com) <br> [Sierra Wireless AirPrime EM7345](http://www.sierrawireless.com) | 
-| Micro SIM card |    Purchase from local wireless carrier   |  
-| Micro SIM card tray | [Link](http://www.ebay.com/itm/282086505614) |  
+| Nano SIM card |    Purchase from local wireless carrier   |  
+| Nano SIM card tray | [Link](http://www.ebay.com/itm/282086505614) |  
 | 2mm hex nut | [Link](https://www.amazon.com/FunnyToday365-50Pcs-Screw-Stainless-Steel/dp/B01GWZ7F90/ref=sr_1_1_sspa?ie=UTF8&qid=1506125433&sr=8-1-spons&keywords=2mm+hex+nut&psc=1) |
 
 For all issues not addressed in this document, please submit them to the Aero online [Community Support Forum](https://communities.intel.com/community/tech/intel-aero)
