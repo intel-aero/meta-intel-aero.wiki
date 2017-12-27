@@ -23,7 +23,8 @@ Power on
 * Type ESC to enter the BIOS
 * Select boot manager, select your USB key and press Enter
 * Install Ubuntu as you would on a computer
-* In terms of options:
+* In terms of options, my preferences are:
+  * I went with a full disk install (erase Yocto and use all space for Ubuntu)
   * I do not install third party proprietary software (flash, mp3)
   * I choose to have my session opening automatically (it has networking consequences).
 
