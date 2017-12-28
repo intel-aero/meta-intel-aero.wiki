@@ -20,8 +20,6 @@ git clone https://github.com/movidius/ncsdk.git
 cd ~/workspace/ncsdk
 make install
 make examples
-cd examples
-make
 ```
 
 You should see an output like:
@@ -56,3 +54,5 @@ or
 [Error 7] Toolkit Error: USB Failure. Code: Error opening device
 ```
 You can browse code samples from `~/workspace/ncsdk/examples/apps`
+
+For python samples, see the [python page](04-Autonomous-drone-programming-in-Python#deep-learning-with-intel-movidius-ncs)
