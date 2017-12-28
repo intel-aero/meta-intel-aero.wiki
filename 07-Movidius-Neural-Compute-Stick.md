@@ -5,7 +5,14 @@ The Movidius Neural Compute Stick (NCS) is a tiny fanless deep learning device t
 
 In the drone world, Movidius is used to provide AI capabilities to the [DJI Phantom 4](https://www.youtube.com/watch?v=hX0UELNRR1I) and [DJI Spark](https://newsroom.intel.com/news/intel-movidius-myriad-2-vpu-enables-advanced-computer-vision-deep-learning-features-ultra-compact-dji-spark-drone/).
 
+From a developer point of vue, the NCS allow you to run networks built with Berkeley Caffe and Google Tensorflow, two major open sources references in the field.
+* You would typically start by reusing an existing network and tuning it to your needs. If it's not enough you can build your own on your workstation.
+* When you are happy with your network, deploy it on Intel Aero with Intel Movidius NCS connected to the USB port.
+* At runtime, a simple C/C++ or Python code will send the network and the data (a webcam frame grab perhaps?) to the stick for analysis and get the result.
+
 You can [buy it online today](https://developer.movidius.com/buy).
+
+The main developer page for the NCS : [developer.movidius.com](https://developer.movidius.com/)
 
 ## [Installation](#installation)
 
@@ -56,3 +63,6 @@ or
 You can browse code samples from `~/workspace/ncsdk/examples/apps`
 
 For python samples, see the [python page](04-Autonomous-drone-programming-in-Python#deep-learning-with-intel-movidius-ncs)
+
+For more information, check the main developer page for the NCS : [developer.movidius.com](https://developer.movidius.com/)
+
