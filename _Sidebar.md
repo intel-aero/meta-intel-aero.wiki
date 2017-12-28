@@ -10,6 +10,7 @@
 * [Python](04-Autonomous-drone-programming-in-Python)
 * [ROS](05-Autonomous-drone-programming-with-ROS)
 * [Cameras: Photos and Video](06-Cameras-and-Video)
+* [Deep Learning with Intel Movidius NCS](07-Movidius-Neural-Compute-Stick)
 
 # References:
 * [Network-SysAdmin](08-Aero-Network-and-System-Administration)
