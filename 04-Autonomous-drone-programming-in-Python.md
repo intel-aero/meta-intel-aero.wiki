@@ -273,6 +273,36 @@ client.connect("test.mosquitto.org", 1883, 60)
 client.loop_forever()
 ```
 
+# [Deep Learning with Intel Movidius NCS](#deep-learning-with-intel-movidius-ncs)
+
+After installing the Intel Movidius Neural Compute Stick [as described on this page](07-Movidius-Neural-Compute-Stick) and make sure the `make examples` result is ok, go to the first Python NCS code sample:
+```
+cd ~/workspace/ncsdk/examples/apps/hello_ncs_py
+python hello_ncs.py
+```
+it should output
+```
+Hello NCS! Device opened normally.
+Goodbye NCS! Device closed normally.
+NCS device working.
+```
+
+For a real life example:
+```
+cd ~/workspace/ncsdk/examples/caffe/AlexNet
+make run_py
+```
+it should output:
+```
+...
+------- predictions --------
+prediction 0 (probability 94.970703125%) is n03272010 electric guitar  label index is: 546
+prediction 1 (probability 4.76684570312%) is n02676566 acoustic guitar  label index is: 402
+prediction 2 (probability 0.102138519287%) is n02787622 banjo  label index is: 420
+prediction 3 (probability 0.0409126281738%) is n04517823 vacuum, vacuum cleaner  label index is: 882
+prediction 4 (probability 0.0347137451172%) is n04141076 sax, saxophone  label index is: 776
+```
+
 # [Peripherals](#peripherals)
 
 ## Intel Aero board LEDs
