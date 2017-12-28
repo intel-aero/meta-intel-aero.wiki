@@ -64,6 +64,25 @@ or
 ```
 You can browse code samples from `~/workspace/ncsdk/examples/apps`
 
+## [UI example](#ui-example)
+
+To get started, let's plug a UVC compatible webcam (if you have the Intel Aero RTF Drone, the included R200 camera is perfect).
+Then download the zoo (a repository of existing networks).
+
+```
+cd
+git clone https://github.com/movidius/ncappzoo
+cd ncappzoo/apps/stream_infer
+make
+python3 stream_infer.py
+```
+
+While connected on the hdmi graphical output of the board/drone, you should see a window analyzing images from the wbecam in real time on the NCS.
+The network used is very powerful. In this example, the network running on the NCS was able to pick my dog and even give a pretty good estimate of the dog's race (it's a papillon, not a pekinese).
+
+![](/intel-aero/Documents/raw/master/doc_photos/movidius_pekinese.png)
+
+
 ## [Going further](#going-further)
 
 For python samples, see the [python page](04-Autonomous-drone-programming-in-Python#deep-learning-with-intel-movidius-ncs)
