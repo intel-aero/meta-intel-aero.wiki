@@ -144,6 +144,30 @@ We have started CSD without configuring it manually: it will find the video devi
 
 For more understanding, visit [https://github.com/01org/camera-streaming-daemon](https://github.com/01org/camera-streaming-daemon)
 
+## [Intel Optical Flow](#intel-optical-flow)
+Optical Flow package gets installed with `aero-system`. Optical flow service is disabled by default, enable using:
+```
+systemctl enable aero-optical-flow
+systemctl start aero-optical-flow
+```
+Check status:
+```
+systemctl status aero-optical-flow
+```
+The output would look like:
+```
+aero-optical-flow.service - Aero optical flow
+   Loaded: loaded (/lib/systemd/system/aero-optical-flow.service; enabled; vendor preset: enabled)
+   Active: active (running) since Wed 2018-01-03 11:32:35 IST; 1s ago
+ Main PID: 2629 (aero-optical-fl)
+   CGroup: /system.slice/aero-optical-flow.service
+           └─2629 /usr/bin/aero-optical-flow
+
+Jan 03 11:32:35 aero-CherryTrail systemd[1]: Started Aero optical flow. 
+```
+For more details, visit: [https://github.com/intel-aero/aero-optical-flow](https://github.com/intel-aero/aero-optical-flow)
+
+
 ## [Checks](#checks)
 
 ### Kernel version
