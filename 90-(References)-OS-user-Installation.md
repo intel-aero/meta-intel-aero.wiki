@@ -146,11 +146,15 @@ We have started CSD without configuring it manually: it will find the video devi
 For more understanding, visit [https://github.com/01org/camera-streaming-daemon](https://github.com/01org/camera-streaming-daemon)
 
 ## [Intel Optical Flow](#intel-optical-flow)
-Optical Flow package gets installed with `aero-system`. Optical flow service is disabled by default, enable using:
+Optical flow requires you buy and plug a vertical range meter, like a vertical laser. For more details, visit: [https://github.com/intel-aero/aero-optical-flow](https://github.com/intel-aero/aero-optical-flow).
+
+Optical Flow also requires a software running on linux. This package gets installed with `aero-system`. Optical flow service is disabled by default, enable using:
 ```
 systemctl enable aero-optical-flow
 systemctl start aero-optical-flow
 ```
+Note: do NOT enable the service if you have not installed the vertical range finder (laser).
+
 Check status:
 ```
 systemctl status aero-optical-flow
@@ -166,7 +170,7 @@ aero-optical-flow.service - Aero optical flow
 
 Jan 03 11:32:35 aero-CherryTrail systemd[1]: Started Aero optical flow. 
 ```
-For more details, visit: [https://github.com/intel-aero/aero-optical-flow](https://github.com/intel-aero/aero-optical-flow)
+
 
 
 ## [Checks](#checks)
