@@ -4,8 +4,6 @@
 
 **Issues: [github tracker](https://github.com/intel-aero/meta-intel-aero/issues)**
 
-**Contact: paul.guermonprez@intel.com Autonomous Drone Solutions Architect**
-
 # Introduction
 
 ### [About Intel Aero](01-About-Intel-Aero)
