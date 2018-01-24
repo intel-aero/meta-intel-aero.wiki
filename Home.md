@@ -2,9 +2,10 @@
 
 **New: [Install Ubuntu* 16.04](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation) then [ROS Kinetic](05-Autonomous-drone-programming-with-ROS) on Intel Aero**
 
+**Support forum: [communities.intel.com](https://communities.intel.com/community/tech/intel-aero/)**
+
 **Code issues: [github tracker](https://github.com/intel-aero/meta-intel-aero/issues)**
 
-**Support forum: [communities.intel.com](https://communities.intel.com/community/tech/intel-aero/)**
 
 # Introduction
 
