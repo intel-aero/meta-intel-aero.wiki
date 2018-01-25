@@ -1,7 +1,7 @@
 # [Video streaming](#video-streaming)
 
 ## [RTSP Streaming with the Camera Streaming Daemon](#rtsp-streaming-with-the-camera-streaming-daemon)
-Camera Streaming Daemon will stream the video feeds over the network with RTSP, a standard protocol. RTSP video can be received by QGroundControl, VLC and typical video players on mot platforms. It cover the RGB sensor of Intel RealSense, but also the bland and white downward facing camera, the depth and Infrared sensors.
+Camera Streaming Daemon will stream the video feeds over the network with RTSP, a standard protocol. RTSP video can be received by QGroundControl, VLC and typical video players on most platforms. It cover the RGB sensor of Intel RealSense, but also the black and white downward facing camera, the depth and Infrared sensors.
 * If you're using the Yocto build provided by Intel (v1.6 or newer), the Camera Streaming Daemon is already installed and configured.
 * If you're using Ubuntu, you'll need to [install it manually](#intels-camera-streaming-daemon).
 
