@@ -21,13 +21,9 @@ The content found in this section augments much of the details found in the [Har
 
 The Intel Aero Flight Controller includes a [TJA1051 CAN bus transceiver](http://www.nxp.com/products/automotive-products/energy-power-management/can-transceivers/high-speed-can-transceiver:TJA1051?lang_cd=en).  This CAN bus is multiplexed with the flight controller's embedded micro-controller USART1 interface.
 
-### Sample command to access the CAN bus:
+One possible way to utilize the flight controller CAN bus is through PX4's [UAVCAN ](https://dev.px4.io/en/uavcan/)library. However, the PX4 firmware included in Aero releases currently do not have this enabled by default. The user will need to recompile the firmware and update the flight controller. 
 
-* An example to communicate with  is shown below:
-```
-        <code sample here>
-```
-
+An example patch is available [here](https://github.com/broody/Firmware/tree/aero_uavcan) with the required changes to enable UAVCAN. This has been tested with Zubax Babel USB dongle. 
 
 _Above contains information about the Intel Aero Flight Controller._
 
