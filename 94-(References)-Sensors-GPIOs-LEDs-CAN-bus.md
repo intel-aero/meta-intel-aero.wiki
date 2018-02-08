@@ -157,15 +157,15 @@ Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-in
 
 Configure CPU_GPIO_01 as an output and drive it High / Low
 ```
-    # echo 486 > /sys/class/gpio/export
-    # echo out > /sys/class/gpio/gpio486/direction
-    # echo 1 > /sys/class/gpio/gpio486/value
+    echo 486 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio486/direction
+    echo 1 > /sys/class/gpio/gpio486/value
 ```
 Configure CPU_GPIO_01 as an input and read the value
 ```
-    # echo 486 > /sys/class/gpio/export
-    # echo in > /sys/class/gpio/gpio486/direction
-    # cat /sys/class/gpio/gpio486/value
+    echo 486 > /sys/class/gpio/export
+    echo in > /sys/class/gpio/gpio486/direction
+    cat /sys/class/gpio/gpio486/value
 ```
 # CAN Controller (Compute Board)
 
@@ -183,6 +183,46 @@ where,
     * -c is for chip select
     * -d is the data value
     * -w is for number of words
+```
+
+### Example SocketCAN configuration
+This example shows you how to setup socket based communication between two Aero boards connected via the CAN bus. Minimum BSP requirement is v1.6.1
+
+Make sure that the mcp251x driver is initialized. If initialized properly you should be able to see can0 network interface.
+
+```
+    root@intel-aero~# ifconfig -a
+    can0      Link encap:UNSPEC  HWaddr 00-00...
+```
+
+If the interface is not see try to reload the driver.
+
+```
+    root@intel-aero~# rmmod mcp251x && modprobe mcp251x
+```
+
+Configure the ip link for the can interface to specify the can bus bitrate.
+
+```
+    root@intel-aero~# ip link set can0 type can bitrate 125000 triple-sampling on
+```
+
+Bring the network interface up.
+
+```
+    root@intel-aero~# ifconfig can0 up
+```
+
+On the Aero board that is receiving incoming CAN data use command
+
+```
+    root@intel-aero~# candump
+```
+
+On the Aero board that is sending CAN data use command
+
+```
+    root@intel-aero~# cansend 5A1#11.22.33.44.55.66.77.88
 ```
 
 # 8Mpx Camera kernel support
