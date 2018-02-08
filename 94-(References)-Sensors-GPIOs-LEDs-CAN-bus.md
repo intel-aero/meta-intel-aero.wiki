@@ -157,11 +157,15 @@ Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-in
 
 Configure CPU_GPIO_01 as an output and drive it High / Low
 ```
-    blah blah blach 
+    # echo 486 > /sys/class/gpio/export
+    # echo out > /sys/class/gpio/gpio486/direction
+    # echo 1 > /sys/class/gpio/gpio486/value
 ```
 Configure CPU_GPIO_01 as an input and read the value
 ```
-    Blah Blah Blah
+    # echo 486 > /sys/class/gpio/export
+    # echo in > /sys/class/gpio/gpio486/direction
+    # cat /sys/class/gpio/gpio486/value
 ```
 # CAN Controller (Compute Board)
 
