@@ -88,7 +88,7 @@ And one from the bottom black and white camera:
 
 You can access it with `/dev/video2` and the v4l2 library.
 
-You can also download a sample code from our ![github](https://github.com/intel-aero/sample-apps/tree/master/capturev4l2)
+You can also download a sample code from https://github.com/intel-aero/sample-apps/tree/master/capturev4l2
 to capture a few frames to raw format, then output jpg frames:
 ```bash
 git clone https://github.com/intel-aero/sample-apps.git
