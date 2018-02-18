@@ -84,6 +84,20 @@ And one from the bottom black and white camera:
 
 ![](/intel-aero/Documents/raw/master/doc_photos/camera_bottom.png)
 
+## [Take a photo with the 8Mpx camera](#take-a-photo-with-the-8mpx-camera)
+
+You can access it with `/dev/video2` and the v4l2 library.
+
+You can also download a sample code from our ![github](https://github.com/intel-aero/sample-apps/tree/master/capturev4l2)
+to capture a few frames to raw format, then output jpg frames:
+```bash
+git clone https://github.com/intel-aero/sample-apps.git
+cd sample-apps/capturev4l2/
+make
+C=10 INPUT=1 MODE=PREVIEW ./capture_v4l2 --userp -d /dev/video2
+ffmpeg -f rawvideo -s 640x480 -pix_fmt yuv420p -i Image-video<*> test.jpg
+```
+
 ## [Take a depth/infrared photo](#take-a-depthinfrared-photo)
 
 You can use the sample tools from the Intel RealSense SDK
