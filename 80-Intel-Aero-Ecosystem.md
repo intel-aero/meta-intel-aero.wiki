@@ -13,6 +13,27 @@ The Intel Aero Ready to Fly Drone is shipped with Dronecode PX4 autopilot firmwa
 
 The Intel Aero Ready to Fly Drone is officially supported by Ardupilot. Instructions for loading Arducopter firmware are documented [on this page.](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html).
 
+# [Skysense](#skysense)
+
+Skysense is the leading drone charging solution for autonomous drone charging trusted by NASA and GoogleX. With up to 20Ah charging rate and its unique landing error-tolerant design, Skysense is the fastest, most easy to use and robust drone charging solution on the market and is compatible with Intel Aero.
+
+Skysense was successfully integrated and tested with Intel Aero based drones.
+
+Skysense Charging Pad specifications:
+* two available sizes: 462x462mm, 924x924mm
+* drone retrofit-kit weight 50-150g
+* supply AC voltage 110-240V AC 50-60 Hz
+* max. charging current 20Ah charging rate
+* support for 2-6S LiPo batteries
+* communication interface: RJ45/eth
+* remote control: GUI, terminal interface, API
+* available in the indoor (IP44) and outdoor (IP55) edition
+
+![Skysense charging pad](/intel-aero/Documents/raw/master/doc_photos/ecosystem-skysense.jpg)
+
+
+You can order your Skysense development kit at [skysense.co](http://www.skysense.co/contact-us)
+
 
 # [Airmap](#airmap)
 
