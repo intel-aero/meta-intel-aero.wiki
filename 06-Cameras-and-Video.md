@@ -84,7 +84,7 @@ And one from the bottom black and white camera:
 
 ![](/intel-aero/Documents/raw/master/doc_photos/camera_bottom.png)
 
-## [Take a photo with the 8Mpx camera](#take-a-photo-with-the-8mpx-camera)
+## [Take a photo with the black and white camera](#take-a-photo-with-the-black-and-white-camera)
 
 You can access the camera with `/dev/video2` but can't stream this device with gstreamer. Instead, you can download a sample code from https://github.com/intel-aero/sample-apps/tree/master/capturev4l2
 to see how you can capture a few frames to raw format, then output jpg frames:
