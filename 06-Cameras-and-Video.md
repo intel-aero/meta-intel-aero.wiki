@@ -95,6 +95,15 @@ make
 C=10 INPUT=1 MODE=PREVIEW ./capture_v4l2 --userp -d /dev/video2
 ffmpeg -f rawvideo -s 640x480 -pix_fmt yuv420p -i Image-video<*> test.jpg
 ```
+Typical use for the camera include [optical flow](https://github.com/intel-aero/aero-optical-flow) and [Camera Streaming Daemon](https://github.com/intel/camera-streaming-daemon/blob/master/src/stream_aero_bottom.cpp)
+
+Notes :
+* Sensor is an [Omnivision OV7251 CMOS](http://www.ovt.com/sensors/OV7251).
+* Driver is not fully v4l2 compliant. Using opencv or gstreamer with the camera device node to grab camera frames will not work. The sequence of operation as shown in the sample needs to be done. Polling on device file descriptor times out after certain interval. This requires the device to be restarted.
+* It works on Yocto and Ubuntu
+* How can I use the camera using GStreamer?: Capture frame from VGA Camera as shown in examples. Captured frames can be used by appsrc element of gstreamer. V4L2 Source plugin of gstreamer cannot be used for capturing frames from VGA Camera
+* Is there any APIs to use the camera?: System Calls and IOCTLs as shown in examples must be used
+* Which device corresponds to the camera?: /dev/video2
 
 ## [Take a depth/infrared photo](#take-a-depthinfrared-photo)
 
