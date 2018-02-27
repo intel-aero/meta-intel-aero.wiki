@@ -6,7 +6,7 @@ Video recording of the install procedure described in this page:
 [Video: Autonomous Drone Engineer Course - Module C1 - Out of Box and Flashing](https://www.youtube.com/watch?v=e9MLnRbMDHo&index=7&list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o)
 
 ## Power
-If you use the wall socket power adapter, connect the cable as described in [the first page](https://github.com/guermonprez/IntelAero1/wiki/01-About-Intel-Aero#wall-socket-power-adapter).
+If you use the wall socket power adapter, connect the cable as described in [the first page](https://github.com/intel-aero/meta-intel-aero/wiki/01-About-Intel-Aero#wall-socket-power-adapter).
 If you use a LiPo battery, refer to the manual of your charger and battery to safely charge your LiPo battery. Then connect the battery to Intel Aero XT60 connector.
 
 A short press of the power button should switch on Intel Aero. You'll hear a beep and see light coming from the adjacent LEDs.
