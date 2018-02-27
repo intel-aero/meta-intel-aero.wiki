@@ -9,7 +9,7 @@ Video recording of the install procedure described in this page:
 If you use the wall socket power adapter, connect the cable as described in [the first page](https://github.com/guermonprez/IntelAero1/wiki/01-About-Intel-Aero#wall-socket-power-adapter).
 If you use a LiPo battery, refer to the manual of your charger and battery to safely charge your LiPo battery. Then connect the battery to Intel Aero XT60 connector.
 
-A short press of the power button should switch on Intel aero. You'll hear a bip and see light coming from the arm LEDs.
+A short press of the power button should switch on Intel Aero. You'll hear a bip and see light coming from the arm LEDs.
 
 ## Connecting cables
 You have the choice between 2 options:
@@ -17,13 +17,13 @@ You have the choice between 2 options:
 * alternate method: connect a USB key only and flash the system
 
 Recommended method: Connect all devices
-* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3 - [check the cable reference notes](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-ubuntu-installation))
+* OTG USB cable to Aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3 - [check the cable reference notes](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-ubuntu-installation))
 * USB hub to OTG cable (optional, only needed if keyboard and USB thumb drive are used at the same time)
 * keyboard, mouse and USB thumb drive (see next chapter on how to build this key)
-* micro HDMI cable to aero
+* micro HDMI cable to Aero
 
 Alternate method: Connect a USB key only
-* OTG USB cable to aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3 - [check the cable reference notes](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-ubuntu-installation))
+* OTG USB cable to Aero (you can reuse an old USB2 OTG cable, but if you're buying a new one pick a USB3 - [check the cable reference notes](https://github.com/intel-aero/meta-intel-aero/wiki/08-Aero-Network-and-System-Administration#sysadmin-ubuntu-installation))
 * USB key to OTG USB cable
 
 ![USB-OTG and microHDMI connected](/intel-aero/Documents/raw/master/doc_photos/cables_usb-hdmi-connected_small.jpg)
@@ -169,7 +169,7 @@ In which `<firmware>` is one of the firmwares above.
 
 ## Flashing the Flight Controller (RTF only)
 
-A Flight Controller is included in the Intel Aero Ready-To-Fly drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
+A Flight Controller is included in the Intel Aero Ready to Fly drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 ```bash
 cd /etc/aerofc/px4/
 aerofc-update.sh nuttx-aerofc-v1-default.px4
@@ -283,6 +283,6 @@ If you plan to fly with the remote control, go to the [first flight page](03-Fir
 
 You can also enable the [video streaming](06-Cameras-and-Video) between the drone and your computer.
 
-But if you plan to start coding from your workstation on aero over the network, install software on Intel Aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#networking-wifi).
+But if you plan to start coding from your workstation on Aero over the network, install software on Intel Aero and access internet then you may want to change the network settings of Aero and join the [wifi network of your home/company](08-Aero-Network-and-System-Administration#networking-wifi).
 
 After your first flight, you may want to [install Ubuntu](90-(References)-OS-user-Installation) if you prefer Ubuntu to Yocto.
