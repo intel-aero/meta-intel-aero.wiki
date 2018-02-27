@@ -32,7 +32,7 @@ Alternate method: Connect a USB key only
 
 ## Plugging / Unplugging the fan
 * If you use the Intel Compute Board, there is a passive heat-sink and no fan. It is ok as long as you don't run complex code that would cause Aero to heat and require a fan. If you do, we recommend you install a temporary fan (ex: USB powered fan) during development.
-* If you use the Intel Aero Ready to Fly kit, a fan is included. If you plan to leave the drone on your desk all day and do not plan to run complex codes that would cause the board to heat, unplugging the fan may be an option. To do so, unscrew the top screws, slightly open the lid and unplug the fan connector.
+* If you use the Intel Aero Ready to Fly Drone, a fan is included. If you plan to leave the drone on your desk all day and do not plan to run complex codes that would cause the board to heat, unplugging the fan may be an option. To do so, unscrew the top screws, slightly open the lid and unplug the fan connector.
 
 # [Flashing](#flashing)
 ## Different parts of the drone to flash
@@ -40,7 +40,7 @@ Intel Aero Compute Board is like your laptop or server: it has an UEFI BIOS and 
 
 But the Compute Board also has a FPGA, in charge of routing the IOs between the processor (SoC, System-on-Chip to be precise) and the motors plus flight controller. In certain cases, the FPGA will need to be flashed too.
 
-If you have the Intel Aero Ready To Fly drone, you also have the Intel Aero Flight Controller in it. You will have to flash it when you first use the drone and in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. Intel is shipping the drone with PX4 alreayd flashed, but you can choose between PX4 and Ardupilot as both are included in the default filesystem iso image. [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) also has some documentation.
+If you have the Intel Aero Ready to Fly Drone, you also have the Intel Aero Flight Controller in it. You will have to flash it when you first use the drone and in certain cases (if you do flight controller development or want to change some FC settings). Flashing the FC means you'll have to go though the QGroundControl sensor calibrating procedure. Intel is shipping the drone with PX4 already flashed, but you can choose between PX4 and Ardupilot as both are included in the default filesystem iso image. [ArduPilot.org](http://ardupilot.org/copter/docs/common-intel-aero-rtf.html) also has some documentation.
 
 To summarize:
 1. .iso files for the Linux operating system
@@ -169,7 +169,7 @@ In which `<firmware>` is one of the firmwares above.
 
 ## Flashing the Flight Controller (RTF only)
 
-A Flight Controller is included in the Intel Aero Ready to Fly drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
+A Flight Controller is included in the Intel Aero Ready to Fly Drone and this FC needs to be updated too. The current release of Intel Aero includes the recommended version for PX4. The firmwares are located on `/etc/px4-fw/` directory. To update the flight controller use the following command:
 ```bash
 cd /etc/aerofc/px4/
 aerofc-update.sh nuttx-aerofc-v1-default.px4
