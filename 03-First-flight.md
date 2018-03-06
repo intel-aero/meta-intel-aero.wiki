@@ -172,7 +172,13 @@ in Figure 8.
    These modes are recognized by the PX4 flight control software. It is recommended to use __Position Hold (GPS)__ flight mode (outdoors only) until you become familiar with the flight characteristics of the Intel Aero Ready to Fly Drone. For indoor flights where GPS is not available, the Flight Mode switch must be set to Manual flight mode. Other PX4 flight modes can be programmed using the QGroundControl application (qgroundcontrol.com).
 PLEASE NOTE: Once you have made any modifications to the Flight Mode settings, the default features and factory settings which are assumed in this guide will no longer apply.
 
+# [Flight logs](#flight-logs)
 
+On the Intel Aero RTF, the flight controller does not have an interface for flight logging to a sdcard. Instead, the flight logs are stored on the compute board by a daemon called mavlink-router. 
+
+Logs are automatically saved on boot in /var/lib/mavlink-router/ (*.ulg for PX4 or *.bin for ArduPilot)
+
+To learn more about configuring mavlink-router, please visit [https://github.com/intel/mavlink-router](https://github.com/intel/mavlink-router)
 
 
 \* _Intel and the Intel logo are trademarks of Intel Corporation in the U.S. and/or other countries. Other names and brands may be claimed as the property of others. © 2017 Intel Corporation._
