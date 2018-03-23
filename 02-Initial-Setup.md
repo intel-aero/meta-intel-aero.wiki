@@ -119,7 +119,7 @@ LED colors and frequencies:
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
 
 ## Flashing the BIOS
-* The BIOS files are part of iso file, will be placed on Intel Aero's disk and will be ready for you to flash. Type
+* The latest BIOS can always be found on the Intel Download Center [[link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t )].  The BIOS file (.rpm) is also part of iso.  But always download the latest and copy on the Aero disk space.  To flash the BIOS file, type
 ```
   aero-bios-update
 ```
