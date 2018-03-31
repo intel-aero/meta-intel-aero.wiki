@@ -146,12 +146,15 @@ The following Aero Compute Board Processor GPIOs are available:
 
 | Processor GPIO Name | Kernel GPIO # |
 |:-------------:|:-------------:|
-| CPU_GPIO_01   | GPIO-486      |
-| CPU_GPIO_02   | GPIO-350      |
-| CPU_GPIO_03   | GPIO-481      |
-| CPU_GPIO_04   | GPIO-487      |
-| CPU_GPIO_05   | GPIO-348      |
-| CPU_GPIO_06   | GPIO-319      |
+| CPU_GPIO_01   | GPIO-350      |
+| CPU_GPIO_02   | GPIO-481      |
+| CPU_GPIO_03   | GPIO-485      |
+| CPU_GPIO_04   | GPIO-348      |
+| CPU_GPIO_05   | GPIO-487      |
+| CPU_GPIO_06   | Power Off     |
+| CPU_GPIO_07   | GPIO-319      |
+
+Note: Grounding this CPU_GPIO_06 for 3 seconds will initiate shutdown on the Compute Board.  This is hardcoded in the BIOS.  It cannot be repurposed by the user.
 
 Use below commands on [Intel Aero console](https://github.com/intel-aero/meta-intel-aero/wiki/Quickstart-Guide#how-to-get-to-a-console) to toggle these processor GPIOs:
 
