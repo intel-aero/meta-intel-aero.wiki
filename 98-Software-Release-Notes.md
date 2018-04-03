@@ -18,6 +18,6 @@ Nov-01, 2016 | v01.00.03 | 01.00.11 | v01.00.03 | [Release Notes](https://github
 Oct-11, 2016 | v01.00.02 | 01.00.09 | v01.00.02 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.02)
 Aug-18, 2016 | v01.00.01 | 01.00.03 | v01.00.01 | [Release Notes](https://github.com/intel-aero/meta-intel-aero/releases/tag/v01.00.01)
 
-For BIOS release notes, please refer to Intel Download Center [Link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files)
+For BIOS release notes, please refer to [Intel Download Center](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files)
 
-Please read the entire [upgrade procedure](02-Initial-Setup) before you download the binaries and sources from [Download Center](https://downloadcenter.intel.com/download/26932/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t)
+Please read the entire [upgrade procedure](02-Initial-Setup) before you download the binaries and sources from [Intel Download Center](https://downloadcenter.intel.com/download/26932/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t)
