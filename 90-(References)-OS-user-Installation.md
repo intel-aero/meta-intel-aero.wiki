@@ -73,11 +73,20 @@ Airmap is not installed yet, so version not reported is expected.
 
 ### BIOS
 
+To flash the BIOS that's part of the Aero repo, type
+
 ```bash
 sudo aero-bios-update
 sudo reboot
 ```
-Then follow the progress on screen,
+
+OR to flash the latest BIOS release from the Intel Download Center [[Link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files)], download the RPM and extract it.
+
+```bash
+  rpm2cpio aero-bios-01.00.16-r1.corei7_64.rpm | cpio -idmv
+  sudo mv BIOSUPDATE.fv /boot
+  sudo reboot
+```
 
 ### FPGA
 
