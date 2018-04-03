@@ -119,8 +119,18 @@ LED colors and frequencies:
 1. When finished the LEDs will blink fast at 10Hz for 5 seconds and reboot. After that the update process is done and you should be greeted with the new version.
 
 ## Flashing the BIOS
-* Although the BIOS file (.rpm) is part of the Aero image (.iso), always download the latest BIOS from the Intel Download Center [[link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t )] and copy onto the Aero disk space.  To flash the BIOS file, type
+* Although the BIOS file (.rpm) is part of the Aero image (.iso), always download the latest BIOS from the Intel Download Center [[link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t )] and copy onto the Aero disk space.  
+
+To flash the BIOS file included in the Aero image, type
 ```
+  aero-bios-update
+  
+```
+
+OR To flash the BIOS manually downloaded from Intel Download Center [[link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t )]
+```
+  rpm -ev aero-bios-01.00.13-r1.corei7_64
+  rpm -i aero-bios-01.00.16-r1.corei7_64.rpm
   aero-bios-update
 ```
 * Then reboot, the UEFI BIOS will detect the files and update. You should see (if you have a screen connected):
