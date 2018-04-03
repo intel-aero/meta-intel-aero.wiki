@@ -121,13 +121,8 @@ LED colors and frequencies:
 ## Flashing the BIOS
 * Although the BIOS file (.rpm) is part of the Aero image (.iso), always download the latest BIOS from the Intel Download Center [[link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t )] and copy onto the Aero disk space.  
 
-To flash the BIOS file included in the Aero image, type
-```
-  aero-bios-update
-  
-```
+To install, first remove the previous version (v1.00.13) and then install the latest (v1.00.16)
 
-OR To flash the BIOS manually downloaded from Intel Download Center [[link](https://downloadcenter.intel.com/download/27399/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t )]
 ```
   rpm -ev aero-bios-01.00.13-r1.corei7_64
   rpm -i aero-bios-01.00.16-r1.corei7_64.rpm
