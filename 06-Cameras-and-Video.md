@@ -12,7 +12,7 @@ On Yocto (v1.6 minimum), Intel Aero is proposing 5 RTSP video feeds:
 * RealSense R200, infrared second camera: `rtsp://192.168.8.1:8554/rsir2`
 * Bottom facing black and white global shutter: `rtsp://192.168.8.1:8554/bottom`
 
-On Ubuntu, Intel Aero is proposing 3 RTSP video feeds:
+On Ubuntu, Intel Aero is proposing 5 RTSP video feeds:
 * RealSense R200, HD camera: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/video13`
 * RealSense R200, depth sensor: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/rsdepth`
 * RealSense R200, infrared first camera: `rtsp://AERO_IP_ON_YOUR_NETWORK:8554/rsir`
