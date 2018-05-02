@@ -41,7 +41,7 @@ apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
 ```
 mkdir ~/bin
 curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
-chmod a+x repo
+chmod a+x ~/bin/repo
 export PATH=$HOME/bin:$PATH
 ```
 
