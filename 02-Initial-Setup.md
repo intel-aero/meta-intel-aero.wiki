@@ -271,7 +271,7 @@ Select the Level Horizon menu and select “Ok”. The calibration will start an
 Navigate to Flight Modes and set the following 3 modes:
 * Flight Mode 1 – Position
 * Flight Mode 4 – Altitude
-* Flight Mode 5 – Unassigned
+* Flight Mode 5 – Manual
 
 ![QGC](/intel-aero/Documents/raw/master/doc_photos/calibration_11.png)
 
