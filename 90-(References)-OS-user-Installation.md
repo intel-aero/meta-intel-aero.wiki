@@ -105,7 +105,7 @@ For more details, refer to the [main setup page](02-Initial-Setup#flashing-the-f
 
 Different hardware sensors:
 * If you have the Intel Aero Ready To Fly Drone, you have Intel RealSense R200 Camera included.
-* If you buy a third party RealSense Camera, you may have a newer model such as D435.
+* If you buy a third party RealSense Camera, you may have a newer model such as D435 and the special [Intel USB3-OTG cable](https://click.intel.com/usb-3-0-otg-cable-for-the-intel-aero-platform.html).
 
 Different libraries: The R200 requires the `legacy` branch of the SDK, and D435 the main branch.
 
@@ -123,7 +123,18 @@ make
 sudo make install
 ```
 
-
+### Intel RealSense SDK - main branch (for D435)
+```bash
+cd
+sudo apt-get -y install git libusb-1.0-0-dev pkg-config libgtk-3-dev libglfw3-dev cmake
+git clone https://github.com/IntelRealSense/librealsense.git
+cd librealsense
+mkdir build && cd build
+cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=true
+make
+sudo make install
+```
+Note: For D435, you will need the special [Intel USB3-OTG cable](https://click.intel.com/usb-3-0-otg-cable-for-the-intel-aero-platform.html). No other USB3-OTG cable will work.
 
 ## [Intel Camera Streaming Daemon](#intel-camera-streaming-daemon)
 
