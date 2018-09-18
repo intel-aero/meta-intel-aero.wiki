@@ -4,8 +4,7 @@ This package contains the necessary files and instructions for use the Intel Aer
 
 Author : Leobardo Emmanuel Campos Macías
 
-![Example simulation](doc/aero.png)
-
+![Example simulation](/intel-aero/Documents/raw/master/doc_photos/aero_gazebo.png)
 ## Requirements
 
 This package depends directly from RotorS simulator, which is a MAV gazebo simulator. For instalation instructions and enable all required packages for ROS - Kinetic or ROS - Indigo please referer to:
