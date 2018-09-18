@@ -14,6 +14,7 @@
 
 # References:
 * [Network-SysAdmin](08-Aero-Network-and-System-Administration)
+* [Gazebo simulation](91-(References)-Gazebo)
 * [LTE Modem](91-(References)-LTE-Modems)
 * [Connecting an External Flight Controller (Pixhawk)](https://github.com/intel-aero/meta-intel-aero/wiki/Connecting-an-External-Flight-Controller)
 * [Sensors, GPIOs, LEDs, CAN](94-(References)-Sensors-GPIOs-LEDs-CAN-bus)
