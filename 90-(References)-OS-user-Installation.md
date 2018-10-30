@@ -16,7 +16,7 @@ To keep it simple, [please upgrade to the latest version of Yocto](02-Initial-Se
 
 ## [OS](#os)
 
-* Download [Ubuntu 16.04.3 x64 Desktop](http://old-releases.ubuntu.com/releases/16.04.3/)
+* Download [Ubuntu 16.04.3 x64 Desktop](http://old-releases.ubuntu.com/releases/16.04.3/). Note: do not try a more recent version of Ubuntu.
 * Create a bootable disk (refer to the Ubuntu documentation)
 * Plug Intel Aero to the wall power supply, the USB-OTG adapter, bootable USB key, hub, keyboard and mouse.
 Power on
