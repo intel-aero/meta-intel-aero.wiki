@@ -3,9 +3,12 @@
 ROS, or Robotic Operating System, is an open source stack for robotics.
 It runs on multiple OSes, but we'll cover installing ROS-kinetic on Ubuntu* ([OS installation described here](90-(References)-OS-user-Installation)).
 
-After that, you're in familiar territory. You can run ROS commands as you're used to. Intel Aero has 2 ROS nodes of interest:
+After that, you're in familiar territory. You can run ROS commands as you're used to. Intel Aero is using 4 ROS nodes of interest:
 * communicate with the flight controller using the [MAVROS node](http://wiki.ros.org/mavros). MAVROS is designed to work with MAVLINK compatible flight controllers, like Intel Aero Flight Controller with PX4 or Arudpilot stacks.
 * interact with the Intel Real Sense R200 camera using [RealSense node](http://wiki.ros.org/RealSense).
+* as an alternative to the MAVROS node, you can access the IMU with a [dedicated node imu_driver](https://github.com/intel/imu_driver). MAVROS will give you access to the entire MAVLink protocol (IMU included), imu_driver will give you access to the IMU only in a simpler way.
+* in addition to the Intel Real Sense node, you can use the (Intel Aero camera node)[https://github.com/intel/camera_driver].
+
 
 A good intro on MAVROS with Gazebo simulator is kindly provided by [University of California - Merced course UCM-ME190](https://github.com/UCM-ME190/MavRos-takeoff-n-land)
 
