@@ -35,4 +35,3 @@
 ### [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
 
-**Important: This repository is no longer being maintained**
