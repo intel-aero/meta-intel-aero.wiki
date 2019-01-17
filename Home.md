@@ -1,3 +1,5 @@
+**Important: This repository is no longer being maintained**
+
 **Important: [Upgrade to BSP](02-Initial-Setup) Image v1.6.1, Released on 2017-12-18**
 
 **New: [Install Ubuntu* 16.04](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation) then [ROS Kinetic](05-Autonomous-drone-programming-with-ROS) on Intel Aero**
@@ -32,3 +34,5 @@
 
 ### [Intel Aero Ecosystem](80-Intel-Aero-Ecosystem)
 Drotek, Ardupilot, PX4, Airmap, Dronesmith, FlytBase
+
+**Important: This repository is no longer being maintained**
